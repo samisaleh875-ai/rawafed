@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rawafed.pages.dev/sitemap.xml
