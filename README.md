@@ -31,19 +31,27 @@
 
 ## النشر على Cloudflare Pages
 
-الطريقة الفعلية: رفع مباشر (Direct Upload) من فولدر المستودع.
+الطريقة المعتمدة: `deploy.sh` من جذر المستودع.
 
 ```bash
-npx wrangler pages deploy . --project-name rawafed-dio --branch main
+bash deploy.sh --dry-run   # تجهيز وفحص من غير أي نشر
+bash deploy.sh          # نشر فعلي
 ```
 
-- محتاج توكن Cloudflare بصلاحية **Cloudflare Pages: Edit**. التوكن في خزنة سامي، ومش موجود في المستودع.
+السكربت بيعمل أربع حاجات:
+
+1. يرفض النشر لو فيه تعديلات مش متكومتة، إلا لو اشتغل بـ`--allow-dirty`.
+2. يجهّز مجلد نشر مؤقت من غير الملفات الإدارية: `README.md`، `SITE.md`، `deploy.sh`، `_mirror-manifest.json`، `.github/`، وأي ملف `*.md`.
+3. ينشر بـ`wrangler pages deploy --project-name rawafed-dio --branch main` ومعه رقم الكوميت ورسالته.
+4. يتحقق بعد النشر: الرئيسية بترد 200 وفيها «روافد»، كل ملف منشور بيرد 200، والملفات الإدارية كلها بترد 404. ولو حاجة منها فشلت بيخرج بكود خطأ.
+
+محتاج `CLOUDFLARE_API_TOKEN` بصلاحية **Cloudflare Pages: Edit**. التوكن في خزنة سامي، ومش موجود في المستودع.
+
 - **اسم المشروع `rawafed-dio` بالظبط.** فيه مشروع تاني على نفس الحساب اسمه `rawafed` بيخدم موقع مختلف تمامًا (rawafed.pages.dev)، والنشر عليه بالغلط يبوّظه.
 - اللينك بيفضل `https://rawafed-dio.pages.dev` لأنه مربوط باسم المشروع، مش بالنشرة.
+- **مفيش نشر تلقائي مع كل push.** النشر قرار بيتاخد بالسكربت، مش نتيجة لرفع كوميت.
 
-قبل النشر، استثني الملفات اللي مش جزء من الموقع: `README.md`، `SITE.md`، `.github/`، و`_mirror-manifest.json` (أثر قديم من عملية النسخ، والأفضل يتشال من الموقع نفسه بعدين).
-
-بديل لاحقًا: ربط المشروع بالمستودع من لوحة كلاودفلير (Workers & Pages ثم `rawafed-dio` ثم Settings ثم Builds & deployments) عشان كل push ينشر لوحده. نفس اللينك هيفضل زي ما هو.
+`_mirror-manifest.json` أثر قديم من عملية نسخ سابقة، وموجود على الموقع دلوقتي. أول نشر بـ`deploy.sh` هيشيله من الموقع لأنه مش بيتنشر، والسكربت بيتحقق من ده بعد النشر.
 
 ## قاعدة صريحة
 
@@ -66,17 +74,22 @@ npx wrangler pages deploy . --project-name rawafed-dio --branch main
 
 Static site (HTML/CSS/JS), no build step. The files at the root are exactly what the site serves. Each page exists twice (`about.html` and `about/index.html`) because Cloudflare Pages redirects `/about.html` to `/about/`; both copies are identical. Leave them alone: changing URLs breaks published links.
 
-Deploy:
+Deploy with `deploy.sh` from the repository root:
 
 ```bash
-npx wrangler pages deploy . --project-name rawafed-dio --branch main
+bash deploy.sh --dry-run   # stage and check, nothing is published
+bash deploy.sh          # real deploy
 ```
+
+The script refuses to run with uncommitted changes (unless `--allow-dirty`), stages a temporary directory without the admin files (`README.md`, `SITE.md`, `deploy.sh`, `_mirror-manifest.json`, `.github/`, any `*.md`), deploys with `wrangler pages deploy --project-name rawafed-dio --branch main` plus the commit hash and message, then verifies the live site: the home page returns 200 and contains "روافد", every deployed file returns 200, and every admin path returns 404. It exits non-zero if any check fails.
 
 This needs a Cloudflare API token with Pages: Edit. The token lives in Sami's vault and never in this repo.
 
 The project name is `rawafed-dio`. A different project named `rawafed` exists on the same account and serves an unrelated site (rawafed.pages.dev). Deploying to it by mistake would overwrite that site.
 
-Do not deploy `README.md`, `SITE.md`, `.github/`, or `_mirror-manifest.json`.
+There is no auto-deploy on push. Publishing is a deliberate step taken with the script.
+
+`_mirror-manifest.json` is an old artifact of a previous mirroring run and is currently still live. The first `deploy.sh` run removes it from the site because it is not deployed, and the script checks for that.
 
 Rule: every edit starts in the repository and ships from the repository. Direct edits on Cloudflare are off.
 
