@@ -1,0 +1,275 @@
+/* سامي — أيقونات الهيدر الموحّدة: تحميل التطبيق + اللغات (كرة أرضية) + قايمة لغات منبثقة. */
+(function () {
+  if (window.__samiHead) return;
+  window.__samiHead = 1;
+  var me = document.currentScript || document.querySelector('script[src*="sami-header.js"]');
+  var APK = (me && me.getAttribute('data-apk')) || '';
+  var SITE = (me && me.getAttribute('data-site')) || 'site';
+  var HIDE = (me && me.getAttribute('data-hide')) || '';
+  var lang = (document.documentElement.lang || 'ar').slice(0, 2);
+  var T = {
+    ar: ['تحميل التطبيق', 'اللغة', 'اختر اللغة'], en: ['Download app', 'Language', 'Choose language'],
+    fr: ["Télécharger l'app", 'Langue', 'Choisir la langue'], es: ['Descargar app', 'Idioma', 'Elegir idioma'],
+    de: ['App laden', 'Sprache', 'Sprache wählen'], tr: ['Uygulamayı indir', 'Dil', 'Dil seç'],
+    ur: ['ایپ ڈاؤن لوڈ', 'زبان', 'زبان منتخب کریں'], id: ['Unduh app', 'Bahasa', 'Pilih bahasa'],
+    ru: ['Скачать', 'Язык', 'Выбрать язык']
+  }[lang] || ['تحميل التطبيق', 'اللغة', 'اختر اللغة'];
+
+  var CSS = ''
+    + '.sami-headbar{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);left:8px;z-index:2147482500;'
+    + 'display:flex;flex-direction:row;gap:12px;align-items:center;direction:ltr}'
+    + '.sami-headbar a,.sami-headbar button{width:46px;height:46px;min-width:46px;display:flex;align-items:center;'
+    + 'justify-content:center;border-radius:14px;border:1px solid rgba(255,255,255,.35);background:rgba(12,20,30,.82);'
+    + 'color:#fff;cursor:pointer;padding:0;box-shadow:0 3px 12px rgba(0,0,0,.28);backdrop-filter:blur(6px);'
+    + '-webkit-backdrop-filter:blur(6px);text-decoration:none;line-height:0}'
+    + '.sami-headbar a:active,.sami-headbar button:active{transform:scale(.96)}'
+    + '.sami-headbar svg{width:26px;height:26px;display:block}'
+    + '.sami-headbar .sami-headbar-apk{background:#16a34a;border-color:rgba(255,255,255,.4)}'
+    + '.sami-langmenu{position:fixed;top:calc(env(safe-area-inset-top,0px) + 62px);left:8px;z-index:2147482600;'
+    + 'min-width:190px;max-height:64vh;overflow-y:auto;background:#0f1622;color:#fff;border:1px solid rgba(255,255,255,.18);'
+    + 'border-radius:16px;padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.4);display:none}'
+    + '.sami-langmenu.on{display:block}'
+    + '.sami-langmenu .t{font-size:13px;opacity:.7;padding:4px 10px 8px}'
+    + '.sami-langmenu a{display:block;padding:11px 12px;border-radius:10px;color:#fff;text-decoration:none;'
+    + 'font-size:16px;line-height:1.5}'
+    + '.sami-langmenu a:hover,.sami-langmenu a.cur{background:rgba(255,255,255,.12)}'
+    + '.sami-langmenu a.cur{font-weight:700}'
+    + '@media print{.sami-headbar,.sami-langmenu{display:none}}';
+
+  var APK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.2" width="11" height="19.6" rx="2.6"/><path d="M12 7.5v6.2"/><path d="M9.4 11.2 12 13.8l2.6-2.6"/><path d="M10 19.2h4"/></svg>';
+  var GLOBE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" style="width:26px;height:26px;display:block;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="12" r="8.9" style="fill:none;stroke:currentColor"/><path d="M3.1 12h17.8" style="fill:none;stroke:currentColor"/><ellipse cx="12" cy="12" rx="4" ry="8.9" style="fill:none;stroke:currentColor"/><path d="M5.3 7.3c1.85 1 4.15 1.5 6.7 1.5s4.85-.5 6.7-1.5" style="fill:none;stroke:currentColor"/><path d="M5.3 16.7c1.85-1 4.15-1.5 6.7-1.5s4.85.5 6.7 1.5" style="fill:none;stroke:currentColor"/></svg>';
+
+  var FALLBACK = (me && me.getAttribute('data-langs')) || '';
+
+  function collect() {
+    var seen = {}, out = [];
+    var as = document.querySelectorAll('a[hreflang]');
+    for (var i = 0; i < as.length; i++) {
+      var a = as[i];
+      var code = (a.getAttribute('hreflang') || '').toLowerCase();
+      if (!code || seen[code]) continue;
+      var txt = (a.textContent || '').replace(/\s+/g, ' ').trim() || code.toUpperCase();
+      if (txt.length > 24) txt = code.toUpperCase();
+      seen[code] = 1;
+      out.push({ code: code, label: txt, href: a.getAttribute('href'), cur: a.getAttribute('aria-current') === 'true' || /(^|\s)cur(\s|$)/.test(a.className || '') });
+    }
+    if (!out.length && FALLBACK) {
+      FALLBACK.split(',').forEach(function (row) {
+        var p = row.split(':');
+        if (p.length < 3) return;
+        out.push({ code: p[0], label: p[1], href: p[2], cur: p[0] === lang });
+      });
+    }
+    return out;
+  }
+
+  function toggle(menu) {
+    menu.classList.toggle('on');
+  }
+
+  function build() {
+    if (document.querySelector('.sami-headbar')) return;
+    var st = document.createElement('style');
+    st.id = 'sami-head-css';
+    st.textContent = CSS + ((me && me.getAttribute('data-css')) || '');
+    (document.head || document.documentElement).appendChild(st);
+
+    if (HIDE) {
+      var hs = HIDE.split(',');
+      hs.forEach(function (sel) {
+        sel = sel.trim();
+        if (!sel) return;
+        try {
+          document.querySelectorAll(sel).forEach(function (el) {
+            if (el.closest && el.closest('.sami-headbar')) return;
+            el.style.setProperty('display', 'none', 'important');
+          });
+        } catch (e) {}
+      });
+    }
+
+    var a11y = null;
+    try {
+      var cand = document.querySelectorAll('sami-a11y,[id*="a11y"],[class*="a11y"]');
+      for (var ai = 0; ai < cand.length; ai++) {
+        var ar = cand[ai].getBoundingClientRect();
+        if (ar.width > 20 && ar.height > 20 && ar.top < 80) { a11y = cand[ai]; break; }
+      }
+    } catch (e) {}
+    var bar = document.createElement('div');
+    bar.className = 'sami-headbar';
+    var BARPOS = (me && me.getAttribute('data-bar')) || '';
+    if (BARPOS) {
+      var pp = BARPOS.split(',');
+      if (pp[0]) bar.style.left = pp[0].trim() + 'px';
+      if (pp[1]) bar.style.top = 'calc(env(safe-area-inset-top,0px) + ' + pp[1].trim() + 'px)';
+    }
+    bar.setAttribute('role', 'group');
+    var apkHtml = APK
+      ? '<a class="sami-headbar-apk" href="' + APK + '" download rel="noopener" aria-label="' + T[0] + '" title="' + T[0] + '">' + APK_ICON + '</a>'
+      : '';
+    var GLOBE = !(me && me.getAttribute('data-globe') === '0');
+    bar.innerHTML = apkHtml +
+      (GLOBE ? '<button type="button" class="sami-headbar-lang" aria-label="' + T[1] + '" title="' + T[1] + '">' + GLOBE_ICON + '</button>' : '');
+    (document.body || document.documentElement).appendChild(bar);
+
+    function adoptA11y() {
+      try {
+        var host = document.querySelector('sami-a11y');
+        if (!host) return false;
+        if (host.parentNode === bar) return true;
+        host.style.cssText = 'position:static !important;display:inline-flex !important;width:46px !important;height:46px !important;flex:0 0 auto !important;margin:0 !important;inset:auto !important;z-index:auto !important';
+        bar.insertBefore(host, bar.firstChild);
+        var sh = host.shadowRoot;
+        if (sh) {
+          var tg = sh.querySelector('#toggle');
+          if (tg) tg.style.cssText = 'width:46px;height:46px;min-width:46px;border-radius:14px;border:1px solid rgba(255,255,255,.35);background:rgba(12,20,30,.82);color:#fff;font:700 18px/1 system-ui,sans-serif;display:flex;align-items:center;justify-content:center;cursor:pointer';
+        }
+        return true;
+      } catch (e) { return false; }
+    }
+    if (!adoptA11y()) { [150, 500, 1200, 2500, 5000].forEach(function (t) { setTimeout(adoptA11y, t); }); }
+
+    var menu = document.createElement('div');
+    menu.className = 'sami-langmenu';
+    if (BARPOS) {
+      var q = BARPOS.split(',');
+      if (q[0]) menu.style.left = q[0].trim() + 'px';
+      if (q[1]) menu.style.top = 'calc(env(safe-area-inset-top,0px) + ' + (Number(q[1].trim()) + 54) + 'px)';
+    }
+    menu.setAttribute('role', 'menu');
+    (document.body || document.documentElement).appendChild(menu);
+
+    var lb = bar.querySelector('.sami-headbar-lang');
+    if (!lb) {
+      return;
+    }
+    var LCLICK = (me && me.getAttribute('data-langclick')) || '';
+    lb.addEventListener('click', function (ev) {
+      ev.stopPropagation();
+      if (LCLICK) {
+        var t = null;
+        try { t = document.querySelector(LCLICK); } catch (e) {}
+        if (t && t.tagName === 'SELECT') {
+          var h2 = '<div class="t">' + T[2] + '</div>';
+          for (var oi = 0; oi < t.options.length; oi++) {
+            var o = t.options[oi];
+            h2 += '<a role="menuitem" href="#" data-ix="' + oi + '"' + (o.value === t.value ? ' class="cur"' : '') + '>' + ((o.textContent || o.value).trim()) + '</a>';
+          }
+          menu.innerHTML = h2;
+          menu.querySelectorAll('a[data-ix]').forEach(function (a) {
+            a.addEventListener('click', function (ev2) {
+              ev2.preventDefault();
+              var o2 = t.options[Number(a.getAttribute('data-ix'))];
+              if (!o2) return;
+              t.value = o2.value;
+              t.dispatchEvent(new Event('change', { bubbles: true }));
+              menu.classList.remove('on');
+            });
+          });
+          toggle(menu);
+          return;
+        }
+        if (t) { t.click(); return; }
+      }
+      var items = collect();
+      if (!items.length) { location.href = '/'; return; }
+      var html = '<div class="t">' + T[2] + '</div>';
+      items.forEach(function (it) {
+        html += '<a role="menuitem" href="' + it.href + '"' + (it.cur ? ' class="cur" aria-current="true"' : '') + '>' + it.label + '</a>';
+      });
+      menu.innerHTML = html;
+      toggle(menu);
+    });
+    document.addEventListener('click', function (ev) {
+      if (!menu.contains(ev.target) && !bar.contains(ev.target)) menu.classList.remove('on');
+    });
+
+    try {
+      var inp = document.querySelector('input[type="search"],input[placeholder]');
+      if (inp) {
+        var holder = inp.closest('form') || inp.parentElement;
+        for (var hi = 0; holder && hi < 3; hi++) {
+          var hr = holder.getBoundingClientRect();
+          if (hr.top < 90 && hr.width > 60) {
+            var curM = parseFloat(getComputedStyle(holder).marginLeft) || 0;
+            if (curM < 100 && window.innerWidth >= 720) holder.style.marginLeft = '120px';
+            break;
+          }
+          holder = holder.parentElement;
+        }
+      }
+    } catch (e) {}
+    try {
+      var hdr = document.querySelector('header');
+      if (hdr) {
+        var inner = (hdr.firstElementChild && hdr.firstElementChild.children.length > 1) ? hdr.firstElementChild : hdr;
+        var cur = parseFloat(getComputedStyle(inner).paddingLeft) || 0;
+        var need = a11y ? 168 : 112;
+        if (cur < need - 4 && window.innerWidth >= 720) inner.style.paddingLeft = need + 'px';
+      }
+    } catch (e) {}
+
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build);
+  else build();
+  function rehide() {
+    if (!HIDE) return;
+    HIDE.split(',').forEach(function (sel) {
+      sel = sel.trim(); if (!sel) return;
+      try { document.querySelectorAll(sel).forEach(function (el) { el.style.setProperty('display', 'none', 'important'); }); } catch (e) {}
+    });
+  }
+  [600, 1500, 3000, 6000, 10000].forEach(function (t) { setTimeout(rehide, t); });
+  try {
+    new MutationObserver(function () { rehide(); }).observe(document.body, { childList: true, subtree: true });
+  } catch (e) {}
+})();
+
+/* v1.2 — شريط سامي: (أ) لو الصفحة عليها data-space نحجز له شريط فوق المحتوى، (ب) غير كده ما يغطيش أي زرار أو لينك. */
+(function () {
+  if (window.__samiBarFix) return;
+  window.__samiBarFix = 1;
+  var sc = document.querySelector('script[src*="sami-header.js"]');
+  var SPACE = !!(sc && sc.hasAttribute('data-space'));
+  function reserve() {
+    if (!SPACE || document.getElementById('sami-bar-space-el')) return;
+    var bar = document.querySelector('.sami-headbar');
+    if (!bar || !document.body) return;
+    var sp = document.createElement('div');
+    sp.id = 'sami-bar-space-el';
+    sp.setAttribute('aria-hidden', 'true');
+    sp.style.cssText = 'height:' + Math.round(bar.getBoundingClientRect().height + 16) + 'px';
+    document.body.insertBefore(sp, document.body.firstChild);
+  }
+  function fix() {
+    var bar = document.querySelector('.sami-headbar');
+    if (!bar) return;
+    if (SPACE) { reserve(); return; }
+    for (var pass = 0; pass < 3; pass++) {
+      var r = bar.getBoundingClientRect();
+      if (!r.width) return;
+      var hit = null;
+      var els = document.querySelectorAll('a,button,input,select,textarea,[role="button"]');
+      for (var i = 0; i < els.length; i++) {
+        var el = els[i];
+        if (bar.contains(el) || el.contains(bar)) continue;
+        var cs = getComputedStyle(el);
+        if (cs.display === 'none' || cs.visibility === 'hidden' || cs.opacity === '0') continue;
+        var b = el.getBoundingClientRect();
+        if (b.width < 8 || b.height < 8 || b.height > 120) continue;
+        if (b.top > window.innerHeight * 0.55) continue;
+        if (b.right > r.left - 6 && b.left < r.right + 6 && b.bottom > r.top - 6 && b.top < r.bottom + 6) { hit = b; break; }
+      }
+      if (!hit) return;
+      var cur = parseFloat(getComputedStyle(bar).top) || 8;
+      var next = Math.round(cur + (hit.bottom - r.top) + 12);
+      if (next > window.innerHeight * 0.4) return;
+      bar.style.top = next + 'px';
+    }
+  }
+  function later(t) { setTimeout(fix, t); }
+  if (document.readyState !== 'loading') { later(200); } else { addEventListener('DOMContentLoaded', function () { later(200); }); }
+  addEventListener('load', function () { later(300); });
+  later(1200); later(2500);
+})();

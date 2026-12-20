@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rawafed-dio.pages.dev/sitemap.xml
