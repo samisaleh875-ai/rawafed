@@ -57,12 +57,20 @@
     for (k in FALLBACK) if (!out[k] || !out[k][1]) out[k] = FALLBACK[k];
     return out;
   }
-  var SITE_ICON = (function () {
-    var m = document.querySelector('img[src*="/brand/"][src*="header.webp"]');
-    return m ? m.getAttribute('src') : '/brand/rawafed-v1/header.webp';
-  })();
   function themeIcon() {
-    return '<img class="si-site-ico" src="' + SITE_ICON + '" alt="" width="34" height="34" decoding="async">';
+    var pal = palettes(), seq = ORDER.filter(function (k) { return pal[k]; }).slice(0, 4);
+    /* أربع شرائح داخل المربع: كل شريحة بلون ثيم حقيقي، وبتتقري من theme.css */
+    var paths = [
+      'M12 3h4.6A4.4 4.4 0 0 1 21 7.4V12h-9z',
+      'M21 12v4.6A4.4 4.4 0 0 1 16.6 21H12v-9z',
+      'M12 21H7.4A4.4 4.4 0 0 1 3 16.6V12h9z',
+      'M3 12V7.4A4.4 4.4 0 0 1 7.4 3H12v9z'
+    ];
+    var shapes = seq.map(function (k, i) {
+      return '<path d="' + paths[i] + '" fill="' + pal[k][1] + '" stroke="none"/>';
+    }).join('');
+    return '<svg class="' + CSS + ' si-theme" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+      '<rect x="3" y="3" width="18" height="18" rx="5.2"/>' + shapes + '</svg>';
   }
 
   function store() {

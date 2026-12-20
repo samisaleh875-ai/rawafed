@@ -48,7 +48,3 @@ html[dir="rtl"] .si-btn:hover .si-dir,html[dir="rtl"] .si-btn:focus-visible .si-
   color:inherit!important;border-radius:12px}
 .si-host:hover,.si-host:focus-visible{background:color-mix(in srgb,currentColor 12%,transparent)!important}
 .si-host .si{width:22px;height:22px}
-
-/* شعار الموقع داخل زر الألوان */
-.si-site-ico{display:block;width:28px;height:28px;object-fit:contain;border-radius:7px;flex:none}
-.si-theme-btn{display:inline-flex;align-items:center;justify-content:center;overflow:hidden}
