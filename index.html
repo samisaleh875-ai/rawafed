@@ -38,6 +38,15 @@
 <style>.search .btn{background:#fffdf8;color:#1d2a24;border:2px solid #fffdf8}.search .btn:hover{background:#f6f0e4;color:#1d2a24}</style>
 <link rel="stylesheet" href="/sami-themes.css">
 <link rel="stylesheet" href="/sami-icons.css">
+<style id="sami-site-identity">
+.sami-site-logo{display:inline-block;flex:0 0 42px;width:42px;height:42px;border-radius:12px;background-image:url('/brand/sami-site-logos/sprite.svg');background-size:400% 400%;background-position:0% 0%;background-repeat:no-repeat;border:1px solid rgba(255,255,255,.28);box-shadow:0 2px 9px rgba(0,0,0,.18)}
+.stdhdr-name{display:inline-flex!important;align-items:center;gap:8px}
+.sami-site-logo-small{width:34px;height:34px;flex-basis:34px;border-radius:9px;box-shadow:none}
+.stdhdr-colors{width:42px;height:42px;min-width:42px;display:inline-flex!important;align-items:center;justify-content:center}
+.stdhdr-colors img{display:none!important}
+.si-bar{display:none!important}
+@media(max-width:430px){.sami-site-logo{width:36px;height:36px;flex-basis:36px}.stdhdr-colors{width:40px;height:40px;min-width:40px}}
+</style>
 </head>
 <body>
 <style>/* ===== الهيدر المعياري — الأنماط =====
@@ -133,7 +142,7 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
      الأيقونات كلها من Lucide بمساراتها الأصلية — ممنوع ترسم أي أيقونة بإيدك. -->
 <header class="stdhdr" id="stdHeader" style="background:#0b1d27;color:#fff">
   <div class="stdhdr-right">
-    <a class="stdhdr-name" href="/">روافد</a>
+    <a class="stdhdr-name" href="/"><span class="sami-site-logo" aria-hidden="true"></span><span>روافد</span></a>
     <button class="stdhdr-btn stdhdr-fav" id="stdFav" type="button" aria-label="أضف للمفضلة" title="أضف للمفضلة">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
       <span>أضف للمفضلة</span>
@@ -145,9 +154,7 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
     </button>
     <!-- أيقونة الألوان = أيقونة الموقع اللي سامي بعتها — ممنوع التغيير -->
-    <button class="stdhdr-btn stdhdr-colors" id="stdColors" type="button" aria-label="الألوان" title="الألوان">
-      <img src="/icon-192.png" alt="">
-    </button>
+    <button class="stdhdr-btn stdhdr-colors" id="stdColors" type="button" aria-label="الألوان" title="الألوان"><span class="sami-site-logo sami-site-logo-small" aria-hidden="true"></span></button>
     <button class="stdhdr-btn" id="stdLang" type="button" aria-label="اللغات" title="اللغات">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
     </button>
