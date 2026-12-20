@@ -5,7 +5,6 @@
 
   var ROOT = document.documentElement;
   var CSS = 'si', CLS = 'si-btn';
-  var EXTRA_CSS_UNUSED = '.si-colors-ico{width:26px!important;height:26px!important;max-width:26px!important;max-height:26px!important;object-fit:contain!important;display:block!important;border-radius:6px}';
   var P = {
     back:     'M15 5l-7 7 7 7',
     forward:  'M9 5l7 7-7 7',
@@ -58,9 +57,6 @@
     return out;
   }
   function themeIcon() {
-    /* قاعدة سامي (نهائية): أيقونة الألوان = ملفه هو، مش حرف ومش رسم من عندنا */
-    var SAMI_COLORS = 'https://samisaleh875-ai.github.io/brand/jannat-v1/colors-jannat-256.png';
-    return '<img class="' + CSS + ' si-site-ico si-colors-ico" src="' + SAMI_COLORS + '" alt="" width="26" height="26" decoding="async" style="width:26px!important;height:26px!important;min-width:26px!important;min-height:26px!important;max-width:26px!important;max-height:26px!important;aspect-ratio:1/1;border-radius:6px;object-fit:contain;display:block">';
     var _src = (function () {
       try {
         var m = document.querySelector('img[src*="/brand/"][src*="header.webp"]');
@@ -453,9 +449,6 @@
       if (!host.querySelector('.si-settings-btn')) host.appendChild(st);
       return host;
     }
-    /* قرار main (٢٠ ديسمبر): الشريط العايم بشش أزرار بيتشال. التحكم في الإتاحة والألوان مكانه sami-a11y.js */
-    var SHOW_BAR = false;
-    if (!SHOW_BAR) return null;
     if (document.querySelector('.si-bar')) return null;
     var b = document.createElement('div');
     b.className = 'si-bar'; b.setAttribute('role', 'toolbar'); b.setAttribute('aria-label', 'أدوات الصفحة');
