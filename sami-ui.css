@@ -17,11 +17,12 @@
 .samiui-footer .samiui-counters *{font-size:11px!important}
 .samiui-footer .samiui-copy{font-size:12px;opacity:.9}
 
-/* ── شريط التنقّل: رجوع · تقدم · أعلى · أسفل — نفس الشكل في كل موقع ── */
-.samiui-nav{position:fixed;z-index:99999;inset-inline-end:10px;bottom:86px;display:flex;flex-direction:column;gap:6px}
-.samiui-nav button{width:40px;height:40px;border-radius:11px;border:1px solid rgba(0,0,0,.16);background:#fff;color:#123a34;
-  box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer;font:700 16px/1 system-ui,Tahoma,sans-serif;display:grid;place-items:center;padding:0}
-.samiui-nav button:disabled{opacity:.4;cursor:default}
+/* ── شريط التنقّل: رجوع · تقدم · أعلى · أسفل — شريط أفقي أسفل الصفحة، نفس الشكل في كل موقع ── */
+.samiui-nav{position:fixed;z-index:99999;inset-inline:0;bottom:0;display:flex;flex-direction:row;justify-content:center;align-items:center;gap:10px;
+  padding:7px 10px calc(7px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.97);border-top:1px solid rgba(0,0,0,.12);
+  box-shadow:0 -4px 16px rgba(0,0,0,.10);backdrop-filter:saturate(1.2) blur(6px)}
+.samiui-nav button{width:44px;height:44px;border-radius:12px;border:1px solid rgba(0,0,0,.16);background:#fff;color:#123a34;
+  box-shadow:0 2px 8px rgba(0,0,0,.10);cursor:pointer;font:700 18px/1 system-ui,Tahoma,sans-serif;display:grid;place-items:center;padding:0}
+.samiui-nav button:disabled{opacity:.35;cursor:default}
 .samiui-nav button:focus-visible{outline:3px solid #0759c4;outline-offset:2px}
-@media (max-width:420px){.samiui-nav button{width:38px;height:38px}.samiui-nav{bottom:92px;gap:5px}}
 @media print{.samiui-nav{display:none}}
