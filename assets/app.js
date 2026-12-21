@@ -348,7 +348,7 @@
 
     var cp = document.createElement("p");
     cp.className = "labcopy";
-    cp.textContent = "© ٢٠٢٦ سامي صالح — جميع الحقوق محفوظة";
+    cp.textContent = "© 2026 سامي صالح — جميع الحقوق محفوظة";
     box.appendChild(cp);
 
     labOut.innerHTML = "";

@@ -5,7 +5,6 @@
 
   var ROOT = document.documentElement;
   var CSS = 'si', CLS = 'si-btn';
-  var EXTRA_CSS_UNUSED = '.si-colors-ico{width:26px!important;height:26px!important;max-width:26px!important;max-height:26px!important;object-fit:contain!important;display:block!important;border-radius:6px}';
   var P = {
     back:     'M15 5l-7 7 7 7',
     forward:  'M9 5l7 7-7 7',
@@ -24,8 +23,9 @@
 
   function svg(name, extra) {
     if (name === 'a11y') return '<svg class="' + CSS + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
-      '<text x="12" y="16.8" text-anchor="middle" font-size="12.5" font-weight="800" ' +
-      'font-family="system-ui,Tahoma,Arial,sans-serif" style="fill:currentColor;stroke:none">Aa</text></svg>';
+      '<circle cx="12" cy="5.9" r="2.2" fill="currentColor" stroke="none"/>' +
+      '<path d="M12 9.2v5.4"/><path d="M7.4 11c3 1.2 6.2 1.2 9.2 0"/>' +
+      '<path d="M12 14.6 9.4 20.4"/><path d="M12 14.6 14.6 20.4"/></svg>';
     var d = P[name] || '';
     var body = '<path d="' + d + '"/>';
     if (KNOBS[name]) body += KNOBS[name].map(function (c) {
@@ -36,9 +36,9 @@
   }
 
   /* الأربع ألوان: بتتقري من theme.css نفسها (CSSOM)، وأي رقم مكتوب هنا احتياطي بس */
-  var FALLBACK = { bronze: ['#8a5a30', '#a8763f'], gold: ['#7d5430', '#b3893f'], emerald: ['#0b5a46', '#0d6b52'], sky: ['#17607e', '#1b6d8c'], sand: ['#8b6b34', '#a9853f'], olive: ['#5f6b2a', '#7c8a3a'], rose: ['#9d3b52', '#c25b74'], amber: ['#a8681a', '#c98429'], turquoise: ['#0f6f6a', '#15938c'], navy: ['#3a6ea5', '#4f86c0'], violet: ['#5b3f9e', '#7a5fc0'], charcoal: ['#6b7a86', '#8b9aa6'], night: ['#2f6f8f', '#4a90b0'] };
-  var NAMES = { bronze: 'برونزي', gold: 'ذهبي', emerald: 'زمردي', sky: 'سماوي', sand: 'رملي', olive: 'زيتوني', rose: 'وردي', amber: 'عنبري', turquoise: 'فيروزي', navy: 'كحلي', violet: 'بنفسجي', charcoal: 'فحمي', night: 'ليلي' };
-  var ORDER = ['bronze', 'gold', 'emerald', 'sky', 'sand', 'olive', 'rose', 'amber', 'turquoise', 'navy', 'violet', 'charcoal', 'night'];
+  var FALLBACK = { gold: ['#7d5430', '#b3893f'], emerald: ['#0b5a46', '#0d6b52'], bronze: ['#8a5a30', '#a8763f'], sky: ['#17607e', '#1b6d8c'] };
+  var NAMES = { gold: 'ذهبي', emerald: 'زمردي', bronze: 'برونزي', sky: 'سماوي' };
+  var ORDER = ['bronze', 'gold', 'emerald', 'sky'];
   function palettes() {
     var out = {}, k;
     try {
@@ -58,19 +58,6 @@
     return out;
   }
   function themeIcon() {
-    /* قاعدة سامي (نهائية): أيقونة الألوان = ملفه هو، مش حرف ومش رسم من عندنا */
-    var SAMI_COLORS = 'https://samisaleh875-ai.github.io/brand/jannat-v1/colors-jannat-256.png';
-    return '<img class="' + CSS + ' si-site-ico si-colors-ico" src="' + SAMI_COLORS + '" alt="" width="26" height="26" decoding="async" style="width:26px!important;height:26px!important;min-width:26px!important;min-height:26px!important;max-width:26px!important;max-height:26px!important;aspect-ratio:1/1;border-radius:6px;object-fit:contain;display:block">';
-    var _src = (function () {
-      try {
-        var m = document.querySelector('img[src*="/brand/"][src*="header.webp"]');
-        if (m) return m.getAttribute('src');
-        var l = document.querySelector('link[rel="apple-touch-icon"]') || document.querySelector('link[rel~="icon"]');
-        var h = l && (l.getAttribute('href') || '');
-        return (h && !/^data:/i.test(h)) ? h : null;
-      } catch (e) { return null; }
-    })();
-    if (_src) return '<img class="' + CSS + ' si-site-ico" src="' + _src + '" alt="" width="26" height="26" decoding="async" style="width:26px;height:26px;border-radius:7px;object-fit:cover;display:block">';
     var pal = palettes(), seq = ORDER.filter(function (k) { return pal[k]; }).slice(0, 4);
     /* أربع شرائح داخل المربع: كل شريحة بلون ثيم حقيقي، وبتتقري من theme.css */
     var paths = [
@@ -86,283 +73,6 @@
       '<rect x="3" y="3" width="18" height="18" rx="5.2"/>' + shapes + '</svg>';
   }
 
-
-  /* ---- إصلاح التباين v2: كمبوزيت الخلفيات الشفافة + تجاهل العناصر المخفية + 4.5:1 ---- */
-  function _parse(str) {
-    if (!str) return null;
-    str = String(str).trim();
-    var m = str.match(/^#([0-9a-f]{3})$/i);
-    if (m) return [parseInt(m[1][0] + m[1][0], 16), parseInt(m[1][1] + m[1][1], 16), parseInt(m[1][2] + m[1][2], 16), 1];
-    m = str.match(/^#([0-9a-f]{6})$/i);
-    if (m) return [parseInt(m[1].substr(0, 2), 16), parseInt(m[1].substr(2, 2), 16), parseInt(m[1].substr(4, 2), 16), 1];
-    m = str.match(/rgba?\(([^)]+)\)/i);
-    if (m) {
-      var p = m[1].split(',');
-      var a = p.length > 3 ? parseFloat(p[3]) : 1;
-      if (a === 0) return null;
-      return [parseFloat(p[0]), parseFloat(p[1]), parseFloat(p[2]), a];
-    }
-    return null;
-  }
-  function _str(c) { return 'rgb(' + c[0] + ',' + c[1] + ',' + c[2] + ')'; }
-  function _over(t, b) {
-    var a = t[3];
-    return [Math.round(t[0] * a + b[0] * (1 - a)), Math.round(t[1] * a + b[1] * (1 - a)), Math.round(t[2] * a + b[2] * (1 - a)), 1];
-  }
-  function _comp(chain) {
-    var base = [255, 255, 255, 1];
-    for (var i = chain.length - 1; i >= 0; i--) base = _over(chain[i], base);
-    return base;
-  }
-  function _lum(c) {
-    function f(x) { x = x / 255; return x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4); }
-    return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]);
-  }
-  function _ratioArr(a, b) {
-    var l1 = _lum(a), l2 = _lum(b);
-    var hi = Math.max(l1, l2), lo = Math.min(l1, l2);
-    return (hi + 0.05) / (lo + 0.05);
-  }
-  function _ratio(a, b) {
-    var x = _parse(a), y = _parse(b);
-    if (!x || !y) return null;
-    return _ratioArr(x, y);
-  }
-  function _bgOf(el) {
-    var chain = [], n = el;
-    while (n && n.nodeType === 1) {
-      var cs = getComputedStyle(n);
-      var im = cs.backgroundImage || 'none';
-      if (im !== 'none') {
-        if (/url\(/i.test(im)) return { list: [], image: true };
-        var stops = [], m2, re = /rgba?\([^)]+\)/gi;
-        while ((m2 = re.exec(im))) {
-          var c0 = _parse(m2[0]);
-          if (c0) { stops.push(c0); } else { stops.push([0, 0, 0, 0]); }
-        }
-        if (!stops.length) return { list: [], image: true };
-        var below = _comp(chain);
-        var outs = [];
-        var lo = 1, hi = 0;
-        for (var s = 0; s < stops.length; s++) {
-          var cc = _over(stops[s], below);
-          outs.push(_str(cc));
-          var lv = _lum(cc);
-          if (lv < lo) lo = lv;
-          if (lv > hi) hi = lv;
-        }
-        return { list: outs, image: false, mixed: (lo < 0.2 && hi > 0.55) };
-      }
-      var c = _parse(cs.backgroundColor);
-      if (c) {
-        chain.push(c);
-        if (c[3] >= 0.999) break;
-      }
-      n = n.parentElement;
-    }
-    return { list: [_str(_comp(chain))], image: false };
-  }
-  function _visible(el) {
-    try {
-      var cs = getComputedStyle(el);
-      if (cs.visibility === 'hidden' || cs.display === 'none') return false;
-      if (parseFloat(cs.opacity) === 0) return false;
-      if (cs.clip && cs.clip !== 'auto' && /rect\(0/.test(cs.clip)) return false;
-      if (cs.clipPath && cs.clipPath !== 'none' && /inset\(50%/.test(cs.clipPath)) return false;
-      var r = el.getBoundingClientRect();
-      if (r.width <= 1 || r.height <= 1) return false;
-      if (el.getClientRects().length === 0) return false;
-    } catch (e) { return true; }
-    return true;
-  }
-  function _minRatio(fg, list) {
-    var worst = null;
-    for (var i = 0; i < list.length; i++) {
-      var r = _ratio(fg, list[i]);
-      if (r === null) continue;
-      if (worst === null || r < worst) worst = r;
-    }
-    return worst;
-  }
-
-  /* ---- توحيد الأسطح: كل خلفية ثابتة في الموقع تتحوّل لسطح من الباليتة ---- */
-  function _surfLum(el) {
-    var cs = getComputedStyle(el);
-    var im = cs.backgroundImage || 'none';
-    var cands = [];
-    if (im !== 'none') {
-      var m2, re = /rgba?\([^)]+\)/gi;
-      while ((m2 = re.exec(im))) { var c = _parse(m2[0]); if (c) cands.push(c); }
-      if (!cands.length) return null;
-    } else {
-      var c2 = _parse(cs.backgroundColor);
-      if (!c2) return null;
-      cands.push(c2);
-    }
-    var sum = 0;
-    for (var i = 0; i < cands.length; i++) sum += _lum(cands[i]);
-    return sum / cands.length;
-  }
-  function surfaceFix() {
-    if (!ROOT.getAttribute('data-jqt')) return 0;
-    var css = getComputedStyle(ROOT);
-    var hd1 = (css.getPropertyValue('--si-hd1') || '').trim();
-    var hd2 = (css.getPropertyValue('--si-hd2') || '').trim();
-    var bg = (css.getPropertyValue('--si-bg') || '').trim();
-    var card = (css.getPropertyValue('--si-card') || '').trim();
-    if (!hd1 || !bg || !card) return 0;
-    var vw = Math.max(1, innerWidth), vh = Math.max(1, innerHeight);
-    var vpArea = vw * vh;
-    var els = document.querySelectorAll('body *');
-    var changed = 0;
-    for (var i = 0; i < els.length; i++) {
-      var el = els[i];
-      var tag = el.tagName.toLowerCase();
-      if (tag === 'img' || tag === 'svg' || tag === 'video' || tag === 'canvas' || tag === 'iframe') continue;
-      if (el.closest && (el.closest('svg') || el.closest('script') || el.closest('style'))) continue;
-      if (el.closest && el.closest('header,nav')) continue;
-      if (el.closest && el.closest('.si-theme-pop,.si-theme-btn,.si-bar,.si-grid13-g,.si-grid13-x,.jn-sw-b,[data-k],#stdColors,#jnColors,.sc-colorpanel,.sc-colorbtn')) continue;
-      if (el.matches && el.matches('.rb-apk,a.appdl,#stdSearchMsg')) {
-        var tgtApk = 'linear-gradient(165deg,' + hd1 + ',' + hd2 + ')';
-        if (el.style.getPropertyValue('background-image') !== tgtApk) {
-          el.style.setProperty('background-image', tgtApk, 'important');
-          el.style.setProperty('background-color', 'transparent', 'important');
-          el.style.setProperty('color', '#fdf9ee', 'important');
-          changed++;
-        }
-        continue;
-      }
-      var cs = getComputedStyle(el);
-      var clip0 = cs.webkitBackgroundClip || cs.backgroundClip || '';
-      var fill0 = cs.webkitTextFillColor || '';
-      var f0 = _parse(fill0), c0a = _parse(cs.color);
-      if (/text/i.test(clip0) || (f0 && f0[3] < 0.2) || (c0a && c0a[3] < 0.2)) continue;
-      var im = cs.backgroundImage || 'none';
-      var col = cs.backgroundColor || '';
-      var hasGrad = im !== 'none' && !/url\(/i.test(im);
-      var hasUrl = im !== 'none' && /url\(/i.test(im);
-      if (hasUrl) continue;
-      var colParsed = _parse(col);
-      if (!hasGrad && !colParsed) continue;
-      if (!el.__si0) el.__si0 = { img: im, color: col };
-      var L = _surfLum(el);
-      if (L === null) continue;
-      var r = el.getBoundingClientRect();
-      var area = Math.max(0, r.width) * Math.max(0, r.height);
-      var target;
-      if (L < 0.32) {
-        target = 'linear-gradient(135deg,' + hd1 + ',' + hd2 + ')';
-      } else {
-        target = area >= vpArea * 0.25 ? bg : card;
-      }
-      if (target.indexOf('gradient') === 0) {
-        if (el.style.getPropertyValue('background-image') !== target) {
-          el.style.setProperty('background-image', target, 'important');
-          el.style.setProperty('background-color', 'transparent', 'important');
-          changed++;
-        }
-      } else {
-        if (el.style.getPropertyValue('background-color') !== target) {
-          el.style.setProperty('background-color', target, 'important');
-          el.style.setProperty('background-image', 'none', 'important');
-          changed++;
-        }
-      }
-    }
-    return changed;
-  }
-  window.__siSurfaceFix = surfaceFix;
-
-
-  /* لون النص حسب الباليتة نفسها — للأسطح المختلطة (تدرّج فيه فاتح وغامق مع بعض) */
-  function paletteTextColour() {
-    var css = getComputedStyle(ROOT);
-    var ink = (css.getPropertyValue('--si-ink') || '').trim();
-    var bg = _parse((css.getPropertyValue('--si-bg') || '').trim());
-    var card = (css.getPropertyValue('--si-card') || '').trim();
-    if (ink && _parse(ink)) return ink;
-    return _lum(bg) < 0.4 ? (card || '#ffffff') : '#111111';
-  }
-  function contrastFix() {
-    if (!ROOT.getAttribute('data-jqt')) return 0;
-    var css = getComputedStyle(ROOT);
-    var cands = ['--si-ink', '--si-card', '--si-bg', '--si-hd1', '--si-muted'].map(function (v) {
-      return (css.getPropertyValue(v) || '').trim();
-    }).filter(function (v) { return !!v; });
-    cands.push('#ffffff', '#111111');
-    var els = document.querySelectorAll('p,h1,h2,h3,h4,h5,h6,li,small,strong,b,em,a,td,th,label,figcaption,blockquote,button,span,div');
-    var fixed = 0;
-    for (var i = 0; i < els.length; i++) {
-      var el = els[i];
-      if (el.closest && (el.closest('svg') || el.closest('script') || el.closest('style') || el.closest('[aria-hidden="true"]'))) continue;
-      var own = '';
-      for (var k = 0; k < el.childNodes.length; k++) {
-        var nd = el.childNodes[k];
-        if (nd.nodeType === 3 && nd.nodeValue && nd.nodeValue.replace(/\s+/g, '').length > 1) { own = nd.nodeValue; break; }
-      }
-      var iconOnly = false;
-      if (!own) {
-        var sv = el.querySelector ? el.querySelector('svg,img') : null;
-        if (sv && el.getBoundingClientRect().width > 6) iconOnly = true; else continue;
-      }
-      if (!_visible(el)) continue;
-      var csEl = getComputedStyle(el);
-      var clip = csEl.webkitBackgroundClip || csEl.backgroundClip || '';
-      var fillC = csEl.webkitTextFillColor || '';
-      var fA = _parse(fillC), cA = _parse(csEl.color);
-      var transparentText = /text/i.test(clip) || (fA && fA[3] < 0.2) || (cA && cA[3] < 0.2);
-      if (transparentText) {
-        var bgP = _bgOf(el.parentElement || el);
-        if (bgP.list.length) {
-          var bestT = null, bestTR = 0;
-          if (bgP.mixed) {
-            bestT = paletteTextColour();
-          } else {
-            for (var ci = 0; ci < cands.length; ci++) {
-              var rrT = _minRatio(cands[ci], bgP.list);
-              if (rrT !== null && rrT > bestTR) { bestTR = rrT; bestT = cands[ci]; }
-            }
-          }
-          if (bestT) {
-            el.style.setProperty('background-image', 'none', 'important');
-            el.style.setProperty('background-color', 'transparent', 'important');
-            el.style.setProperty('-webkit-background-clip', 'border-box', 'important');
-            el.style.setProperty('background-clip', 'border-box', 'important');
-            el.style.setProperty('color', bestT, 'important');
-            el.style.setProperty('-webkit-text-fill-color', bestT, 'important');
-            fixed++;
-          }
-        }
-        continue;
-      }
-      var fg = csEl.color;
-      var bg = _bgOf(el);
-      if (!bg.list.length) continue;
-      var r = _minRatio(fg, bg.list);
-      if (r === null || r >= 4.5) continue;
-      var best = null, bestR = r;
-      if (bg.mixed) {
-        best = paletteTextColour();
-      } else {
-        for (var c = 0; c < cands.length; c++) {
-          var rr = _minRatio(cands[c], bg.list);
-          if (rr !== null && rr > bestR) { bestR = rr; best = cands[c]; }
-        }
-      }
-      if (best) {
-        el.style.setProperty('color', best, 'important');
-        if (el.style.getPropertyValue('-webkit-text-fill-color')) el.style.setProperty('-webkit-text-fill-color', best, 'important');
-        fixed++;
-      }
-    }
-    return fixed;
-  }
-  window.__siContrastFix = contrastFix;
-  try {
-    setTimeout(function () { if (window.__siSurfaceFix) surfaceFix(); contrastFix(); }, 1800);
-    setTimeout(function () { if (window.__siSurfaceFix) surfaceFix(); contrastFix(); }, 3200);
-  } catch (e) {}
-
   function store() {
     try { return JSON.parse(localStorage.getItem('sami.a11y.v2')) || {}; } catch (e) { return {}; }
   }
@@ -370,7 +80,6 @@
     var s = store(); s.palette = key;
     try { localStorage.setItem('sami.a11y.v2', JSON.stringify(s)); } catch (e) {}
     ROOT.setAttribute('data-jqt', key);
-    try { setTimeout(function () { if (window.__siSurfaceFix) surfaceFix(); contrastFix(); }, 30); } catch (e) {}
   }
   function curPalette() {
     return ROOT.getAttribute('data-jqt') || store().palette || 'bronze';
@@ -390,39 +99,14 @@
     var el = document.createElement('div');
     el.className = 'si-theme-pop'; el.setAttribute('role', 'group'); el.setAttribute('aria-label', 'ألوان الموقع');
     var pal = palettes(), cur = curPalette();
-    el.className = 'si-theme-pop si-grid13';
-    el.style.gridTemplateColumns = '1fr';
-    el.style.gap = '6px';
-    el.style.padding = '28px 10px 10px';
-    el.style.width = '248px';
-    el.style.maxWidth = 'calc(100vw - 16px)';
-    el.style.boxSizing = 'border-box';
-    var xb = document.createElement('button');
-    xb.type = 'button';
-    xb.className = 'si-grid13-x';
-    xb.innerHTML = '&times;';
-    xb.setAttribute('aria-label', 'إغلاق');
-    xb.style.cssText = 'position:absolute;top:2px;inset-inline-end:6px;width:26px;height:26px;border:0;background:transparent;font-size:20px;line-height:1;cursor:pointer;color:inherit;padding:0';
-    xb.addEventListener('click', function (e) { e.stopPropagation(); closePop(); });
-    el.appendChild(xb);
-    var grid = document.createElement('div');
-    grid.className = 'si-grid13-g';
-    grid.style.cssText = 'display:grid;grid-template-columns:repeat(5,1fr);gap:8px;width:100%';
     ORDER.forEach(function (k) {
       if (!pal[k]) return;
       var b = document.createElement('button');
-      b.type = 'button';
-      b.setAttribute('data-k', k);
-      b.setAttribute('aria-pressed', String(k === cur));
-      b.setAttribute('aria-label', (NAMES[k] || k));
-      b.setAttribute('title', (NAMES[k] || k));
-      b.style.cssText = 'height:46px;min-width:0;padding:0;border-radius:10px;border:1px solid rgba(0,0,0,.18);cursor:pointer;display:block;'
-        + 'background:linear-gradient(135deg,' + pal[k][1] + ' 0%,' + pal[k][1] + ' 52%,' + pal[k][0] + ' 52%,' + pal[k][0] + ' 100%)';
-      if (k === cur) { b.style.outline = '3px solid currentColor'; b.style.outlineOffset = '2px'; }
-      b.addEventListener('click', function (e) { e.stopPropagation(); setPalette(k); closePop(); });
-      grid.appendChild(b);
+      b.type = 'button'; b.setAttribute('aria-pressed', String(k === cur));
+      b.innerHTML = '<i style="background:' + pal[k][1] + '"></i><span>' + (NAMES[k] || k) + '</span>';
+      b.addEventListener('click', function () { setPalette(k); closePop(); });
+      el.appendChild(b);
     });
-    el.appendChild(grid);
     document.body.appendChild(el);
     var r = anchor.getBoundingClientRect(), w = el.offsetWidth, h = el.offsetHeight;
     var left = Math.min(Math.max(8, r.left - w / 2 + r.width / 2), innerWidth - w - 8);
@@ -453,9 +137,6 @@
       if (!host.querySelector('.si-settings-btn')) host.appendChild(st);
       return host;
     }
-    /* قرار main (٢٠ ديسمبر): الشريط العايم بشش أزرار بيتشال. التحكم في الإتاحة والألوان مكانه sami-a11y.js */
-    var SHOW_BAR = false;
-    if (!SHOW_BAR) return null;
     if (document.querySelector('.si-bar')) return null;
     var b = document.createElement('div');
     b.className = 'si-bar'; b.setAttribute('role', 'toolbar'); b.setAttribute('aria-label', 'أدوات الصفحة');
@@ -571,51 +252,20 @@
     if (!host) return;
     var root = host.shadowRoot || host;
     var b = root.querySelector('button[aria-controls], button[aria-expanded]');
-    if (!b) return;
-    /* ٢٠ ديسمبر: لو الزر أصلاً «Aa» نص من غير أطفال — سيبنا منه (opt-out طبيعي) */
-    if (b.childElementCount === 0 && (b.textContent || '').trim() === 'Aa') return;
-    if (b.getAttribute('data-a11y-native') === '1') return;
+    if (!b || b.querySelector('svg.' + CSS)) return;
     var lab = b.getAttribute('aria-label') || '';
-    /* ٢٠ ديسمبر: الأيقونة بقت «Aa» بدل رسمة الشخص — سامي طلب كده */
-    /* 20 Dec: any child (site logo / svg / walking person) is removed; the trigger is text only */
-    try { while (b.firstChild) b.removeChild(b.firstChild); } catch (e) {}
-    if ((b.textContent || '').trim() !== 'Aa') b.textContent = 'Aa';
-    b.style.font = '900 17px/1 system-ui,Tahoma,sans-serif';
-    b.style.display = 'flex';
-    b.style.alignItems = 'center';
-    b.style.justifyContent = 'center';
-    b.style.letterSpacing = '-0.5px';
-    b.style.minWidth = '42px';
-    b.style.minHeight = '42px';
-    b.style.padding = '0 8px';
-    b.style.borderRadius = '12px';
-    try {
-      b.style.setProperty('background', 'var(--si-card,#fdf9ee)', 'important');
-      b.style.setProperty('color', 'var(--si-ink,#141414)', 'important');
-      b.style.setProperty('border', '1px solid var(--si-line,rgba(0,0,0,.28))', 'important');
-      b.style.setProperty('font', '900 17px/1 system-ui,Tahoma,sans-serif', 'important');
-    } catch (e) {}
-    var _noop = null;
-    var g = _noop; /* مفيش svg بعد كده */
+    b.innerHTML = svg('a11y');
+    var g = b.querySelector('svg');
     if (g) { /* جوه shadow DOM مفيش CSS بتاعنا — كل حاجة inline */
       g.setAttribute('width', '22'); g.setAttribute('height', '22');
       g.style.cssText = 'width:22px;height:22px;display:block;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round';
       var head = g.querySelector('circle'); if (head) head.style.fill = 'currentColor';
     }
     b.classList.add('si-host');
+    b.style.background = 'transparent';
+    b.style.borderColor = 'transparent';
+    b.style.color = 'inherit';
     if (!b.getAttribute('title')) b.setAttribute('title', lab);
-    /* 20 Dec: keep it a readable chip - never transparent, never an icon */
-    try {
-      b.style.setProperty('background', 'var(--si-card,#fdf9ee)', 'important');
-      b.style.setProperty('color', 'var(--si-ink,#141414)', 'important');
-      b.style.setProperty('border', '2px solid var(--si-hd1,#123a34)', 'important');
-      b.style.setProperty('font', '900 17px/1 system-ui,Tahoma,sans-serif', 'important');
-      b.style.setProperty('display', 'flex', 'important');
-      b.style.setProperty('min-width', '42px', 'important');
-      b.style.setProperty('min-height', '42px', 'important');
-      b.style.setProperty('border-radius', '12px', 'important');
-      b.style.setProperty('letter-spacing', '-.5px', 'important');
-    } catch (e) {}
   }
 
   function run() {
@@ -624,8 +274,6 @@
     try { a11yTrigger(); } catch (e) {}
     try { bar(); } catch (e) {}
     if (!ROOT.getAttribute('data-jqt') && store().palette) ROOT.setAttribute('data-jqt', store().palette);
-    try { setTimeout(function () { if (window.__siSurfaceFix) surfaceFix(); contrastFix(); }, 60); } catch (e) {}
-    try { setTimeout(function () { if (window.__siSurfaceFix) surfaceFix(); contrastFix(); }, 900); } catch (e) {}
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
