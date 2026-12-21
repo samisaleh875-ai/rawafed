@@ -193,7 +193,7 @@
           var hr = holder.getBoundingClientRect();
           if (hr.top < 90 && hr.width > 60) {
             var curM = parseFloat(getComputedStyle(holder).marginLeft) || 0;
-            if (curM < 100 && hr.width < 700 && window.innerWidth >= 720) holder.style.marginLeft = '120px';
+            if (curM < 100 && window.innerWidth >= 720) holder.style.marginLeft = '120px';
             break;
           }
           holder = holder.parentElement;
@@ -205,10 +205,8 @@
       if (hdr) {
         var inner = (hdr.firstElementChild && hdr.firstElementChild.children.length > 1) ? hdr.firstElementChild : hdr;
         var cur = parseFloat(getComputedStyle(inner).paddingLeft) || 0;
-        var barEl = document.querySelector('.si-bar');
-        var barR = barEl ? Math.round(barEl.getBoundingClientRect().right) : 0;
-        var need = barR > 0 ? barR + 8 : 0;
-        if (need && cur < need - 4 && window.innerWidth >= 720) inner.style.paddingLeft = need + 'px';
+        var need = a11y ? 168 : 112;
+        if (cur < need - 4 && window.innerWidth >= 720) inner.style.paddingLeft = need + 'px';
       }
     } catch (e) {}
 
