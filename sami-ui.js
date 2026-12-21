@@ -14,9 +14,9 @@
 
   /* شريط التنقّل — رجوع/تقدم في التاريخ، وأعلى/أسفل في الصفحة */
   function mountNav() {
-    if (document.querySelector('.sami-nav')) return;
+    if (document.querySelector('.samiui-nav')) return;
     var nav = document.createElement('div');
-    nav.className = 'sami-nav';
+    nav.className = 'samiui-nav';
     nav.setAttribute('role', 'group');
     nav.setAttribute('aria-label', 'تنقّل سريع');
     var mk = function (label, title, fn) {
@@ -44,22 +44,22 @@
   function fixFooter() {
     var footer = document.querySelector('footer, .footer, #footer');
     if (!footer) return;
-    footer.classList.add('sami-footer');
+    footer.classList.add('samiui-footer');
     var counters = Array.prototype.slice.call(footer.querySelectorAll(COUNTER_SEL));
     if (!counters.length) return;
     // كل عناصر العدّاد في صندوق واحد، آخر حاجة قبل الحقوق
-    var box = footer.querySelector('.sami-counters');
+    var box = footer.querySelector('.samiui-counters');
     if (!box) {
       box = document.createElement('div');
-      box.className = 'sami-counters';
+      box.className = 'samiui-counters';
       footer.appendChild(box);
     }
     counters.forEach(function (el) {
-      if (el.closest('.sami-counters') === box && el.parentElement === box) return;
-      if (el.closest('.sami-counters') && el.closest('.sami-counters') !== box) return;
+      if (el.closest('.samiui-counters') === box && el.parentElement === box) return;
+      if (el.closest('.samiui-counters') && el.closest('.samiui-counters') !== box) return;
       box.appendChild(el);
     });
-    var copy = footer.querySelector('.sami-copy, .copyright, [class*="copyright"], [id*="copyright"]');
+    var copy = footer.querySelector('.samiui-copy, .copyright, [class*="copyright"], [id*="copyright"]');
     if (copy) { footer.appendChild(box); footer.appendChild(copy); }
     else { footer.appendChild(box); }
   }
