@@ -72,12 +72,24 @@
       box.appendChild(el);
     });
     var copy = footer.querySelector('.samiui-copy, .copyright, [class*="copyright"], [id*="copyright"]');
-    if (copy) { footer.appendChild(box); footer.appendChild(copy); }
-    else { footer.appendChild(box); }
+    if (!copy) {
+      // مواقع بتحط الحقوق في <span> من غير كلاس — نلاقيها بالنص
+      var cands = footer.querySelectorAll('span,p,div,small');
+      for (var i = 0; i < cands.length; i++) {
+        var t = (cands[i].textContent || '').trim();
+        if (cands[i].children.length === 0 && t && /©|جميع الحقوق|الحقوق محفوظة|all rights reserved/i.test(t)) { copy = cands[i]; break; }
+      }
+    }
+    if (copy && copy.parentElement === footer) footer.insertBefore(box, copy);
+    else if (copy) footer.appendChild(box);
+    else footer.appendChild(box);
   }
 
   ready(function () {
     try { fixFooter(); } catch (e) {}
     try { mountNav(); } catch (e) {}
+    // عدّادات بعض المواقع بتتحقن بعد التحميل — نعيد الترتيب بعدها
+    window.addEventListener('load', function () { try { fixFooter(); } catch (e) {} });
+    setTimeout(function () { try { fixFooter(); } catch (e) {} }, 1500);
   });
 })();
