@@ -1,8 +1,8 @@
 {
   "project": "rawafed",
-  "version": "11037838eeae",
-  "commit": "11037838eeaeda9ab5d3f20b5145945da3e94f32",
-  "tree_hash": "0bec1e8f1e2b2abe3070f134e831b20caa7cafb859399aa789f2dc0849b53b21",
+  "version": "e80f74a65d7a",
+  "commit": "e80f74a65d7a8c9cdabdb37b85e0b34352a0f54c",
+  "tree_hash": "838c8eaf5abf11a4bfcddc332431ddf77c02a8f8ec058e9c6ba242195ab47458",
   "files": [
     "404.html",
     "97c322496f1efff65abe43f69d9b7b14.txt",
@@ -81,7 +81,7 @@
     "terms.html",
     "terms/index.html"
   ],
-  "approved_at": "2026-12-21T18:09:46Z",
+  "approved_at": "2026-12-21T18:15:11Z",
   "approved_by": "approve.mjs",
-  "snapshot": "/workspace/fix/rawafed/.deploy/approved/11037838eeae/rawafed-11037838eeae.tar.gz"
+  "snapshot": "/workspace/fix/rawafed/.deploy/approved/e80f74a65d7a/rawafed-e80f74a65d7a.tar.gz"
 }

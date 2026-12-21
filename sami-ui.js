@@ -5,7 +5,7 @@
   if (window.__samiUiLoaded) return;
   window.__samiUiLoaded = true;
 
-  var COUNTER_SEL = '[data-counter],.counter,#counter,.counters,#counters,[id*="count"],[class*="counter"],[class*="visit"]';
+  var COUNTER_SEL = '[data-counter],.counter,#counter,.counters,#counters,[id*="count"],[class*="counter"],[class*="counts"],[class*="visit"]';
 
   function ready(fn) {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
@@ -80,9 +80,12 @@
         if (cands[i].children.length === 0 && t && /©|جميع الحقوق|الحقوق محفوظة|all rights reserved/i.test(t)) { copy = cands[i]; break; }
       }
     }
-    if (copy && copy.parentElement === footer) footer.insertBefore(box, copy);
-    else if (copy) footer.appendChild(box);
-    else footer.appendChild(box);
+    if (copy) {
+      // نرفع لأعلى عنصر جوّه الفوتر نفسه، ونحط العدادات قبله
+      var anchor = copy;
+      while (anchor.parentElement && anchor.parentElement !== footer) anchor = anchor.parentElement;
+      footer.insertBefore(box, anchor);
+    } else footer.appendChild(box);
   }
 
   ready(function () {
