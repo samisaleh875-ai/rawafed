@@ -14,7 +14,7 @@
 /* ── الفوتر: العدادات صغيرة وآخر حاجة، وبعدها الحقوق ── */
 .samiui-footer{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:18px 12px}
 .samiui-footer .samiui-counters{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;font-size:11px;line-height:1.6;opacity:.85}
-.samiui-footer .samiui-counters *{font-size:11px!important}
+.samiui-footer .samiui-counters *{font-size:11px!important;color:inherit!important}
 .samiui-footer .samiui-copy{font-size:12px;opacity:.9}
 
 /* ── شريط التنقّل: رجوع · تقدم · أعلى · أسفل — شريط أفقي أسفل الصفحة، نفس الشكل في كل موقع ── */
