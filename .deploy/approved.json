@@ -1,8 +1,8 @@
 {
   "project": "rawafed",
-  "version": "1e2b171859ac",
-  "commit": "1e2b171859ac0a3c08962147b51bacbab28b9d6f",
-  "tree_hash": "38c454b3cd6aac2f0eb19962bec8aae70e841e1b3664bf3f19e34e6e339d4a85",
+  "version": "be5e6a6f0040",
+  "commit": "be5e6a6f00408975c93d77eb1e417c86ddf7f93d",
+  "tree_hash": "d8c1647b2eafa7b0428b0650f3ee8f4ce942c9a0f02f1237624bb52b2eaab837",
   "files": [
     "404.html",
     "97c322496f1efff65abe43f69d9b7b14.txt",
@@ -62,6 +62,8 @@
     "robots.txt",
     "sami-a11y-3.js",
     "sami-a11y.js",
+    "sami-apps-block.css",
+    "sami-apps-block.js",
     "sami-color-icon.css",
     "sami-color-icon.js",
     "sami-colors.js",
@@ -85,7 +87,7 @@
     "terms.html",
     "terms/index.html"
   ],
-  "approved_at": "2026-12-21T19:27:06Z",
+  "approved_at": "2026-12-21T19:47:31Z",
   "approved_by": "approve.mjs",
-  "snapshot": "/workspace/fix/rawafed/.deploy/approved/1e2b171859ac/rawafed-1e2b171859ac.tar.gz"
+  "snapshot": "/workspace/fix/rawafed/.deploy/approved/be5e6a6f0040/rawafed-be5e6a6f0040.tar.gz"
 }

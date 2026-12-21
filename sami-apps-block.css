@@ -15,4 +15,16 @@
 .sa-desc{font-size:16px;opacity:.85;line-height:1.5}
 .sa-meta{font-size:15px;opacity:.7}
 .sa-dl{font-size:17px;font-weight:900;padding:10px 14px;border-radius:999px;background:var(--sc-accent,#0b5c88);color:#fff;flex:0 0 auto}
-@media(max-width:420px){.sa-name{font-size:18px}.sa-dl{font-size:16px;padding:9px 12px}}
+@media(max-width:520px){
+  .sami-apps{margin:18px auto 10px;padding:0 10px}
+  .sami-apps details{padding:4px 10px}
+  .sami-apps summary{font-size:19px;padding:12px 2px}
+  .sa-grid{grid-template-columns:1fr;gap:9px;padding:6px 0 16px}
+  .sa-card{display:grid;grid-template-columns:44px 1fr;grid-template-areas:"ico txt" "ico dl";gap:8px 12px;align-items:start;padding:11px;min-height:0}
+  .sa-ico{grid-area:ico;width:44px;height:44px;align-self:start}
+  .sa-txt{grid-area:txt}
+  .sa-dl{grid-area:dl;justify-self:stretch;text-align:center;font-size:16px;padding:8px 12px;align-self:center}
+  .sa-name{font-size:18px;line-height:1.4}
+  .sa-desc{font-size:15px;line-height:1.5}
+  .sa-meta{font-size:14px}
+}

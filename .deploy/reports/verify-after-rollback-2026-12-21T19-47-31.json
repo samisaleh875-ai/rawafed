@@ -1,0 +1,92 @@
+{
+  "verify": "post-deploy",
+  "version": 1,
+  "project": "rawafed",
+  "base": "https://rawafed-dio.pages.dev",
+  "ran_at": "2026-12-21T19:47:53Z",
+  "widths": [
+    360,
+    1440
+  ],
+  "pages": [
+    {
+      "page": "/",
+      "width": 360,
+      "url": "https://rawafed-dio.pages.dev/",
+      "status": 200,
+      "title": "روافد | فرص عمل ومنح دراسية ودورات مجانية متحقَّق منها",
+      "overflow": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "failedRequests": 0,
+      "badResponses": 0
+    },
+    {
+      "page": "/",
+      "width": 1440,
+      "url": "https://rawafed-dio.pages.dev/",
+      "status": 200,
+      "title": "روافد | فرص عمل ومنح دراسية ودورات مجانية متحقَّق منها",
+      "overflow": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "failedRequests": 0,
+      "badResponses": 0
+    }
+  ],
+  "api": [],
+  "icons": [
+    {
+      "path": "/favicon.ico",
+      "status": 200,
+      "content_type": "image/vnd.microsoft.icon",
+      "bytes": 3113,
+      "ok": true
+    },
+    {
+      "path": "/favicon.ico",
+      "status": 200,
+      "content_type": "image/vnd.microsoft.icon",
+      "bytes": 3113,
+      "ok": true
+    },
+    {
+      "path": "/icon-192.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 8694,
+      "ok": true
+    },
+    {
+      "path": "/icon-512.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 8226,
+      "ok": true
+    },
+    {
+      "path": "/icon-192.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 8694,
+      "ok": true
+    }
+  ],
+  "failures": [
+    {
+      "kind": "nav-overlap",
+      "msg": "شريط التنقّل بيغطي آخر الصفحة — ارتفاع الشريط 59px والمساحة أسفله 71px · آخر سطر متغطي: تحميل"
+    }
+  ],
+  "warnings": [],
+  "requests": 7,
+  "finished_at": "2026-12-21T19:47:59Z",
+  "result": "PASS",
+  "summary": {
+    "pages_checked": 2,
+    "api_checked": 0,
+    "icons_checked": 5,
+    "failures": 1,
+    "requests": 7
+  }
+}

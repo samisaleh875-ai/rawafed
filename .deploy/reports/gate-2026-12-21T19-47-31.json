@@ -1,0 +1,61 @@
+{
+  "gate": "deploy-gate",
+  "version": 1,
+  "project": "rawafed",
+  "ran_at": "2026-12-21T19:47:31Z",
+  "root": "/workspace/fix/rawafed",
+  "checks": [
+    {
+      "check": "core-files",
+      "result": "PASS",
+      "detail": "كل الملفات الأساسية موجودة (2)"
+    },
+    {
+      "check": "approved-completeness",
+      "result": "PASS",
+      "detail": "الشجرة مطابقة للمعتمدة في الوجود (82 ملف)"
+    },
+    {
+      "check": "js-syntax",
+      "result": "PASS",
+      "detail": "صفر أخطاء صياغة (13 ملف JS)"
+    },
+    {
+      "check": "html-refs",
+      "result": "PASS",
+      "detail": "كل المراجع المحلية موجودة (1128 مرجع في 41 صفحة)"
+    },
+    {
+      "check": "secrets",
+      "result": "PASS",
+      "detail": "مفيش أسرار في الشجرة"
+    },
+    {
+      "check": "corrupt-files",
+      "result": "PASS",
+      "detail": "مفيش ملفات تالفة"
+    },
+    {
+      "check": "forbidden-files",
+      "result": "PASS",
+      "detail": "مفيش ملفات ممنوعة"
+    },
+    {
+      "check": "sanity",
+      "result": "PASS",
+      "detail": "index.html 40745 بايت · 82 ملف"
+    }
+  ],
+  "failures": [],
+  "warnings": [],
+  "stats": {
+    "files": 82,
+    "approved_files": 82,
+    "missing_vs_approved": 0,
+    "html_files": 41,
+    "refs_checked": 1128
+  },
+  "tree_hash": "d8c1647b2eafa7b0428b0650f3ee8f4ce942c9a0f02f1237624bb52b2eaab837",
+  "result": "PASS",
+  "finished_at": "2026-12-21T19:47:31Z"
+}

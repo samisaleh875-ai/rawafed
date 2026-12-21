@@ -6,7 +6,7 @@
     if(document.getElementById('samiAppsBlock')) return;
     var wrap = el('section','sami-apps');
     wrap.id='samiAppsBlock';
-    wrap.innerHTML = '<details><summary><span class="sa-ic">▦</span> تطبيقاتي <b>('+APPS.length+')</b></summary><div class="sa-grid"></div></details>';
+    wrap.innerHTML = '<details open><summary><span class="sa-ic">▦</span> تطبيقاتي <b>('+APPS.length+')</b></summary><div class="sa-grid"></div></details>';
     var grid = wrap.querySelector('.sa-grid');
     APPS.forEach(function(a){
       var card = el('a','sa-card');
