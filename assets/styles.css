@@ -393,3 +393,9 @@ p,li,span,div,td,strong,b,em{overflow-wrap:anywhere!important}
 
 /* ===== سعر في شارة مستقلة تحت العنوان (١٥ ديسمبر ٢٠٢٦) ===== */
 .price-badge{display:inline-block;margin:14px 0 6px;padding:10px 22px;border-radius:14px;background:var(--green,#1f5c3f);color:#fffdf8;font-size:26px;font-weight:900;line-height:1.35;letter-spacing:0}
+
+/* إصلاح تباين (ألوان فقط) — ٢١ ديسمبر ٢٠٢٦ */
+.btn, a.btn, button.btn{color:#fffdf8!important}
+.skip:focus{color:#fffdf8!important}
+.skip{background-color:#5c4526!important}
+footer.site p.copy, footer.site p.mylinks a, footer.site p.visits, footer.site p{color:#fdf7ea!important}
