@@ -43,7 +43,7 @@
        (مش رقم مكتوب بالإيد)، وبتتحدّث لو الشريط أو الشاشة اتغيّروا */
     var applyPad = function () {
       var h = Math.ceil(nav.getBoundingClientRect().height) + 12;
-      document.body.style.paddingBottom = h + 'px';
+      document.body.style.setProperty('padding-bottom', h + 'px', 'important'); // بعض المواقع عندها padding-bottom!important
       nav.setAttribute('data-h', String(h));
     };
     applyPad();
