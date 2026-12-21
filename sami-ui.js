@@ -81,10 +81,8 @@
       }
     }
     if (copy) {
-      // نرفع لأعلى عنصر جوّه الفوتر نفسه، ونحط العدادات قبله
-      var anchor = copy;
-      while (anchor.parentElement && anchor.parentElement !== footer) anchor = anchor.parentElement;
-      footer.insertBefore(box, anchor);
+      // العدادات آخر حاجة قبل الحقوق مباشرة، في نفس المكان اللي فيه الحقوق
+      copy.parentElement.insertBefore(box, copy);
     } else footer.appendChild(box);
   }
 
