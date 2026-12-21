@@ -7,9 +7,47 @@
   "platform_project": "rawafed",
   "branch": "main",
   "deploy_root": ".",
-  "require": { "core": ["index.html", "robots.txt"], "dirs": [], "functions": false },
-  "pages": ["/"],
+  "require": {
+    "core": [
+      "index.html",
+      "robots.txt"
+    ],
+    "dirs": [],
+    "functions": false
+  },
+  "pages": [
+    "/"
+  ],
   "api": [],
-  "widths": [360, 1440],
-  "max_requests": 300
+  "widths": [
+    360,
+    1440
+  ],
+  "max_requests": 300,
+  "approved": {
+    "version": "198c2458-da72-4961-851d-f928f880df0a",
+    "commit": "9fd1523dc99aa8a010ccae7a2d3a4b86edd50476",
+    "tree_hash": "c2194ca642e7222eb4432063c0bad7fb226b7151a5c44a7d4cb0fdfeb82b44c0",
+    "files": 76,
+    "approved_at": "2026-12-21T17:16:27Z",
+    "snapshot": "/workspace/fix/rawafed/.deploy/approved/9fd1523dc99a/rawafed-9fd1523dc99a.tar.gz",
+    "deployment_id": "198c2458-da72-4961-851d-f928f880df0a",
+    "approved_by": "deploy.mjs"
+  },
+  "last_deploy": {
+    "at": "2026-12-21T17:16:27Z",
+    "by": "deploy.mjs",
+    "result": "success",
+    "deployment_id": "198c2458-da72-4961-851d-f928f880df0a",
+    "short_id": "198c2458",
+    "tree_hash": "c2194ca642e7222eb4432063c0bad7fb226b7151a5c44a7d4cb0fdfeb82b44c0",
+    "files": 76
+  },
+  "last_check": {
+    "at": "2026-12-21T17:16:27Z",
+    "result": "pass",
+    "failures": 0,
+    "report": "/workspace/fix/rawafed/.deploy/reports/verify-2026-12-21T17-16-10.json",
+    "seconds_after_deploy": 7
+  }
 }
