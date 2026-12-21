@@ -1,0 +1,15 @@
+{
+  "id": "rawafed",
+  "name_ar": "روافد",
+  "url": "https://rawafed-dio.pages.dev",
+  "repo": "samisaleh875-ai/rawafed",
+  "platform": "cloudflare-pages",
+  "platform_project": "rawafed",
+  "branch": "main",
+  "deploy_root": ".",
+  "require": { "core": ["index.html", "robots.txt"], "dirs": [], "functions": false },
+  "pages": ["/"],
+  "api": [],
+  "widths": [360, 1440],
+  "max_requests": 300
+}
