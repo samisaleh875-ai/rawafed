@@ -1,0 +1,44 @@
+{
+  "project": "rawafed",
+  "root": "/workspace/fix/rawafed",
+  "started_at": "2026-12-21T17:22:02Z",
+  "steps": [
+    {
+      "name": "gate",
+      "at": "2026-12-21T17:22:02Z",
+      "code": 0,
+      "report": "/workspace/fix/rawafed/.deploy/reports/gate-2026-12-21T17-22-02.json"
+    },
+    {
+      "name": "previous",
+      "at": "2026-12-21T17:22:03Z",
+      "deployment": "bf1f25cf"
+    },
+    {
+      "name": "deploy",
+      "at": "2026-12-21T17:22:13Z",
+      "deployment_id": "090477fa-936a-4ed9-8477-32e225f91984",
+      "url": "https://090477fa.rawafed-dio.pages.dev",
+      "short_id": "090477fa"
+    },
+    {
+      "name": "ready",
+      "at": "2026-12-21T17:22:13Z",
+      "ready": true,
+      "waited_s": 0
+    },
+    {
+      "name": "verify",
+      "at": "2026-12-21T17:22:20Z",
+      "code": 0,
+      "report": "/workspace/fix/rawafed/.deploy/reports/verify-2026-12-21T17-22-02.json"
+    }
+  ],
+  "result": "DEPLOYED",
+  "deployment_id": "090477fa-936a-4ed9-8477-32e225f91984",
+  "tree_hash": "aa6c161dec120bb5308d092d132b32806b6cf580b711dda55a28f03ab98a0d02",
+  "files": 76,
+  "finished_at": "2026-12-21T17:22:20Z",
+  "seconds": 18,
+  "verify_seconds_after_deploy": 7
+}

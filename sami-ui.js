@@ -38,6 +38,18 @@
     window.addEventListener('scroll', sync, { passive: true });
     document.body.appendChild(nav);
     sync();
+
+    /* مساحة أسفل الصفحة = ارتفاع الشريط الحقيقي بالظبط، مقيس وقت التشغيل
+       (مش رقم مكتوب بالإيد)، وبتتحدّث لو الشريط أو الشاشة اتغيّروا */
+    var applyPad = function () {
+      var h = Math.ceil(nav.getBoundingClientRect().height) + 12;
+      document.body.style.paddingBottom = h + 'px';
+      nav.setAttribute('data-h', String(h));
+    };
+    applyPad();
+    window.addEventListener('resize', applyPad);
+    window.addEventListener('orientationchange', applyPad);
+    if (window.ResizeObserver) { try { new ResizeObserver(applyPad).observe(nav); } catch (e) {} }
   }
 
   /* الفوتر: العدادات صغيرة وآخر حاجة، وبعدها الحقوق */
