@@ -16,7 +16,8 @@
     "functions": false
   },
   "pages": [
-    "/"
+    "/",
+    "/projects/"
   ],
   "api": [],
   "widths": [
@@ -25,25 +26,29 @@
   ],
   "max_requests": 300,
   "approved": {
-    "version": "be5e6a6f0040",
-    "commit": "be5e6a6f00408975c93d77eb1e417c86ddf7f93d",
-    "tree_hash": "d8c1647b2eafa7b0428b0650f3ee8f4ce942c9a0f02f1237624bb52b2eaab837",
-    "files": 82,
-    "approved_at": "2026-12-21T19:47:31Z",
-    "snapshot": "/workspace/fix/rawafed/.deploy/approved/be5e6a6f0040/rawafed-be5e6a6f0040.tar.gz"
+    "version": "1947e796-f5c9-4c2a-a6a0-1aa5cbb20866",
+    "commit": "eac078727b244052afbbd3c914e0f33d1c4bad44",
+    "tree_hash": "1609e393be690a8023d2a29bc904569ae7897f9b02316e626e99c1af8c723ea5",
+    "files": 83,
+    "approved_at": "2026-12-22T22:31:51Z",
+    "snapshot": "/workspace/fix/rawafed/.deploy/approved/eac078727b24/rawafed-eac078727b24.tar.gz",
+    "deployment_id": "1947e796-f5c9-4c2a-a6a0-1aa5cbb20866",
+    "approved_by": "deploy.mjs"
   },
   "last_deploy": {
-    "at": "2026-12-21T19:48:04Z",
+    "at": "2026-12-22T22:31:51Z",
     "by": "deploy.mjs",
-    "result": "rolled_back",
-    "deployment_id": "329ab75f-90b0-4c8f-a99c-c113426a1877",
-    "rolled_back_to": "37c389b4",
-    "seconds_after_deploy": 13
+    "result": "success",
+    "deployment_id": "1947e796-f5c9-4c2a-a6a0-1aa5cbb20866",
+    "short_id": "1947e796",
+    "tree_hash": "1609e393be690a8023d2a29bc904569ae7897f9b02316e626e99c1af8c723ea5",
+    "files": 83
   },
   "last_check": {
-    "at": "2026-12-21T19:48:04Z",
-    "result": "fail",
-    "failures": 1,
-    "report": "/workspace/fix/rawafed/.deploy/reports/verify-after-rollback-2026-12-21T19-47-31.json"
+    "at": "2026-12-22T22:31:51Z",
+    "result": "pass",
+    "failures": 0,
+    "report": "/workspace/fix/rawafed/.deploy/reports/verify-2026-12-22T22-31-26.json",
+    "seconds_after_deploy": 14
   }
 }
