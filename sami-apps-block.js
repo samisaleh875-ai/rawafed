@@ -16,7 +16,7 @@
       var card = el('a','sa-card');
       card.href = a.u; card.target='_blank'; card.rel='noopener';
       card.setAttribute('aria-label', a.n + (a.d ? ' — ' + a.d : ''));
-      card.innerHTML = (a.i? '<img class="sa-ico" src="'+a.i+'" alt="" loading="lazy" width="46" height="46">':'') +
+      card.innerHTML = (a.i? '<img class="sa-ico" src="'+a.i+'" alt="" width="46" height="46">':'') +
         '<div class="sa-txt"><b class="sa-name">'+a.n+'</b>'+
         (a.d? '<span class="sa-desc">'+a.d+'</span>':'')+
         '<span class="sa-meta">إصدار '+a.v+(a.s? ' · '+a.s:'')+'</span></div>'+
