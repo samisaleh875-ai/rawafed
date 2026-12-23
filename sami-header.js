@@ -40,16 +40,10 @@
     + 'html,body{overflow-x:clip!important}';
   var CSS2 = ''
     + 'html{--sh-icon:url("' + ICON + '")}'
-    + '.stdhdr-name::before,.sh-brand b::before,.brand::before,.site-name::before,.brand h1::before{'
-    + 'content:"";display:inline-block;width:40px;height:40px;background:var(--sh-icon) center/cover no-repeat;'
-    + 'border-radius:10px;margin-inline-end:8px;vertical-align:middle}'
-    + '#stdColors,[data-sami-colors],.stdhdr-colors,#colorBtn{'
     + 'background-image:var(--sh-icon)!important;background-size:26px 26px!important;background-repeat:no-repeat!important;'
     + 'background-position:center!important;border-radius:10px!important}'
-    + '#stdColors>*,[data-sami-colors]>*,.stdhdr-colors>*{opacity:0!important}'
-    + '#themebtn{background-image:var(--sh-icon)!important;background-size:26px 26px!important;background-repeat:no-repeat!important;'
+    + '#themebtn{background-image:url(%27data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23142a3a%27 stroke-width=%271.7%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.9 0-1.1-.8-1.7-.8-2.6 0-.8.6-1.5 1.5-1.5H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8z%27/%3E%3Ccircle cx=%278.2%27 cy=%2710.2%27 r=%271.15%27 fill=%27%23142a3a%27 stroke=%27none%27/%3E%3Ccircle cx=%2712%27 cy=%277.6%27 r=%271.15%27 fill=%27%23142a3a%27 stroke=%27none%27/%3E%3Ccircle cx=%2715.8%27 cy=%2710.2%27 r=%271.15%27 fill=%27%23142a3a%27 stroke=%27none%27/%3E%3C/svg%3E%27)!important;background-size:24px 24px!important;background-repeat:no-repeat!important;'
     + 'background-position:center!important;border-radius:10px!important}'
-    + '#themebtn>*{opacity:0!important}'
     + '#stdColors{display:none!important}'
     + '.stdhdr-left{display:flex!important;align-items:center;gap:8px}'
     + '.stdhdr-left #stdInstall{order:1}'
@@ -226,16 +220,20 @@
         if (brand.parentNode) brand.parentNode.insertBefore(img, brand);
       }
     }
-    // ٢) زر الألوان ياخد أيقونة الموقع
+    // ٢) زر الألوان: أيقونة لوحة ألوان SVG حقيقية (كان بيحط أيقونة الموقع فبتطلع مربع غامق برمز غريب)
     var cb = h.querySelector('[data-sami-colors], #stdColors, #colorBtn');
     if (cb) {
-      var cur = cb.querySelector('img.sami-cb-ico');
-      if (!cur) {
+      if (!cb.querySelector('svg.sami-cb-svg')) {
         cb.innerHTML = '';
-        var im = document.createElement('img');
-        im.src = ICON; im.className = 'sami-cb-ico'; im.alt = 'الألوان';
-        im.style.cssText = 'width:26px;height:26px;border-radius:7px;object-fit:cover;display:block';
-        cb.appendChild(im);
+        cb.insertAdjacentHTML('beforeend',
+          '<svg class="sami-cb-svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" ' +
+          'fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' +
+          '<path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.9 0-1.1-.8-1.7-.8-2.6 0-.8.6-1.5 1.5-1.5H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/>' +
+          '<circle cx="8.2" cy="10.2" r="1.15" fill="currentColor" stroke="none"/>' +
+          '<circle cx="12" cy="7.6" r="1.15" fill="currentColor" stroke="none"/>' +
+          '<circle cx="15.8" cy="10.2" r="1.15" fill="currentColor" stroke="none"/></svg>');
+        cb.setAttribute('aria-label', 'لون الموقع والوضع الليلي');
+        cb.setAttribute('title', 'الألوان');
       }
     }
     // ٢ب) نفس الأيقونة على زر القمر (#themebtn) — inline عشان يتغلب على أي !important في الموقع
