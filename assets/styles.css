@@ -413,3 +413,6 @@ p,li,span,div,td,strong,b,em{overflow-wrap:anywhere!important}
 .samiui-nav sami-a11y{position:static!important;inset:auto!important}
 
 html,body{overflow-x:clip!important}
+
+/* زر القائمة: النص «القائمة» كان بيتقص جوه ٥٢px وبيطلع مشوّه */
+.menu-btn{width:auto!important;min-width:0!important;flex:0 0 auto!important;white-space:nowrap!important}
