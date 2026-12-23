@@ -411,3 +411,5 @@ p,li,span,div,td,strong,b,em{overflow-wrap:anywhere!important}
 /* ٢٣ ديسمبر ٢٠٢٦ (قرار سامي): مفيش عنصر عائم فوق المحتوى.
    زر الوصولية بقى جوه الشريط السفلي نفسه كزر خامس (sami-ui.js + sami-ui.css) — مش عائم. */
 .samiui-nav sami-a11y{position:static!important;inset:auto!important}
+
+html,body{overflow-x:clip!important}
