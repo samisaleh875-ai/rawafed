@@ -31,7 +31,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p out
-          rsync -a ./ out/ --exclude '.git' --exclude '.github' --exclude '.wrangler' --exclude '*.md'
+          rsync -a ./ out/ --exclude '.git' --exclude '.github' --exclude '.wrangler' --exclude 'out' --exclude '*.md'
           test -f out/index.html || { echo "::error::index.html مش موجود في شجرة النشر"; exit 1; }
           echo "files to deploy: $(find out -type f | wc -l)"
 
