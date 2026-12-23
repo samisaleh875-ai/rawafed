@@ -18,9 +18,18 @@
         '<span class="sa-dl">تحميل</span>';
       grid.appendChild(card);
     });
-    var f = document.querySelector('footer') || document.body;
-    f.appendChild(wrap);
+    // نعلّق البلوك في آخر body — بعض المواقع (React) بتعيد بناء الفوتر فتمسحه
+    var f = document.querySelector('footer');
+    if (f && !f.closest('#root,#app,[data-reactroot]')) f.appendChild(wrap); else document.body.appendChild(wrap);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
   window.addEventListener('load', build);
+  // بعض المواقع بتعيد بناء الفوتر بعد التحميل — نرجّع البلوك لو اتشال
+  var tries = 0;
+  try {
+    new MutationObserver(function(){
+      if (tries > 30) return;
+      if (!document.getElementById('samiAppsBlock')) { tries++; build(); }
+    }).observe(document.body, { childList: true, subtree: true });
+  } catch (e) {}
 })();
