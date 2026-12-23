@@ -1,0 +1,6 @@
+# ملفات إدارية: مش متنشورة ومش مسموح توصل للعام (٢٣ ديسمبر ٢٠٢٦)
+/_mirror-manifest.json /404.html 404
+/.deploy/project.json /404.html 404
+/deploy.sh /404.html 404
+# صفحة غريبة (Physician Pipeline) اتشالت — ٢٣ ديسمبر ٢٠٢٦
+/get.html / 301
