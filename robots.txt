@@ -26,3 +26,4 @@
 # احتياطي — ٢٣ ديسمبر ٢٠٢٦
 User-agent: *
 Disallow: /get.html
+Sitemap: https://rawafed-dio.pages.dev/sitemap.xml
