@@ -26,3 +26,22 @@
 .samiui-nav button:disabled{opacity:.35;cursor:default}
 .samiui-nav button:focus-visible{outline:3px solid #0759c4;outline-offset:2px}
 @media print{.samiui-nav{display:none}}
+
+/* ٢٣ ديسمبر ٢٠٢٦: شريط التنقّل + ودجت الوصولية ثابتين أسفل الشاشة — لازم مساحة سفلية تمنع التغطية */
+@media (max-width:760px){
+  html body{padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+  .samiui-nav{bottom:0}
+}
+
+/* ٢٣ ديسمبر ٢٠٢٦: زر الوصولية جوه الشريط كزر خامس — نفس مقاس الأسهم ٤٤×٤٤، ومفيش عائم */
+.samiui-nav sami-a11y[data-in-nav]{
+  position:static!important;inset:auto!important;top:auto!important;bottom:auto!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  inline-size:44px!important;block-size:44px!important;min-inline-size:44px!important;min-block-size:44px!important;
+  margin:0!important;padding:0!important;z-index:auto!important;
+}
+.samiui-nav sami-a11y[data-in-nav] #toggle{
+  inline-size:44px!important;block-size:44px!important;border-radius:12px!important;
+  border:1px solid rgba(0,0,0,.16)!important;background:#fff!important;box-shadow:none!important;margin:0!important;
+}
+.samiui-nav sami-a11y[data-in-nav] #toggle .jqi{inline-size:26px!important;block-size:26px!important;object-fit:contain!important}

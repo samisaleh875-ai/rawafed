@@ -20,6 +20,8 @@ html[data-theme] header h2,html[data-theme] header p,html[data-theme] .site-head
 html[data-theme] .top a,html[data-theme] .top span,html[data-theme] .top button{color:var(--sc-ink)!important}
 html[data-theme] .card,html[data-theme] .box,html[data-theme] .panel,html[data-theme] article{
   background:var(--sc-panel)!important;border-color:var(--sc-line)!important;color:var(--sc-ink)!important}
-html[data-theme] footer{background:var(--sc-panel2)!important;color:var(--sc-muted)!important;border-color:var(--sc-line)!important}
+html[data-theme] footer{background:var(--sc-panel2)!important;color:var(--sc-ink)!important;border-color:var(--sc-line)!important}
+/* ٢٢ ديسمبر: نص الفوتر كان كريمي على لوح فاتح (١٫٠٢:١) — اللون بقى لون الثيم الغامق */
+html[data-theme] footer,html[data-theme] footer p,html[data-theme] footer .copy,html[data-theme] footer h2,html[data-theme] footer b,html[data-theme] footer .visits,html[data-theme] footer .flinks a,html[data-theme] footer .mylinks a{color:var(--sc-ink)!important}
 /* زرار الألوان: مكانه في الهيدر، في نفس المكان في كل موقع */
 html[data-theme] .sc-wrap, .sc-wrap{margin-inline-start:8px;display:inline-flex;align-items:center;position:relative}

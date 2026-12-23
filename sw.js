@@ -1,6 +1,6 @@
 /* روافد — service worker بسيط: تخزين الصفحات الأساسية عشان التطبيق يفتح بسرعة وأوفلاين */
 var CACHE = 'rawafed-v18';
-var SHELL = ['/', '/assets/styles.css', '/assets/site-tools.js?v=13', '/counter.js?v=3', '/assets/app.js?v=inbox-20261216', '/sami-a11y.js?v=2.2','/icon-192.png', '/icon-512.png', '/manifest.webmanifest'];
+var SHELL = ['/', '/assets/styles.css', '/assets/site-tools.js?v=13', '/assets/app.js?v=inbox-20261216', '/sami-a11y.js?v=2.2','/icon-192.png', '/icon-512.png', '/manifest.webmanifest'];
 self.addEventListener('install', function(e){
   e.waitUntil(caches.open(CACHE).then(function(c){ return c.addAll(SHELL); }).then(function(){ return self.skipWaiting(); }));
 });

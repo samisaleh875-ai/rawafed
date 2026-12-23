@@ -188,7 +188,7 @@ nav.main-nav a:hover{background:rgba(255,255,255,.1)}
   padding:12px 18px;border-radius:12px;font-weight:800;font-size:1.05rem;
   font-family:inherit;cursor:pointer;min-height:50px;display:inline-block;
   text-decoration:none;text-align:center;
-}
+;color:#fffdf8}
 .btn:hover{background:#8a6a3a}
 .btn:active{transform:translateY(1px)}
 .btn.wide{display:block;width:100%}
@@ -394,8 +394,20 @@ p,li,span,div,td,strong,b,em{overflow-wrap:anywhere!important}
 /* ===== سعر في شارة مستقلة تحت العنوان (١٥ ديسمبر ٢٠٢٦) ===== */
 .price-badge{display:inline-block;margin:14px 0 6px;padding:10px 22px;border-radius:14px;background:var(--green,#1f5c3f);color:#fffdf8;font-size:26px;font-weight:900;line-height:1.35;letter-spacing:0}
 
-/* إصلاح تباين (ألوان فقط) — ٢١ ديسمبر ٢٠٢٦ */
-.btn, a.btn, button.btn{color:#fffdf8!important}
-.skip:focus{color:#fffdf8!important}
-.skip{background-color:#5c4526!important}
-footer.site p.copy, footer.site p.mylinks a, footer.site p.visits, footer.site p{color:#fdf7ea!important}
+/* ===== ٢٣ ديسمبر ٢٠٢٦: إصلاحات موبايل ٣٩٠ (شكوى سامي) ===== */
+@media (max-width:760px){
+  /* ١) الفراغ الرأسي بين المقدمة وأول قسم — كان ٧٨px */
+  .section{margin:14px 0}
+  .wrap{padding-bottom:2px}
+  .lead{margin-bottom:0}
+  /* ٢) زرار البحث جنب الحقل، مش تحته بعرض الصفحة */
+  .search{flex-direction:row;align-items:stretch;gap:8px}
+  .search input{flex:1 1 auto;min-width:0}
+  .search .btn{flex:0 0 auto;padding:0 18px;white-space:nowrap}
+  /* ٣) مساحة أسفل الصفحة عشان شريط التنقّل وودجت الوصولية ما يغطّوش نص */
+  html body{padding-bottom:calc(160px + env(safe-area-inset-bottom,0px)) !important}
+}
+
+/* ٢٣ ديسمبر ٢٠٢٦ (قرار سامي): مفيش عنصر عائم فوق المحتوى.
+   زر الوصولية بقى جوه الشريط السفلي نفسه كزر خامس (sami-ui.js + sami-ui.css) — مش عائم. */
+.samiui-nav sami-a11y{position:static!important;inset:auto!important}

@@ -87,11 +87,11 @@ html[data-jqt] .rb-apk *,html[data-jqt] a.rb-apk *,html[data-jqt] #stdSearchMsg 
 /* ===== ٢٠ ديسمبر: نص البحث في الهيدر + ودجت الوصولية ===== */
 html[data-jqt] header input,html[data-jqt] header textarea,html[data-jqt] #stdQ,
 html[data-jqt] .site-header input{
-  color:#fdf9ee!important;background-color:rgba(255,255,255,.14)!important;
-  border-color:rgba(255,255,255,.45)!important;caret-color:#fdf9ee!important}
+  color:inherit!important;background-color:rgba(255,255,255,.14)!important;
+  border-color:rgba(255,255,255,.45)!important;caret-color:currentColor!important}
 html[data-jqt] header input::placeholder,html[data-jqt] header textarea::placeholder,html[data-jqt] #stdQ::placeholder{
-  color:rgba(253,249,238,.95)!important;opacity:1!important}
-html[data-jqt] header svg,html[data-jqt] header svg *{stroke:#fdf9ee!important;fill:none!important}
+  color:inherit!important;opacity:.78!important}
+html[data-jqt] header svg,html[data-jqt] header svg *{stroke:currentColor!important;fill:none!important}
 html[data-jqt] sami-a11y,html[data-jqt] sami-a11y *{
   --sami-a11y-bg:var(--si-card);--sami-a11y-fg:var(--si-ink);--sami-a11y-line:var(--si-line)}
 html[data-jqt] sami-a11y{background:var(--si-card)!important;color:var(--si-ink)!important;border-color:var(--si-line)!important}

@@ -37,6 +37,34 @@
     };
     window.addEventListener('scroll', sync, { passive: true });
     document.body.appendChild(nav);
+
+    /* ٢٣ ديسمبر ٢٠٢٦ (قرار سامي): مفيش أي عنصر عائم فوق المحتوى.
+       زر الوصولية (SAMI-A11Y) بيتنقل جوه الشريط السفلي كزر خامس بنفس مقاس الأسهم. */
+    var dockA11y = function () {
+      var host = document.querySelector('sami-a11y');
+      if (!host) return;
+      if (host.parentElement !== nav) nav.appendChild(host);
+      host.setAttribute('data-mounted', '');
+      host.setAttribute('data-in-nav', '');
+      host.style.setProperty('position', 'static', 'important');
+      host.style.setProperty('inset', 'auto', 'important');
+      host.style.setProperty('top', 'auto', 'important');
+      host.style.setProperty('bottom', 'auto', 'important');
+      host.style.setProperty('display', 'inline-flex', 'important');
+      host.style.setProperty('align-items', 'center', 'important');
+      host.style.setProperty('justify-content', 'center', 'important');
+      host.style.setProperty('margin', '0', 'important');
+      host.style.setProperty('z-index', 'auto', 'important');
+    };
+    dockA11y();
+    setTimeout(dockA11y, 120); setTimeout(dockA11y, 600); setTimeout(dockA11y, 1600);
+    window.addEventListener('load', dockA11y);
+    if (window.MutationObserver) { try { new MutationObserver(dockA11y).observe(document.body, { childList: true }); } catch (e) {} }
+    var rafPending = false;
+    window.addEventListener('scroll', function () {
+      if (rafPending) return; rafPending = true;
+      requestAnimationFrame(function () { rafPending = false; dockA11y(); });
+    }, { passive: true });
     sync();
 
     /* مساحة أسفل الصفحة = ارتفاع الشريط الحقيقي بالظبط، مقيس وقت التشغيل
