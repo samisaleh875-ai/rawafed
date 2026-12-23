@@ -1,0 +1,3 @@
+/* سند — حد أدنى لحجم النص التفاعلي ١٦px (طلب سامي: ١٥px للتفاعلي على الأقل).
+   ملف مستقل عن هوية jq-brand عشان الموقع غامق (--bg:#0A0714) والهوية كريمية. */
+a,button,input,select,textarea,label,summary{font-size:max(16px,1em)!important}

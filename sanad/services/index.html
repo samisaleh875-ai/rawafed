@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الخدمات والباقات — متجر سند</title>
+<meta name="description" content="٢٤ خدمة رقمية أصلية في ٥ أقسام: سيرة ذاتية، لينكدإن، ترجمة، تصميم ومحتوى — بالأسعار والباقات.">
+<link rel="canonical" href="https://sanad-c19.pages.dev/services/">
+<meta name="theme-color" content="#0A0714">
+<link rel="manifest" href="/sanad/manifest.webmanifest">
+
+
+<meta name="google-site-verification" content="frUmbP6bc0FECl_uMYOinpgCl_LzohXf8MRw045uj6A" />
+<style>
+:root{
+  --bg:#0A0714; --bg2:#0F0A22; --card:#17102A; --card2:#1B1233; --line:rgba(212,175,106,.22);
+  --gold:#D4AF6A; --gold2:#F6DE9A; --gold3:#B98A3E;
+  --txt:#F8F6FF; --mut:#A79FBE; --ok:#34D399; --warn:#FBBF24;
+  --r:18px; --hdr:58px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#241B3A 0%,transparent 60%),radial-gradient(900px 500px at 0% 0%,#1B1233 0%,transparent 55%),var(--bg);color:var(--txt);font-family:"Cairo","Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;overflow:hidden;-webkit-text-size-adjust:100%}
+#sanadApp{flex:1 1 auto;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;scroll-behavior:smooth}
+#sanadApp>*{max-width:1080px;margin:0 auto;padding:0 14px}
+h1,h2,h3,p{margin:0}
+a{color:var(--gold2)}
+img{max-width:100%}
+.wrap{padding:0 14px}
+/* header */
+.hdr{position:sticky;top:0;padding-top:env(safe-area-inset-top);z-index:60;background:rgba(10,7,20,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hdr .row{display:flex;align-items:center;gap:10px;height:var(--hdr);max-width:1080px;margin:0 auto;padding:0 12px}
+.logo{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#241B0A;background:linear-gradient(160deg,var(--gold2),var(--gold));box-shadow:0 6px 18px rgba(212,175,106,.35);flex:0 0 auto}
+.brand{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.brand b{font-size:15px;letter-spacing:.3px}
+.brand span{font-size:10.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:42vw}
+.hdr .grow{flex:1 1 auto}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--txt);border-radius:999px;padding:7px 12px;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;white-space:nowrap}
+.chip:active{transform:scale(.96)}
+a.chip{text-decoration:none}
+.chip.dlicon{padding:7px 10px;line-height:0;color:var(--gold2)}
+.chip.dlicon svg{display:block}
+.chip.dlicon:hover{border-color:var(--gold)}
+.chip.gold{background:linear-gradient(160deg,var(--gold2),var(--gold));color:#241B0A;border-color:transparent;box-shadow:0 8px 20px rgba(212,175,106,.3)}
+.navrow{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 8px;overflow:visible;padding:0 12px 8px;max-width:1080px;margin:0 auto}
+.navrow::-webkit-scrollbar{display:none}
+.navrow a{flex:0 0 auto;font-size:12.5px;font-weight:800;color:var(--mut);text-decoration:none;padding:5px 10px;border-radius:999px;border:1px solid transparent}
+.navrow a:active{background:rgba(255,255,255,.06)}
+/* hero */
+.hero{padding-top:18px}
+@media(max-height:740px){.hero{padding-top:8px}.hero h1{margin:10px 0 4px}.lead{font-size:14.5px;line-height:1.7}.chips{margin:10px 0 2px}.cta{margin:12px 0 6px}.stats{margin-top:10px}}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;color:var(--gold2);border:1px solid var(--line);background:rgba(212,175,106,.08);border-radius:999px;padding:8px 14px}
+.hero h1{font-size:clamp(26px,8.4vw,44px);line-height:1.28;margin:14px 0 6px;font-weight:900}
+.hero h1 em{font-style:normal;display:block;background:linear-gradient(100deg,var(--gold2),var(--gold),var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .en{font-size:13px;color:var(--mut);letter-spacing:.4px;margin-bottom:10px}
+.hero p.lead{font-size:15.5px;line-height:1.95;color:#D8D2E8}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 4px}
+.chips span{font-size:12px;font-weight:800;color:#E6E0F5;border:1px solid var(--line);background:rgba(255,255,255,.05);border-radius:999px;padding:6px 11px}
+.cta{display:flex;flex-direction:column;gap:10px;margin:18px 0 8px}
+.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:999px;padding:15px 18px;font:inherit;font-size:16px;font-weight:900;cursor:pointer;transition:transform .08s ease,box-shadow .2s;overflow:hidden;text-decoration:none}
+.btn:active{transform:scale(.97)}
+.btn.gold{background:linear-gradient(160deg,var(--gold2),var(--gold));color:#241B0A;box-shadow:0 12px 30px rgba(212,175,106,.35)}
+.dlbox{display:flex;flex-direction:column;gap:8px;margin:4px 0 6px}
+.btn.dl{background:linear-gradient(160deg,#43e0a6,#12a878);color:#04241a;box-shadow:0 14px 34px rgba(30,190,140,.38);font-size:17px;padding:17px 18px}
+.btn.dl:active{transform:translateY(1px)}
+.dlmeta{text-align:center;font-size:12.5px;color:var(--mut)}
+.dlmeta b{color:#43e0a6;font-size:15px;font-weight:900}
+.btn.ghost{background:rgba(255,255,255,.05);color:var(--txt);border:1px solid var(--line)}
+.btn:disabled{opacity:.65}
+.btn .rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:rip .55s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(2.6);opacity:0}}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 6px}
+.stat{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--r);padding:14px;backdrop-filter:blur(8px)}
+.stat b{display:block;font-size:22px;color:var(--gold2)}
+.stat span{font-size:12px;color:var(--mut);font-weight:700}
+/* sections */
+section{padding:26px 0 6px}
+.shead h2{font-size:22px;font-weight:900}
+.shead p{color:var(--mut);font-size:13.5px;line-height:1.9;margin-top:6px}
+.card{background:linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--r);padding:16px;backdrop-filter:blur(10px)}
+.card+.card{margin-top:10px}
+.gold-t{color:var(--gold2);font-weight:900}
+.note{font-size:12.5px;color:#FCD9A0;background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.3);border-radius:12px;padding:10px 12px;line-height:1.8}
+.steps3{display:grid;gap:10px}
+.stepn{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#241B0A;background:linear-gradient(160deg,var(--gold2),var(--gold));flex:0 0 auto;font-size:14px}
+.step{display:flex;gap:10px;align-items:flex-start}
+.step b{font-size:14.5px}
+.step p{font-size:12.5px;color:var(--mut);line-height:1.85;margin-top:3px}
+/* services */
+.tools{display:flex;flex-direction:column;gap:9px;margin:14px 0}
+.search{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--txt);border-radius:14px;padding:13px 14px;font:inherit;font-size:14px}
+.search::placeholder{color:#8C85A2}
+.cats{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.cats button{flex:0 0 auto;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--mut);border-radius:999px;padding:8px 13px;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
+.cats button.on{background:linear-gradient(160deg,var(--gold2),var(--gold));color:#241B0A;border-color:transparent}
+.sgrid{display:grid;gap:10px;margin-top:6px}
+.svc{background:linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:8px}
+.svc .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.svc h3{font-size:14.5px;line-height:1.6}
+.svc p{font-size:12.5px;color:var(--mut);line-height:1.85}
+.svc .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:4px}
+.price{font-size:19px;font-weight:900;color:var(--gold2);white-space:nowrap}
+.price small{font-size:11px;color:var(--mut);font-weight:700}
+.del{font-size:11px;color:#CFC7E2;border:1px solid var(--line);border-radius:999px;padding:4px 9px;white-space:nowrap}
+.mini{border:0;border-radius:999px;padding:9px 16px;font:inherit;font-size:13px;font-weight:900;cursor:pointer;background:linear-gradient(160deg,var(--gold2),var(--gold));color:#241B0A}
+.mini:active{transform:scale(.96)}
+/* bundles */
+.bgrid{display:grid;gap:10px}
+.bun{position:relative;background:linear-gradient(165deg,rgba(212,175,106,.14),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.bun.best{border-color:var(--gold);box-shadow:0 0 0 1px rgba(212,175,106,.35),0 14px 34px rgba(212,175,106,.16)}
+.tagbest{position:absolute;top:-11px;inset-inline-start:14px;background:linear-gradient(160deg,var(--gold2),var(--gold));color:#241B0A;font-size:11px;font-weight:900;border-radius:999px;padding:4px 10px}
+.bun ul{margin:8px 0 12px;padding-inline-start:18px;color:#DDD6EE;font-size:12.5px;line-height:2}
+.old{color:#8C85A2;text-decoration:line-through;font-size:13px}
+/* work */
+.wgrid{display:grid;gap:10px}
+.wcard{background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.wcard .lbl{font-size:10.5px;letter-spacing:2px;color:var(--gold);font-weight:900}
+.wcard h3{font-size:15px;margin:6px 0 4px}
+.wcard ul{margin:6px 0 10px;padding-inline-start:16px;color:var(--mut);font-size:12px;line-height:1.95}
+/* reviews */
+.rgrid{display:grid;gap:10px}
+.rev{background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.rev p{font-size:13px;line-height:1.95}
+.rev span{display:block;margin-top:8px;font-size:11.5px;color:var(--gold2);font-weight:800}
+/* faq */
+.faq details{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.faq summary{font-size:13.5px;font-weight:800;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq details[open] summary{color:var(--gold2)}
+.faq p{font-size:12.5px;color:var(--mut);line-height:1.95;margin-top:8px}
+/* form */
+.fld{display:block;margin-bottom:10px}
+.fld span{display:block;font-size:12.5px;font-weight:800;margin-bottom:6px;color:#E6E0F5}
+.fld input,.fld select,.fld textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--txt);border-radius:13px;padding:12px 13px;font:inherit;font-size:14px}
+.fld textarea{min-height:92px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:2px solid rgba(212,175,106,.5);outline-offset:1px}
+select option{background:#17102A;color:#fff}
+.sum{background:rgba(212,175,106,.1);border:1px solid var(--line);border-radius:13px;padding:11px 13px;font-size:13px;font-weight:800;color:var(--gold2);margin:4px 0 10px}
+.ok{background:linear-gradient(165deg,rgba(52,211,153,.16),rgba(255,255,255,.03));border:1px solid rgba(52,211,153,.4);border-radius:var(--r);padding:16px}
+.ok h3{color:#8DF3CB;font-size:17px;margin-bottom:8px}
+.ok .kv{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.1)}
+.ok .kv b{color:#fff}
+.copyrow{display:flex;gap:8px;align-items:center;margin:10px 0}
+.vf{font-size:20px;font-weight:900;letter-spacing:1px;color:var(--gold2);direction:ltr}
+/* footer */
+footer{margin-top:26px;border-top:1px solid var(--line);background:rgba(255,255,255,.02)}
+footer .inner{max-width:1080px;margin:0 auto;padding:20px 14px 26px;text-align:center}
+#sanadCounter{font-size:13px;color:var(--mut);margin-bottom:10px}
+#sanadCounter b{color:var(--txt)}
+.copy{font-size:12.5px;color:#CFC7E2;font-weight:800;margin-bottom:10px}
+.legal{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;align-items:center;font-size:12.5px;font-weight:800}
+.legal a{color:var(--gold2);text-decoration:underline}
+/* tools bar */
+#sanadTools{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(10,7,20,.96);border-top:1px solid var(--line)}
+#sanadNav{display:flex;gap:6px}
+#sanadNav button,#sanadInstall{background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--txt);border-radius:999px;font:inherit;font-weight:900;cursor:pointer}
+#sanadNav button{width:42px;height:42px;font-size:17px}
+#sanadInstall{display:none;margin-inline-start:auto;padding:11px 16px;font-size:13px;background:linear-gradient(160deg,var(--gold2),var(--gold));color:#241B0A;border:0}
+#sanadInstall.on{display:inline-flex;align-items:center;gap:6px}
+/* toast */
+#sanadToast{position:fixed;inset-inline:12px;bottom:76px;z-index:90;background:#1C1917;color:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.8;display:none;text-align:center}
+#sanadToast.on{display:block}
+/* dashboard */
+#dash{position:fixed;inset:0;z-index:120;background:rgba(6,4,12,.94);display:none;overflow-y:auto;padding:14px}
+#dash.on{display:block}
+#dash .sheet{max-width:760px;margin:0 auto;background:#120C24;border:1px solid var(--line);border-radius:20px;padding:16px}
+.drow{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:8px}
+.drow .hd{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.drow .no{font-size:12px;color:var(--gold2);font-weight:900;direction:ltr}
+.drow .nm{font-size:13.5px;font-weight:800;margin-top:4px}
+.drow .sm{font-size:11.5px;color:var(--mut);margin-top:2px;line-height:1.8}
+.drow select,.drow input{background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:7px 9px;font:inherit;font-size:12px}
+.rev-box{background:linear-gradient(160deg,rgba(212,175,106,.16),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px;text-align:center}
+.rev-box b{display:block;font-size:22px;color:var(--gold2)}
+@media(min-width:700px){
+  .sgrid{grid-template-columns:1fr 1fr}
+  .bgrid{grid-template-columns:repeat(3,1fr)}
+  .wgrid{grid-template-columns:1fr 1fr}
+  .rgrid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .cta{flex-direction:row}
+  .cta .btn{width:auto;flex:1}
+}
+@media(max-width:430px){
+  .hdr .row{gap:7px;padding:0 10px}
+  .brand span{display:none}
+  .brand b{font-size:14.5px}
+  .chip{padding:6px 10px;font-size:12px}
+  .chip.gold{padding:7px 12px;font-size:12.5px}
+  .logo{width:34px;height:34px;font-size:14px}
+  .navrow{padding:0 10px 7px}
+}
+
+.svc .ctxlink{display:block;margin-top:2px;padding-top:9px;border-top:1px dashed var(--line);font-size:12.5px;font-weight:800;color:var(--gold2);text-decoration:none;line-height:1.9}
+.svc .ctxlink:active{opacity:.8}
+
+.sami-fo{flex:1 0 100%;width:100%;grid-column:1/-1;box-sizing:border-box;clear:both;margin:18px auto 0;max-width:760px;padding:14px 10px 6px;text-align:center;font-family:inherit;line-height:1.9;border-top:1px solid rgba(128,128,128,.25)}.sami-fo{display:block!important}.sami-fo>*{margin:6px 0;display:block;width:100%;max-width:100%;box-sizing:border-box}.sami-cnt{text-align:center}.sami-fo .sami-apk{display:inline-block;padding:9px 18px;border-radius:999px;background:#b8860b;color:#fff;font-weight:700;text-decoration:none}.sami-fo .sami-links{font-size:14px;opacity:.92}.sami-fo .sami-links a{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(128,128,128,.6)}.sami-fo .sami-copy{font-size:13.5px;opacity:.85;margin-top:10px}.sami-nav{position:fixed;left:10px;bottom:16px;z-index:2147482000;display:flex;flex-direction:column;gap:8px}.sami-nav button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(20,20,20,.72);color:#fff;font-size:17px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}.sami-nav button:active{transform:scale(.94)}@media(min-width:900px){.sami-nav{bottom:24px}}
+.sami-headbar{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);left:8px;z-index:2147482500;display:flex;flex-direction:row;gap:8px;align-items:center;direction:ltr}.sami-headbar a,.sami-headbar button{width:46px;height:46px;min-width:46px;display:flex;align-items:center;justify-content:center;border-radius:14px;border:1px solid rgba(255,255,255,.35);background:rgba(12,20,30,.82);color:#fff;cursor:pointer;padding:0;box-shadow:0 3px 12px rgba(0,0,0,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);text-decoration:none;line-height:0}.sami-headbar a:active,.sami-headbar button:active{transform:scale(.96)}.sami-headbar svg{width:26px;height:26px;display:block}.sami-headbar .sami-headbar-apk{background:#16a34a;border-color:rgba(255,255,255,.4)}.sami-langmenu{position:fixed;top:calc(env(safe-area-inset-top,0px) + 62px);left:8px;z-index:2147482600;min-width:190px;max-height:64vh;overflow-y:auto;background:#0f1622;color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.4);display:none}.sami-langmenu.on{display:block}.sami-langmenu .t{font-size:13px;opacity:.7;padding:4px 10px 8px}.sami-langmenu a{display:block;padding:11px 12px;border-radius:10px;color:#fff;text-decoration:none;font-size:16px;line-height:1.5}.sami-langmenu a:hover,.sami-langmenu a.cur{background:rgba(255,255,255,.12)}.sami-langmenu a.cur{font-weight:700}@media print{.sami-headbar,.sami-langmenu{display:none}}header.hdr{padding-top:48px !important}
+.cats{max-width:100%;min-width:0}html,body{overflow-x:hidden}
+
+/* --- static section pages --- */
+body{overflow-y:auto!important}
+.hdr{position:static!important}
+.pgwrap{max-width:1080px;margin:0 auto;padding:18px 14px 60px}
+.pgwrap section{margin-top:10px}
+.pgnote{color:var(--mut);font-size:15px;margin:10px 0 0}
+.pgcta{display:inline-block;margin-top:16px;padding:14px 26px;border-radius:14px;
+ background:var(--gold);color:#0A0714;font-weight:800;text-decoration:none;font-size:18px}
+
+</style>
+<style id="fitfix">body>*:not(script){min-width:0!important;max-width:100vw!important;box-sizing:border-box!important}</style>
+<link rel="stylesheet" href="/sanad/assets/min-font.css">
+<link rel="icon" href="/sanad/brand/sanad-v1/favicon.ico" sizes="16x16 32x32 48x48 64x64"><link rel="apple-touch-icon" href="/sanad/brand/sanad-v1/apple-touch-icon.png"><link rel="stylesheet" href="/sanad/brand/sanad-v1/header.css"><meta property="og:image" content="https://sanad-c19.pages.dev/brand/sanad-v1/og.jpg"><meta name="twitter:image" content="https://sanad-c19.pages.dev/brand/sanad-v1/og.jpg"><link rel="alternate" hreflang="ar" href="https://sanad-c19.pages.dev/services.html">
+<link rel="alternate" hreflang="en" href="https://sanad-c19.pages.dev/en/services.html">
+<link rel="alternate" hreflang="x-default" href="https://sanad-c19.pages.dev/services.html">
+<style id="brand-fit">.brand{overflow:hidden;flex:1 1 auto;min-width:0}.brand b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hdr .row{min-width:0}</style>
+<link rel="stylesheet" href="/sanad/sanad-unify.css?v=379a3420"><link rel="stylesheet" href="/sami-themes.css">
+<script>(function(){try{var s=JSON.parse(localStorage.getItem('sami.a11y.v2')||'{}');var p=s.palette;if(p)document.documentElement.setAttribute('data-jqt',p);}catch(e){}})();</script>
+<style id="sanad-contrast-fix">html[data-jqt] body main h1,html[data-jqt] body main h2,html[data-jqt] body main h3{color:#1d2a24!important}html[data-jqt] body main p,html[data-jqt] body main li,html[data-jqt] body main span,html[data-jqt] body main div{color:#31423a!important}html[data-jqt] body main a{color:#6b4d20!important}html[data-jqt] body a.sami-apk,html[data-jqt] body main .btn,html[data-jqt] body main button{background:#7a5c2e!important;color:#fffdf8!important}html[data-jqt] body a.sami-apk *,html[data-jqt] body main .btn *,html[data-jqt] body main button *{color:#fffdf8!important;fill:#fffdf8!important}html[data-jqt] body header span,html[data-jqt] body header a,html[data-jqt] body header p{color:#1d2a24!important}</style><style id="sanad-contrast-fix2">html[data-jqt] body footer p,html[data-jqt] body footer span,html[data-jqt] body footer div{color:#31423a!important}</style></head>
+<body>
+<div class="pgwrap">
+<header class="hdr"><a class="chip" href="https://t.me/SanadStore_EG2026" target="_blank" rel="noopener noreferrer" aria-label="تليجرام" title="تليجرام" style="display:inline-flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" stroke="none" d="M9.04 15.51l-.38 5.36c.54 0 .78-.23 1.06-.51l2.55-2.44 5.29 3.87c.97.54 1.66.26 1.92-.9l3.48-16.29c.31-1.44-.52-2-1.47-1.65L1.9 9.98c-1.4.55-1.38 1.33-.24 1.68l4.83 1.51L17.7 5.6c.53-.35 1.01-.16.61.19l-9.27 8.72z"/></svg></a><div class="row" style="padding-left: 10px; padding-right: 10px;"><img class="logo sanad-brand-mark" src="/sanad/brand/sanad-v1/header.webp" alt="" width="34" height="34" decoding="async"><div class="brand"><b>سند</b><span>خدمات رقمية أصلية</span></div><div class="grow"></div><button class="chip" type="button" data-act="lang" style="display: none !important;">English</button><a class="chip dlicon" id="sanadDlIcon" href="/sanad/d/8ca7afa20547/app.apk" rel="noopener" download="" aria-label="تحميل تطبيق سند" title="تحميل تطبيق سند" data-apk="1" data-wired="1"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"></path><path d="M7.5 11.5 12 16l4.5-4.5"></path><path d="M5 19.5h14"></path></svg></a><button class="chip" type="button" data-act="dash" aria-label="لوحة المتجر" title="لوحة المتجر">▦</button><button class="chip gold" type="button" data-act="goorder">اطلب الآن</button></div><nav class="navrow"><a href="/sanad/" data-act="jump" data-to="#top">الرئيسية</a><a href="/sanad/services/" data-act="jump" data-to="#services">الخدمات</a><a href="/sanad/services/" data-act="jump" data-to="#bundles">الباقات</a><a href="/#work" data-act="jump" data-to="#work">أعمالنا</a><a href="#how" data-act="jump" data-to="#how">كيف نعمل</a><a href="/sanad/order/" data-act="jump" data-to="#order">اطلب الآن</a><a href="/#track" data-act="jump" data-to="#track">تتبّع طلبك</a><a href="/sanad/faq/" data-act="jump" data-to="#faq">الأسئلة الشائعة</a><a href="/#contact" data-act="jump" data-to="#contact">تواصل معنا</a></nav></header><main>
+<section id="services"><div class="shead"><h2>خدماتنا <span style="color:var(--gold)">• 24</span></h2><p>24 خدمة في 5 أقسام — منها 8 خدمات مطلوبة الآن — اختر ما تحتاجه، والسعر شامل التنفيذ والتسليم.</p></div><div class="tools"><input class="search" id="sq" type="search" placeholder="ابحث في الخدمات… جرّب: سيرة ذاتية، لوجو، ترجمة" value=""><div class="cats"><button type="button" data-act="cat" data-cat="all" class="on">الكل</button><button type="button" data-act="cat" data-cat="trending" class="">مطلوبة الآن</button><button type="button" data-act="cat" data-cat="career" class="">وظائف</button><button type="button" data-act="cat" data-cat="design" class="">تصميم</button><button type="button" data-act="cat" data-cat="writing" class="">كتابة وترجمة</button><button type="button" data-act="cat" data-cat="digital" class="">رقمية</button></div></div><div style="font-size:12px;color:var(--mut);margin-bottom:8px">الأسعار بالجنيه المصري والدولار</div><div class="sgrid" id="slist"><article class="svc"><div class="top"><h3>سيرة ذاتية احترافية CV</h3><span class="del">التسليم: 24 ساعة</span></div><p>ملف PDF + Word — سيرة ذاتية مرتبة وواضحة تعرض خبرتك ومهاراتك بشكل احترافي.</p><div class="foot"><div class="price">100 <small>جنيه / $5</small></div><button class="mini" type="button" data-act="pick" data-id="cv">اطلب</button></div><a class="ctxlink" href="https://rawafed-dio.pages.dev/" target="_blank" rel="noopener">هل تحتاج فرصة تتقدّم عليها بهذه السيرة الذاتية؟ يجمع روافد الفرص المتاحة.</a></article><article class="svc"><div class="top"><h3>سيرة ذاتية للخريجين الجدد</h3><span class="del">التسليم: 24 ساعة</span></div><p>سيرة ذاتية تبرز مشروعاتك وتدريبك ومهاراتك حتى بدون خبرة طويلة.</p><div class="foot"><div class="price">80 <small>جنيه / $4</small></div><button class="mini" type="button" data-act="pick" data-id="fresh-cv">اطلب</button></div></article><article class="svc"><div class="top"><h3>بروفايل لينكدإن متكامل</h3><span class="del">التسليم: 48 ساعة</span></div><p>تحسين كامل لبروفايلك على لينكدإن بصياغة احترافية تبرز نقاط قوتك وتجذب الفرص.</p><div class="foot"><div class="price">80 <small>جنيه / $4</small></div><button class="mini" type="button" data-act="pick" data-id="linkedin">اطلب</button></div></article><article class="svc"><div class="top"><h3>خطاب تغطية Cover Letter</h3><span class="del">التسليم: 24 ساعة</span></div><p>خطاب تغطية مخصص للوظيفة التي تتقدّم عليها، بأسلوب مقنع وواضح.</p><div class="foot"><div class="price">60 <small>جنيه / $3</small></div><button class="mini" type="button" data-act="pick" data-id="cover">اطلب</button></div></article><article class="svc"><div class="top"><h3>تصميم بوست سوشيال ميديا</h3><span class="del">التسليم: 12 ساعة</span></div><p>تصميم بوست واحد جذاب وواضح، مناسب للنشر على منصات التواصل.</p><div class="foot"><div class="price">50 <small>جنيه / $3</small></div><button class="mini" type="button" data-act="pick" data-id="social">اطلب</button></div></article><article class="svc"><div class="top"><h3>تصميم لوجو بسيط احترافي</h3><span class="del">التسليم: 48 ساعة</span></div><p>هوية بصرية بسيطة وأنيقة تعبر عن مشروعك وتخلي الناس تفتكره بسهولة.</p><div class="foot"><div class="price">150 <small>جنيه / $8</small></div><button class="mini" type="button" data-act="pick" data-id="logo">اطلب</button></div></article><article class="svc"><div class="top"><h3>تصميم عرض تقديمي Presentation</h3><span class="del">التسليم: 24 ساعة</span></div><p>عرض تقديمي واضح ومنظم، بشرائح مرتبة ورسالة توصل بسرعة.</p><div class="foot"><div class="price">90 <small>جنيه / $5</small></div><button class="mini" type="button" data-act="pick" data-id="presentation">اطلب</button></div></article><article class="svc"><div class="top"><h3>تصميم غلاف كتاب / غلاف صفحة فيسبوك</h3><span class="del">التسليم: 24 ساعة</span></div><p>غلاف يلفت الانتباه ويعبر عن محتواك — لكتابك أو لصفحتك على فيسبوك.</p><div class="foot"><div class="price">70 <small>جنيه / $4</small></div><button class="mini" type="button" data-act="pick" data-id="cover-design">اطلب</button></div></article><article class="svc"><div class="top"><h3>كتابة مقال / محتوى</h3><span class="del">التسليم: 24 ساعة</span></div><p>مقال أصلي بأسلوب سلس وفكرة واضحة، أو محتوى مكتوب بعناية لجمهورك.</p><div class="foot"><div class="price">70 <small>جنيه / $4</small></div><button class="mini" type="button" data-act="pick" data-id="content">اطلب</button></div></article><article class="svc"><div class="top"><h3>ترجمة احترافية (عربي-انجليزي)</h3><span class="del">التسليم: حسب الصفحات</span></div><p>ترجمة دقيقة وسليمة بين العربي والإنجليزي مع مراجعة لغوية قبل التسليم.</p><div class="foot"><div class="price">40 <small>جنيه / $2</small></div><button class="mini" type="button" data-act="pick" data-id="translation">اطلب</button></div></article><article class="svc"><div class="top"><h3>كتابة سيرة ذاتية بالانجليزية English CV</h3><span class="del">التسليم: 24 ساعة</span></div><p>سيرة ذاتية بالإنجليزية بصياغة سليمة ومصطلحات مهنية دقيقة.</p><div class="foot"><div class="price">120 <small>جنيه / $6</small></div><button class="mini" type="button" data-act="pick" data-id="english-cv">اطلب</button></div></article><article class="svc"><div class="top"><h3>كتابة منشورات سوشيال ميديا شهرية (10 منشورات)</h3><span class="del">التسليم: 3 أيام</span></div><p>10 منشورات جاهزة للنشر بأفكار متنوعة وأسلوب ثابت يعبر عن علامتك.</p><div class="foot"><div class="price">250 <small>جنيه / $12</small></div><button class="mini" type="button" data-act="pick" data-id="monthly">اطلب</button></div></article><article class="svc"><div class="top"><h3>إنشاء صفحة هبوط بسيطة Landing Page</h3><span class="del">التسليم: 3 أيام</span></div><p>صفحة هبوط واضحة تعرض خدمتك وتدفع الزائر للتواصل أو الطلب.</p><div class="foot"><div class="price">300 <small>جنيه / $15</small></div><button class="mini" type="button" data-act="pick" data-id="landing">اطلب</button></div></article><article class="svc"><div class="top"><h3>تنسيق وتنظيم ملفات Word / PDF</h3><span class="del">التسليم: 12 ساعة</span></div><p>تنظيف وتنسيق ملفاتك بعناوين وجداول وهوامش مرتبة وسهلة القراءة.</p><div class="foot"><div class="price">50 <small>جنيه / $3</small></div><button class="mini" type="button" data-act="pick" data-id="formatting">اطلب</button></div></article><article class="svc"><div class="top"><h3>تفريغ صوتي وكتابة محاضر</h3><span class="del">التسليم: حسب الساعات</span></div><p>تحويل التسجيلات الصوتية إلى نص مكتوب منظم ودقيق.</p><div class="foot"><div class="price">70 <small>جنيه / $4</small></div><button class="mini" type="button" data-act="pick" data-id="transcription">اطلب</button></div></article><article class="svc"><div class="top"><h3>خدمة مخصصة VIP</h3><span class="del">التسليم: بالاتفاق</span></div><p>عندك فكرة مختلفة؟ خدمة مخصصة باهتمام خاص، وهنحدد السعر بالاتفاق قبل ما نبدأ.</p><div class="foot"><div class="price">— <small>جنيه</small></div><button class="mini" type="button" data-act="pick" data-id="vip">اطلب</button></div></article><article class="svc"><div class="top"><h3>كتابة سيرة ذاتية ATS متوافقة مع أنظمة التوظيف</h3><span class="del">التسليم: 24 ساعة</span></div><p>CV يجتاز فلاتر الشركات الكبيرة — متوافق مع أنظمة التوظيف الحديثة.</p><div class="foot"><div class="price">130 <small>جنيه / $7</small></div><button class="mini" type="button" data-act="pick" data-id="ats-cv">اطلب</button></div></article><article class="svc"><div class="top"><h3>تحسين حسابك على خمسات / مستقل / Fiverr</h3><span class="del">التسليم: 48 ساعة</span></div><p>تحسين كامل لحسابك على منصات العمل الحر: نبذة، خدمات، وصور أعمال تجذب العملاء.</p><div class="foot"><div class="price">100 <small>جنيه / $5</small></div><button class="mini" type="button" data-act="pick" data-id="khamsat">اطلب</button></div></article><article class="svc"><div class="top"><h3>كتابة وصف منتج لمتجر إلكتروني (10 منتجات)</h3><span class="del">التسليم: 48 ساعة</span></div><p>10 أوصاف منتجات مقنعة لمتجرك الإلكتروني تزيد المبيعات وتوضح قيمة كل منتج.</p><div class="foot"><div class="price">150 <small>جنيه / $8</small></div><button class="mini" type="button" data-act="pick" data-id="product-desc">اطلب</button></div></article><article class="svc"><div class="top"><h3>إنشاء حساب LinkedIn من الصفر + 5 منشورات</h3><span class="del">التسليم: 3 أيام</span></div><p>إنشاء حساب لينكدإن احترافي من الصفر مع 5 منشورات جاهزة للنشر.</p><div class="foot"><div class="price">200 <small>جنيه / $10</small></div><button class="mini" type="button" data-act="pick" data-id="linkedin-zero">اطلب</button></div></article><article class="svc"><div class="top"><h3>تصميم سيرة ذاتية انفوجرافيك ملونة</h3><span class="del">التسليم: 24 ساعة</span></div><p>سيرة ذاتية انفوجرافيك ملونة وجذابة تبرز خبرتك بشكل بصري مميز.</p><div class="foot"><div class="price">140 <small>جنيه / $7</small></div><button class="mini" type="button" data-act="pick" data-id="infographic-cv">اطلب</button></div></article><article class="svc"><div class="top"><h3>مراجعة وتدقيق CV موجود + تعديلات</h3><span class="del">التسليم: 12 ساعة</span></div><p>مراجعة وتدقيق سيرتك الحالية مع تعديلات عملية لتحسينها فورًا.</p><div class="foot"><div class="price">60 <small>جنيه / $3</small></div><button class="mini" type="button" data-act="pick" data-id="cv-review">اطلب</button></div></article><article class="svc"><div class="top"><h3>كتابة خطة عمل بسيطة لمشروع صغير</h3><span class="del">التسليم: 3 أيام</span></div><p>خطة عمل واضحة وبسيطة لمشروعك الصغير: فكرة، سوق، وتكاليف.</p><div class="foot"><div class="price">250 <small>جنيه / $12</small></div><button class="mini" type="button" data-act="pick" data-id="business-plan">اطلب</button></div></article><article class="svc"><div class="top"><h3>خدمة استشارة مهنية 30 دقيقة على الإيميل</h3><span class="del">التسليم: نفس اليوم</span></div><p>استشارة مهنية 30 دقيقة على الإيميل — رد مفصل على أسئلتك وخطة عملية.</p><div class="foot"><div class="price">80 <small>جنيه / $4</small></div><button class="mini" type="button" data-act="pick" data-id="consultation">اطلب</button></div></article></div></section><section id="bundles"><div class="shead"><h2>✦ باقات مميزة</h2><p>وفّر أكتر لما تجمع خدماتك في باقة واحدة — سعر واضح قبل ما تبدأ.</p></div><div class="bgrid" style="margin-top:12px"><div class="bun"><h3 style="font-size:15px">باقة البداية</h3><p style="font-size:12.5px;color:var(--mut);line-height:1.9;margin-top:4px">بداية قوية لتقديمك على أول وظيفة.</p><div style="margin:10px 0 4px"><span class="price">140</span> <small style="color:var(--mut)">جنيه / $7</small></div><div class="old">160 جنيه / $8</div><div style="font-size:12px;color:var(--ok);font-weight:800;margin-top:4px">وفّر: 20 جنيه / $1</div><div style="font-size:12px;color:var(--mut);margin-top:8px">تشمل:</div><ul><li>سيرة ذاتية احترافية</li><li>خطاب تغطية مخصص</li></ul><button class="btn gold" type="button" data-act="pickpkg" data-pkg="0">اطلب الباقة</button></div><div class="bun best"><span class="tagbest">الأكثر طلبًا</span><h3 style="font-size:15px">باقة الاحتراف</h3><p style="font-size:12.5px;color:var(--mut);line-height:1.9;margin-top:4px">حضور مهني متكامل على كل الجبهات.</p><div style="margin:10px 0 4px"><span class="price">200</span> <small style="color:var(--mut)">جنيه / $10</small></div><div class="old">240 جنيه / $12</div><div style="font-size:12px;color:var(--ok);font-weight:800;margin-top:4px">وفّر: 40 جنيه / $2</div><div style="font-size:12px;color:var(--mut);margin-top:8px">تشمل:</div><ul><li>سيرة ذاتية احترافية</li><li>بروفايل لينكدإن متكامل</li><li>خطاب تغطية مخصص</li></ul><button class="btn gold" type="button" data-act="pickpkg" data-pkg="1">اطلب الباقة</button></div><div class="bun"><h3 style="font-size:15px">باقة الأعمال</h3><p style="font-size:12.5px;color:var(--mut);line-height:1.9;margin-top:4px">محتوى وهوية جاهزة لصفحتك لمدة شهر.</p><div style="margin:10px 0 4px"><span class="price">350</span> <small style="color:var(--mut)">جنيه / $18</small></div><div class="old">400 جنيه / $21</div><div style="font-size:12px;color:var(--ok);font-weight:800;margin-top:4px">وفّر: 50 جنيه / $3</div><div style="font-size:12px;color:var(--mut);margin-top:8px">تشمل:</div><ul><li>10 بوستات سوشيال ميديا</li><li>تصميم لوجو بسيط احترافي</li></ul><button class="btn gold" type="button" data-act="pickpkg" data-pkg="2">اطلب الباقة</button></div></div></section>
+</main>
+<footer style="padding-bottom: 104px;"><div class="sami-fo"><a href="/sanad/d/8ca7afa20547/app.apk" download="" class="sami-apk" style="background:#7a5c2e!important;color:#fffdf8!important">⬇️ حمّل التطبيق (APK)</a><div class="sami-cnt"><div id="sami-counter" dir="rtl" style="display: block; margin: 0px; padding: 0px; color: inherit; font: inherit;"></div></div><div class="sami-links"> · <a href="https://sami-apps.pages.dev" target="_blank" rel="noopener">تطبيقاتي</a> · <a href="https://rawabti.pages.dev/" target="_blank" rel="noopener">كل روابطي</a></div><div class="sami-copy"><div class="inner"><div id="sanadCounter" style="display:none"></div><div class="copy">© ٢٠٢٦ سامي صالح — جميع الحقوق محفوظة</div><div class="legal"><a href="/sanad/privacy/">سياسة الخصوصية</a><i style="color:#57506B">•</i><a href="/sanad/terms/">الشروط والأحكام</a><i style="color:#57506B">•</i><a href="https://t.me/SanadStore_EG2026" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" style="flex:0 0 auto;vertical-align:-3px"><path fill="currentColor" d="M9.04 15.51l-.38 5.36c.54 0 .78-.23 1.06-.51l2.55-2.44 5.29 3.87c.97.54 1.66.26 1.92-.9l3.48-16.29c.31-1.44-.52-2-1.47-1.65L1.9 9.98c-1.4.55-1.38 1.33-.24 1.68l4.83 1.51L17.7 5.6c.53-.35 1.01-.16.61.19l-9.27 8.72z"></path></svg>قناة سند على تليجرام</a><i style="color:#57506B">•</i><a href="mailto:samisaleh875@gmail.com">تواصل معنا</a></div></div></div></div><div class="samisites" style="font-size:12px;opacity:.78;line-height:2;margin-top:10px;text-align:center"></div></footer>
+</div>
+<script src="/sanad/counter.js?v=1" defer></script>
+<script src="/sami-a11y-3.js?v=3.0" defer></script>
+<nav hidden aria-hidden="true" data-langalt><a hreflang="ar" href="/sanad/services.html" aria-current="true">العربية</a><a hreflang="en" href="/en/services.html">English</a></nav>
+<script src="/sanad/sanad-unify.js?v=a0727f4d" defer></script><script src="/sami-actions.js" defer></script>
+</script></body>
+</html>
