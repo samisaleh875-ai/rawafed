@@ -1,0 +1,3906 @@
+{
+"/about/index.html": {
+"h": "06f199c4f9688c812b2821f5c8bd7607e18183d3",
+"d": "2026-12-10"
+},
+"/ai-tools/audio/index.html": {
+"h": "84aa17aefa9abd0838ce94682752cf06db8a5d22",
+"d": "2026-12-11"
+},
+"/ai-tools/books/index.html": {
+"h": "91d4ace0e715ae4ee8f6cc3fdead49d2bd96be1e",
+"d": "2026-12-11"
+},
+"/ai-tools/coding/index.html": {
+"h": "089de687f722a4320cb43e90ba4b40aab3623b65",
+"d": "2026-12-11"
+},
+"/ai-tools/design/index.html": {
+"h": "515d47ab2a70ca8bf3bc9ee6267ad3f8729b65c0",
+"d": "2026-12-11"
+},
+"/ai-tools/education/index.html": {
+"h": "1c2780ec212315a1f5bcdb19e81d74cf92eb82b6",
+"d": "2026-12-11"
+},
+"/ai-tools/images/index.html": {
+"h": "c341e55f50cda02120609c57ba90a385c2f5b822",
+"d": "2026-12-11"
+},
+"/ai-tools/local/index.html": {
+"h": "d556fc4294a90ff656ad4de9211b31cc6b9c2164",
+"d": "2026-12-11"
+},
+"/ai-tools/marketing/index.html": {
+"h": "e08a0df5658c08ae503dff51e3364f7f74967af9",
+"d": "2026-12-11"
+},
+"/ai-tools/productivity/index.html": {
+"h": "10227a95b3425049b89ee9a77f1d4e3f8905a0bc",
+"d": "2026-12-11"
+},
+"/ai-tools/research/index.html": {
+"h": "15ea0d33f3161b746442020c0331ac05912b80e5",
+"d": "2026-12-11"
+},
+"/ai-tools/video/index.html": {
+"h": "4e1e247a4164d06de0ae1a8625ca609ed5f3504d",
+"d": "2026-12-11"
+},
+"/ai-tools/writing/index.html": {
+"h": "e6d7966ee14610170d37bcdd34f8e7ec52ac8b1d",
+"d": "2026-12-11"
+},
+"/category/audio/index.html": {
+"h": "2e6f6c6b7a894bba699c9ec995c61b5e4dae0fe3",
+"d": "2026-12-05"
+},
+"/category/coding/index.html": {
+"h": "9ecd287c7161c8ea0fb1c4ebe3239f6e5639b3b2",
+"d": "2026-12-14"
+},
+"/category/design/index.html": {
+"h": "bac1a3fcc9eae986e08c9ccab8dd8380b8ccbf05",
+"d": "2026-12-05"
+},
+"/category/images/index.html": {
+"h": "2491194a8101fe0360846ddb9f0fb9b7786a4d52",
+"d": "2026-12-05"
+},
+"/category/productivity/index.html": {
+"h": "c6857faaedff2ec24579fcc62cbeb8a3f24039e2",
+"d": "2026-12-15"
+},
+"/category/research/index.html": {
+"h": "c3c3bc1092d8be9feb07d2dfb6dfa9156081ba96",
+"d": "2026-12-05"
+},
+"/category/study/index.html": {
+"h": "19103579c7db76f6ad6503b00c5ccd8ba6903a08",
+"d": "2026-12-15"
+},
+"/category/translation/index.html": {
+"h": "33974fa781d997306fc24cfa8bb52cbba55e3646",
+"d": "2026-12-05"
+},
+"/category/video/index.html": {
+"h": "21b78b011534f8538da18532aa15306cc4f5c9a2",
+"d": "2026-12-15"
+},
+"/category/writing/index.html": {
+"h": "2bc92d5718f82d3daac14537a95b236617188131",
+"d": "2026-12-14"
+},
+"/compare/chatgpt-vs-claude-vs-gemini/index.html": {
+"h": "97d7f86a3e7a2d277aa9ce0909e5d611e1da3289",
+"d": "2026-12-05"
+},
+"/compare/deepl-vs-google-translate/index.html": {
+"h": "70a0988787a6fe856c86431ec6fa73aed7166452",
+"d": "2026-12-05"
+},
+"/compare/github-copilot-vs-windsurf-vs-cursor/index.html": {
+"h": "4e0cb5da497cb7fecda7abfcf81d8b2d2d010aad",
+"d": "2026-12-05"
+},
+"/compare/perplexity-vs-chatgpt/index.html": {
+"h": "45a951ba9aa0e598ad40645db8541683c45256ed",
+"d": "2026-12-05"
+},
+"/compare/runway-vs-pika/index.html": {
+"h": "4396a33f0a45db8bf5aaf27b831bf5d5f3560ecf",
+"d": "2026-12-05"
+},
+"/contact/index.html": {
+"h": "37eaf3f3797e4c00008c47a6ddaabe2d2e5b437b",
+"d": "2026-12-10"
+},
+"/en/about/index.html": {
+"h": "e50858c624c64b20a9f64699d09f287927c6027e",
+"d": "2026-12-10"
+},
+"/en/ai-tools/audio/index.html": {
+"h": "98e5b622c91815a0560443122dc6cbda9777ed36",
+"d": "2026-12-09"
+},
+"/en/ai-tools/books/index.html": {
+"h": "ad9cf5d882fd8d53134864b4f777c25c0b8f6308",
+"d": "2026-12-09"
+},
+"/en/ai-tools/coding/index.html": {
+"h": "1f9fbd52ef9c683bb31917194b5ac08fb2a42d43",
+"d": "2026-12-09"
+},
+"/en/ai-tools/design/index.html": {
+"h": "0c53f89ee7254189a78405bcb9051bd0791388f8",
+"d": "2026-12-09"
+},
+"/en/ai-tools/education/index.html": {
+"h": "c140fcfb9fd8cb8f166f2176f219eb25ef3714c9",
+"d": "2026-12-09"
+},
+"/en/ai-tools/images/index.html": {
+"h": "c94c94ae5ddbf98e0f130bf8daea8407e3dab5d5",
+"d": "2026-12-09"
+},
+"/en/ai-tools/index.html": {
+"h": "d9e7d3c0f9109d7bfe178231bd3311698a3cd5fb",
+"d": "2026-12-09"
+},
+"/en/ai-tools/local/index.html": {
+"h": "6ad4a88f17c5401fe5c2981d25abe1c879ed9e6b",
+"d": "2026-12-09"
+},
+"/en/ai-tools/marketing/index.html": {
+"h": "7894555f30a062db2c79bc8edb0aa6d97b589b52",
+"d": "2026-12-09"
+},
+"/en/ai-tools/productivity/index.html": {
+"h": "c5cfbcf64f25ed2984e4c527ada9833972e65deb",
+"d": "2026-12-09"
+},
+"/en/ai-tools/research/index.html": {
+"h": "15ee7291063dda69cfd6f3cdb7f287154bdc6722",
+"d": "2026-12-09"
+},
+"/en/ai-tools/video/index.html": {
+"h": "3f9aaee10f29edf2ae5fd06b9deabcfadaea5b8b",
+"d": "2026-12-09"
+},
+"/en/ai-tools/writing/index.html": {
+"h": "084bef55cad5668272f9b87eee4232c19cd24bcb",
+"d": "2026-12-09"
+},
+"/en/category/audio/index.html": {
+"h": "d593afa554593f9aad5d685213f98569cd6706ee",
+"d": "2026-12-05"
+},
+"/en/category/coding/index.html": {
+"h": "d88c45d5ba3e05fcfd961caa3f647cdfcb11feaf",
+"d": "2026-12-15"
+},
+"/en/category/design/index.html": {
+"h": "14c12df39acf6116f5381e4da481654e95c0b4ee",
+"d": "2026-12-05"
+},
+"/en/category/images/index.html": {
+"h": "a50db67b7a04a7179e3fdfbc67ad4996d5a49112",
+"d": "2026-12-15"
+},
+"/en/category/productivity/index.html": {
+"h": "336d86716e151b45d71c1e03f98d7d1a2d57bb63",
+"d": "2026-12-15"
+},
+"/en/category/research/index.html": {
+"h": "a0d97fbf457b1d224f578d3963f9ecf93a0a065a",
+"d": "2026-12-05"
+},
+"/en/category/study/index.html": {
+"h": "92f09b3e63ce5ee956bd1095dd7d1ca965923de7",
+"d": "2026-12-15"
+},
+"/en/category/translation/index.html": {
+"h": "663eba8acd9da4ee304f443f89d11d993b5d99ce",
+"d": "2026-12-05"
+},
+"/en/category/video/index.html": {
+"h": "7a8a0b0ab6a6093bedee4c7fdff3dfad738b7e5b",
+"d": "2026-12-15"
+},
+"/en/category/writing/index.html": {
+"h": "4b0448c1151bd855251cd84e4a0536be1c8f17b8",
+"d": "2026-12-15"
+},
+"/en/compare/chatgpt-vs-claude-vs-gemini/index.html": {
+"h": "3d747e04375b3a522b4ce17459413965bfd6c008",
+"d": "2026-12-05"
+},
+"/en/compare/deepl-vs-google-translate/index.html": {
+"h": "1d45c8d7a99aaeeab1ed996e01b47703ba937fa3",
+"d": "2026-12-05"
+},
+"/en/compare/github-copilot-vs-windsurf-vs-cursor/index.html": {
+"h": "386b1cb90077e05d7b44d2fb5db1ef0e6f392fb1",
+"d": "2026-12-05"
+},
+"/en/compare/perplexity-vs-chatgpt/index.html": {
+"h": "7c48a3ecf6b78885bfe52510eac39b10059a4e0d",
+"d": "2026-12-05"
+},
+"/en/compare/runway-vs-pika/index.html": {
+"h": "d984d8c5ee4676062152b6e32b8a4d7beee8722f",
+"d": "2026-12-05"
+},
+"/en/contact/index.html": {
+"h": "ea44c98cb5384be7faf55b539b7d16d4d3fcf9ac",
+"d": "2026-12-10"
+},
+"/en/featured/index.html": {
+"h": "4f41ebed80e213a99fc8d68ebf25d62a7845128d",
+"d": "2026-12-05"
+},
+"/en/paid/index.html": {
+"h": "baa4c3a8a959eed90f209dcd75745a858905ae3d",
+"d": "2026-12-05"
+},
+"/en/privacy/index.html": {
+"h": "041a698aef1485e48dded74cb8b123b7ab5889f1",
+"d": "2026-12-10"
+},
+"/en/terms/index.html": {
+"h": "f79220a812e1e2ded0951b03e1fe6876b253dcd4",
+"d": "2026-12-10"
+},
+"/en/tools/adobe-firefly/index.html": {
+"h": "207698fdedeb45116b0f157fca10c82465c473f3",
+"d": "2026-12-05"
+},
+"/en/tools/ahrefs/index.html": {
+"h": "ff03f3fb2ed09aa74170135ee7d0cdb46828c34b",
+"d": "2026-12-15"
+},
+"/en/tools/aider/index.html": {
+"h": "c8552d7e4b661a6b9df17f9292d68d6999972e1f",
+"d": "2026-12-06"
+},
+"/en/tools/airtable/index.html": {
+"h": "6f45443cb0e179db89e0dfd20cf6b4333a5d3ad4",
+"d": "2026-12-07"
+},
+"/en/tools/andi/index.html": {
+"h": "66c935cefec7cda5ad1b6daee10b076f2e110bb0",
+"d": "2026-12-06"
+},
+"/en/tools/anki/index.html": {
+"h": "3df43cabdef01ddafcd96bf662ec93c8ec8836bf",
+"d": "2026-12-06"
+},
+"/en/tools/anythingllm/index.html": {
+"h": "5c81213f4931f42ed85b4a41c56e9f6bd9007ec1",
+"d": "2026-12-06"
+},
+"/en/tools/anyword/index.html": {
+"h": "5c0b2658548aca81d5a76a8635bfb914a880eb18",
+"d": "2026-12-14"
+},
+"/en/tools/appwrite/index.html": {
+"h": "945cd6340ad33a6a8807503e39879e4fbd5f9f1b",
+"d": "2026-12-06"
+},
+"/en/tools/archive-org/index.html": {
+"h": "270bf376099b6b98af81007bc8f2f80db4569d79",
+"d": "2026-12-06"
+},
+"/en/tools/arxiv/index.html": {
+"h": "9a38f9a4bdbd637b58c9adb3d88c2da0a239a0c4",
+"d": "2026-12-06"
+},
+"/en/tools/asana/index.html": {
+"h": "e4bed95328872cedd6800b422db2e7daf320a690",
+"d": "2026-12-07"
+},
+"/en/tools/askyourpdf/index.html": {
+"h": "e7c690fa2a01c0cb091b92f7f149c09bcdc2dfea",
+"d": "2026-12-07"
+},
+"/en/tools/assemblyai/index.html": {
+"h": "efae8261f82a21a1fbe67c752befec85c37aefe1",
+"d": "2026-12-07"
+},
+"/en/tools/auphonic/index.html": {
+"h": "ec7ecaeaa7e542fc6a9a13ca56f22caa9c74c2b7",
+"d": "2026-12-07"
+},
+"/en/tools/beacons/index.html": {
+"h": "cb17eb1012daf19d9e9e9172092e65066d8984fb",
+"d": "2026-12-07"
+},
+"/en/tools/bearly/index.html": {
+"h": "5e22d77e5c33373da9387edb7f88831c055dbbb6",
+"d": "2026-12-14"
+},
+"/en/tools/beatoven/index.html": {
+"h": "882d5c6ff43887dfb7972c207f49180b2729cb57",
+"d": "2026-12-06"
+},
+"/en/tools/beehiiv/index.html": {
+"h": "c060dc8627d5f022bcea68f3832564c57d2d2839",
+"d": "2026-12-07"
+},
+"/en/tools/bfl/index.html": {
+"h": "1a93421c74d0f9be7f6d9fb3ae758fd3adbdc958",
+"d": "2026-12-06"
+},
+"/en/tools/blackbox/index.html": {
+"h": "9830b2ef2183efc93391806319ccedf767ec8cf1",
+"d": "2026-12-06"
+},
+"/en/tools/bolt-new/index.html": {
+"h": "f4fbda762045c26274b96542bc52c195c99f16ea",
+"d": "2026-12-06"
+},
+"/en/tools/bolt/index.html": {
+"h": "0b9bfaab08837b0b74fbfeadffceb60efd947284",
+"d": "2026-12-06"
+},
+"/en/tools/brilliant/index.html": {
+"h": "d2981fe7375674673f062545d201c2b7f0e73c86",
+"d": "2026-12-06"
+},
+"/en/tools/buffer/index.html": {
+"h": "352e75599108ecc4dc191c023d6213e4c1ae2402",
+"d": "2026-12-07"
+},
+"/en/tools/buttondown/index.html": {
+"h": "d88c7cdffca262d7d69a7659cd89da0fd238ff9e",
+"d": "2026-12-07"
+},
+"/en/tools/cal/index.html": {
+"h": "309bdeb47909edff17a9a58b42dab2c934caf928",
+"d": "2026-12-07"
+},
+"/en/tools/calendly/index.html": {
+"h": "dce0d1e92013ec6dc6e4d6b22f8b0cadd59e72b6",
+"d": "2026-12-07"
+},
+"/en/tools/calorie-water-calculator/index.html": {
+"h": "d8388844143aa3e67fdfef7628de0a43235a3e4f",
+"d": "2026-12-07"
+},
+"/en/tools/canva/index.html": {
+"h": "8c6af27c81af88f719b1e157047af93de5fcf2f9",
+"d": "2026-12-05"
+},
+"/en/tools/capcut/index.html": {
+"h": "0c7a2cef8841a7e27e9f7d8725d2ba6699a127de",
+"d": "2026-12-05"
+},
+"/en/tools/captions/index.html": {
+"h": "a0ac7bc9c40e646a3c609b9625485b38052def9a",
+"d": "2026-12-13"
+},
+"/en/tools/carrd/index.html": {
+"h": "64a486238620a996ca763826c4aecf87bf79dfce",
+"d": "2026-12-07"
+},
+"/en/tools/cartesia/index.html": {
+"h": "838b532b8d87c069b1173cc5e48961956a354f99",
+"d": "2026-12-07"
+},
+"/en/tools/cerebras/index.html": {
+"h": "47f8bbf133cbe3ac7f6a2f264f15bb12757dba62",
+"d": "2026-12-06"
+},
+"/en/tools/character-ai/index.html": {
+"h": "1cc0d03437214bf2798b066b8104adae5f09576c",
+"d": "2026-12-06"
+},
+"/en/tools/chatglm/index.html": {
+"h": "1262743c5f3d4221318e373e57154fc8bea93a08",
+"d": "2026-12-13"
+},
+"/en/tools/chatgpt/index.html": {
+"h": "19af373e3a8ccc958f45b69cdae1a09835185677",
+"d": "2026-12-05"
+},
+"/en/tools/chatpdf/index.html": {
+"h": "5a6fa6f18fdbfe8f739dfbd5c0e7077c2ccdd5aa",
+"d": "2026-12-13"
+},
+"/en/tools/civitai/index.html": {
+"h": "bdb64763ae110024b8a55d78e570467760858291",
+"d": "2026-12-06"
+},
+"/en/tools/claude/index.html": {
+"h": "0627ffa33f77606db38c549dc5fec670c069f3ca",
+"d": "2026-12-05"
+},
+"/en/tools/cleanup/index.html": {
+"h": "cfebed5331f48ee4707afbe923f11241a626f16f",
+"d": "2026-12-06"
+},
+"/en/tools/clickup/index.html": {
+"h": "5a6950db070361de296e77018cfe1e3e3c188736",
+"d": "2026-12-07"
+},
+"/en/tools/clideo/index.html": {
+"h": "4fae6d7b9aa7aa96c8b1ebc695728bde22426aa0",
+"d": "2026-12-06"
+},
+"/en/tools/clipdrop/index.html": {
+"h": "beb6590692d0769a0a2a768f481f98e47cfd4ae4",
+"d": "2026-12-13"
+},
+"/en/tools/clockify/index.html": {
+"h": "b81d7b3e18bb5accc5681f1844d046503960ee7c",
+"d": "2026-12-07"
+},
+"/en/tools/cloudflare-pages/index.html": {
+"h": "b2bbf8def484a66dce4eedec72832ae4c82f84f8",
+"d": "2026-12-07"
+},
+"/en/tools/clozemaster/index.html": {
+"h": "1fa9f86779ae831a9e2a3c9067276ac36b348a92",
+"d": "2026-12-06"
+},
+"/en/tools/coda/index.html": {
+"h": "09e0d717e497c1f28d65285c2a7726912ed8d48c",
+"d": "2026-12-07"
+},
+"/en/tools/codepen/index.html": {
+"h": "cd00a302ab4ffe01e927c9f0f459362519337373",
+"d": "2026-12-06"
+},
+"/en/tools/codesandbox/index.html": {
+"h": "a6535f2ff2fae9623d23c8295df065af814b5d55",
+"d": "2026-12-06"
+},
+"/en/tools/codewars/index.html": {
+"h": "f42df46b852c51b02334fc9042500d4adedc540c",
+"d": "2026-12-06"
+},
+"/en/tools/cohere/index.html": {
+"h": "4e3d71ce719d781fb5190017ec427a76fc4cd652",
+"d": "2026-12-07"
+},
+"/en/tools/colab/index.html": {
+"h": "f126d7952892aa2f74fb0c0b94efb0ecf17607a7",
+"d": "2026-12-07"
+},
+"/en/tools/connectedpapers/index.html": {
+"h": "fb6d7c4452b07a29dbf70c3998b1b5a96e2fa86b",
+"d": "2026-12-07"
+},
+"/en/tools/consensus/index.html": {
+"h": "524315d3b5b140be415a0f451de51de052ad32c9",
+"d": "2026-12-06"
+},
+"/en/tools/continue-dev/index.html": {
+"h": "8d8169bd15aa2a11933084d847493c5f3ec9e613",
+"d": "2026-12-06"
+},
+"/en/tools/coolors/index.html": {
+"h": "28ae675bcc1d37b9af5583b2048ea93ffd8e153e",
+"d": "2026-12-06"
+},
+"/en/tools/copilot-ms/index.html": {
+"h": "6b2a05f073ed7b2b3427b4b49092517b442c1a6b",
+"d": "2026-12-05"
+},
+"/en/tools/copyai/index.html": {
+"h": "14022e9634ef40aff6e65b11c87631cbe69e07d7",
+"d": "2026-12-16"
+},
+"/en/tools/coursera/index.html": {
+"h": "9989a32bc22d48415b1eac82e70e28fb09929fcc",
+"d": "2026-12-06"
+},
+"/en/tools/crowdin/index.html": {
+"h": "d704fe95957885da63e636147da9d686d33eb9bd",
+"d": "2026-12-06"
+},
+"/en/tools/cursor/index.html": {
+"h": "c94ebfad085091a569bc2f9eb51326aafe5afa6b",
+"d": "2026-12-12"
+},
+"/en/tools/d-id/index.html": {
+"h": "743f44a73464537e90bc426559100bf021dbde25",
+"d": "2026-12-06"
+},
+"/en/tools/davinci/index.html": {
+"h": "775cb4031a5f149f14012d57da18b75884236727",
+"d": "2026-12-07"
+},
+"/en/tools/decktopus/index.html": {
+"h": "8cfc56ea9ff5491d9bdeeaf6053cc5a8f0da3afa",
+"d": "2026-12-07"
+},
+"/en/tools/deepgram/index.html": {
+"h": "1e62c71a69dd7effaf3ba3553f67f0753a485cfc",
+"d": "2026-12-07"
+},
+"/en/tools/deepl/index.html": {
+"h": "2a85e57c223b5fc09b1e70fb64f9bd3c6b98e656",
+"d": "2026-12-05"
+},
+"/en/tools/deepseek/index.html": {
+"h": "8c92fc80d567c96db4743b6522af99c9b349fb7d",
+"d": "2026-12-06"
+},
+"/en/tools/descript/index.html": {
+"h": "21d71b4ba5c0e8ff573097d011686e2d06f53ab8",
+"d": "2026-12-07"
+},
+"/en/tools/desmos/index.html": {
+"h": "bcc8b3411535325c5808ab0c8436441c3a52eba8",
+"d": "2026-12-06"
+},
+"/en/tools/discord/index.html": {
+"h": "2e7b70b7a16027474de326683aaade5becfda4c3",
+"d": "2026-12-06"
+},
+"/en/tools/duck-ai/index.html": {
+"h": "75e2ae4a30e7e427b7a2c55b18942761356e1def",
+"d": "2026-12-06"
+},
+"/en/tools/duolingo/index.html": {
+"h": "133bd235a0934877af842430843998b4320c7584",
+"d": "2026-12-06"
+},
+"/en/tools/edx/index.html": {
+"h": "6ea3cfad942fef55774218963d80f8ad7c5d8c7b",
+"d": "2026-12-06"
+},
+"/en/tools/elevenlabs/index.html": {
+"h": "c8d793f05f99594165136b7593a937e9dc5f388d",
+"d": "2026-12-07"
+},
+"/en/tools/elicit/index.html": {
+"h": "c5dd0f3db977b17e9425ebd82b5a2cc11f310fe6",
+"d": "2026-12-07"
+},
+"/en/tools/evernote/index.html": {
+"h": "e2e75d2061617c9954402c171eaebdd98065b892",
+"d": "2026-12-07"
+},
+"/en/tools/exa/index.html": {
+"h": "6046fc10bd0c035bd61a92028ea0adfc8feba1df",
+"d": "2026-12-07"
+},
+"/en/tools/excalidraw/index.html": {
+"h": "6786cf042314a6db90d8ef26f805b15c039e0c8a",
+"d": "2026-12-07"
+},
+"/en/tools/exercism/index.html": {
+"h": "f1dda73a19196850ead4d9a254cff406b3e78ae7",
+"d": "2026-12-06"
+},
+"/en/tools/feedly/index.html": {
+"h": "cac103dad794ab5f138e4fbb01f92ebd9dbda2e6",
+"d": "2026-12-06"
+},
+"/en/tools/felo/index.html": {
+"h": "d06a2e54fe27dbd1ba98017aa7e7fed3e138a465",
+"d": "2026-12-06"
+},
+"/en/tools/figjam/index.html": {
+"h": "eabc59f0c5b73301f9ebba68f77a2e054f3d7600",
+"d": "2026-12-06"
+},
+"/en/tools/figma/index.html": {
+"h": "75bd1999a853cf89526da7d42ed88c685e7c5c7f",
+"d": "2026-12-07"
+},
+"/en/tools/fireflies/index.html": {
+"h": "828bfe8ee3262dad7be388156e1602a78476c3ec",
+"d": "2026-12-07"
+},
+"/en/tools/fireworks-ai/index.html": {
+"h": "10c704ff7476f80ff0c8717fb89ddb46dc8d7ba0",
+"d": "2026-12-06"
+},
+"/en/tools/fish-audio/index.html": {
+"h": "8988b74c4121fd58979357481e8141f54e9c2855",
+"d": "2026-12-07"
+},
+"/en/tools/fliki/index.html": {
+"h": "da60f6fd0eba1122fa2f8bfcbd68b0a857ea3de6",
+"d": "2026-12-07"
+},
+"/en/tools/fontshare/index.html": {
+"h": "80e676dcfdeeb74d2b98bad2576ab9316f90f371",
+"d": "2026-12-06"
+},
+"/en/tools/framer/index.html": {
+"h": "3e963f2947276b187eeba4ecd2bb7488c3e3a34f",
+"d": "2026-12-07"
+},
+"/en/tools/freecodecamp/index.html": {
+"h": "bf193530afed9f2e6770f29b58910b7400e3684c",
+"d": "2026-12-06"
+},
+"/en/tools/freepik/index.html": {
+"h": "d446b5d876bf889da7bc439fd6ae929e0f4ebd77",
+"d": "2026-12-13"
+},
+"/en/tools/gamma/index.html": {
+"h": "b8db7d711ff5d473525467171955adff6ebc9143",
+"d": "2026-12-07"
+},
+"/en/tools/gemini-notebook/index.html": {
+"h": "d0ce11bd09ed0c0356d7f52e9818c9a121fe716d",
+"d": "2026-12-05"
+},
+"/en/tools/gemini/index.html": {
+"h": "4db4ed7ab1fd6f17d3239be36fe14fa7b8e2dced",
+"d": "2026-12-05"
+},
+"/en/tools/geogebra/index.html": {
+"h": "d6c5ead207df13196bb077d6778c5c78bf500261",
+"d": "2026-12-06"
+},
+"/en/tools/getimg/index.html": {
+"h": "4588f8ddf30f303fd9690a7483869ed6f9a48f25",
+"d": "2026-12-15"
+},
+"/en/tools/ghost/index.html": {
+"h": "8f5523011920ca0c94be4a7c35e3449f30ec8d40",
+"d": "2026-12-07"
+},
+"/en/tools/github-copilot/index.html": {
+"h": "c18ec4613a3556f64863ba7b74c29bdb8eaffef1",
+"d": "2026-12-05"
+},
+"/en/tools/glosbe/index.html": {
+"h": "6278567508f38d1b25b7640a0726f5a210a5c74c",
+"d": "2026-12-06"
+},
+"/en/tools/google-ai-studio/index.html": {
+"h": "568b9cae4e252767bcb0f26cd8dcc3e0e797c536",
+"d": "2026-12-07"
+},
+"/en/tools/google-fonts/index.html": {
+"h": "9ff6887bfa18ad994b09ceb2ffb9dda85e9cea03",
+"d": "2026-12-06"
+},
+"/en/tools/google-sheets/index.html": {
+"h": "9e0d0ed966534f964ddb521963b5d512666ce581",
+"d": "2026-12-07"
+},
+"/en/tools/google-translate/index.html": {
+"h": "37b7bad47107fb9d217998ea4bf43efbc87c4fea",
+"d": "2026-12-05"
+},
+"/en/tools/grammarly/index.html": {
+"h": "ee060eb4bf8bea34e9881b62e0528848aec74c43",
+"d": "2026-12-05"
+},
+"/en/tools/granola/index.html": {
+"h": "89afc150a235792f5975a2c4566958bceba8f95e",
+"d": "2026-12-07"
+},
+"/en/tools/grok/index.html": {
+"h": "62d2f839fbdac9bfc023d6186d680fdfa322bc9f",
+"d": "2026-12-06"
+},
+"/en/tools/groq/index.html": {
+"h": "2d192f3e4a851aa648d0c08f14f824d4001b57af",
+"d": "2026-12-06"
+},
+"/en/tools/gumroad/index.html": {
+"h": "508aed6a178656b5a4b4d9d58a8746f8bdb4c001",
+"d": "2026-12-07"
+},
+"/en/tools/gutenberg/index.html": {
+"h": "1ca230033cd6472f016408436df58f4059684fa9",
+"d": "2026-12-06"
+},
+"/en/tools/hailuoai/index.html": {
+"h": "1e7db9cc6694f51745553f9f73c0405973050b03",
+"d": "2026-12-06"
+},
+"/en/tools/harvest/index.html": {
+"h": "30918343a785b1957076f67b6deac7a3f0c8cce8",
+"d": "2026-12-07"
+},
+"/en/tools/hedra/index.html": {
+"h": "4ed816afb5af4689b402ea620ac0999a0692c41e",
+"d": "2026-12-06"
+},
+"/en/tools/hemingway/index.html": {
+"h": "d24d618a28d0d63d64f60745745fe1652cb46109",
+"d": "2026-12-06"
+},
+"/en/tools/heygen/index.html": {
+"h": "301f70a5c15eb78cab4c52cb126c14bc42dd4ea9",
+"d": "2026-12-07"
+},
+"/en/tools/huggingchat/index.html": {
+"h": "302b92040929b8d680198f2a40f7080c1ea07c7f",
+"d": "2026-12-06"
+},
+"/en/tools/huggingface/index.html": {
+"h": "28408cd72fbe2747533b4317c2edcfc27bad6692",
+"d": "2026-12-07"
+},
+"/en/tools/humata/index.html": {
+"h": "96285203a06457e105a9c1b8a203a758b415fdf9",
+"d": "2026-12-07"
+},
+"/en/tools/hume/index.html": {
+"h": "be24365bc0292ba2ee6a04d705f9a2ac8d44b398",
+"d": "2026-12-06"
+},
+"/en/tools/icons8/index.html": {
+"h": "143e0b3e56bd0ef15edf6dea9b1fc2ff32446434",
+"d": "2026-12-06"
+},
+"/en/tools/ideogram/index.html": {
+"h": "a4080a69d24f57eb7ce97c2986843645e5984e0d",
+"d": "2026-12-07"
+},
+"/en/tools/ilovepdf/index.html": {
+"h": "f28675a47632340042fa361ab2a4ba5a438bb9f7",
+"d": "2026-12-06"
+},
+"/en/tools/inoreader/index.html": {
+"h": "681eab9a18263d025d947e25ad667c2be4da89b7",
+"d": "2026-12-06"
+},
+"/en/tools/invideo/index.html": {
+"h": "cb223f6895a9a1bd11996598ca606a9897a0f170",
+"d": "2026-12-13"
+},
+"/en/tools/invoiceninja/index.html": {
+"h": "82268af3d56948ccba45abdfc6f986e460f1a031",
+"d": "2026-12-07"
+},
+"/en/tools/jan/index.html": {
+"h": "3358ffe2bf5ac2fe44c7c50740506241df62d6fd",
+"d": "2026-12-06"
+},
+"/en/tools/jasper/index.html": {
+"h": "f41f5df42dad4abdb7a3be62d286b71f8529f23b",
+"d": "2026-12-15"
+},
+"/en/tools/jenni/index.html": {
+"h": "8dfc2aad189213bb6d359a039003674905091d0c",
+"d": "2026-12-07"
+},
+"/en/tools/jina-ai/index.html": {
+"h": "a355e1defe63bce10107cf553652369e675d8d23",
+"d": "2026-12-07"
+},
+"/en/tools/kaggle/index.html": {
+"h": "04f637ed3e972b5e1c06377b98cbd6033282ec2a",
+"d": "2026-12-07"
+},
+"/en/tools/kagi/index.html": {
+"h": "2fb970e9f82e7528238203bb9f3193ee1c959736",
+"d": "2026-12-14"
+},
+"/en/tools/kapwing/index.html": {
+"h": "6499cff40fae36fa4e9e854b574b24a2e4bc9755",
+"d": "2026-12-07"
+},
+"/en/tools/khanacademy/index.html": {
+"h": "932409da4f7f70b3eda55f738441e60eae4fc1b0",
+"d": "2026-12-06"
+},
+"/en/tools/khanmigo/index.html": {
+"h": "95d1e1d9ed137f7f187b85f8948e88e3177ddb8e",
+"d": "2026-12-13"
+},
+"/en/tools/kimi/index.html": {
+"h": "190ba3acec63f4141415e7eecbf9e9aa1511cba3",
+"d": "2026-12-06"
+},
+"/en/tools/kittl/index.html": {
+"h": "4a5231c8ddc924508464479af9771d6d1d5d42d9",
+"d": "2026-12-06"
+},
+"/en/tools/klap/index.html": {
+"h": "41869b72774257ed1c4d26ae71a08ad8e7791f10",
+"d": "2026-12-07"
+},
+"/en/tools/kling/index.html": {
+"h": "832665eb9508f07e7033fa243db3bed13bee3e90",
+"d": "2026-12-06"
+},
+"/en/tools/krea/index.html": {
+"h": "42385fe99dad485cbcabd76de25a3319640ceb9c",
+"d": "2026-12-07"
+},
+"/en/tools/krisp/index.html": {
+"h": "56a7f95e63c57e946ce3ad73a8271564f1d452ed",
+"d": "2026-12-07"
+},
+"/en/tools/lalal/index.html": {
+"h": "33e82b8dfdca650af0abfc2480761a989a99cb4a",
+"d": "2026-12-06"
+},
+"/en/tools/languagetool/index.html": {
+"h": "afbda81d02d62d4458ddd4bd8ddb3704294ad477",
+"d": "2026-12-13"
+},
+"/en/tools/leetcode/index.html": {
+"h": "0a30c85e490d22f37fd93a8886b26208f048c61e",
+"d": "2026-12-06"
+},
+"/en/tools/lemonsqueezy/index.html": {
+"h": "0647ae387246e962a26cbb1bdc6061d916fb637d",
+"d": "2026-12-07"
+},
+"/en/tools/leonardo/index.html": {
+"h": "8bf3b35af15d772e8608c94df040baeaf9d0946c",
+"d": "2026-12-05"
+},
+"/en/tools/lexica/index.html": {
+"h": "3108360b6254e2c8b7956d6069df871db8f58311",
+"d": "2026-12-06"
+},
+"/en/tools/linear/index.html": {
+"h": "4a2d34ed93d23fd7f0656ab96202784d39ac13be",
+"d": "2026-12-07"
+},
+"/en/tools/lingq/index.html": {
+"h": "34a15ef40d58125cda6b8602fd6f36b8a3c49247",
+"d": "2026-12-06"
+},
+"/en/tools/linguee/index.html": {
+"h": "126bee0c7288af1916471076f866d907d11634e3",
+"d": "2026-12-06"
+},
+"/en/tools/linktree/index.html": {
+"h": "c3b6114a6a8d889f6023188e91d72d5c22a06c23",
+"d": "2026-12-07"
+},
+"/en/tools/litmaps/index.html": {
+"h": "2011bd47cb2c9ee0e9423571c5aaf968e35890f9",
+"d": "2026-12-07"
+},
+"/en/tools/lmstudio/index.html": {
+"h": "1d5e21e78661950f82a928150282437d0d5bc76b",
+"d": "2026-12-13"
+},
+"/en/tools/loom/index.html": {
+"h": "3829fc13ec025aee3416766dc328c5396c2c88bf",
+"d": "2026-12-07"
+},
+"/en/tools/lovable/index.html": {
+"h": "78c216f2598d1cbe19f5818aaab79384a26d7dac",
+"d": "2026-12-07"
+},
+"/en/tools/lucid/index.html": {
+"h": "6b595049f71434c8ad40326c43f01130ca328df8",
+"d": "2026-12-06"
+},
+"/en/tools/luma-dream-machine/index.html": {
+"h": "44eb8559ffc7a0a017a64ce0a4f6ece7d527d486",
+"d": "2026-12-06"
+},
+"/en/tools/luma/index.html": {
+"h": "dda01f93be85e5413fded9e28784840db429f45a",
+"d": "2026-12-12"
+},
+"/en/tools/lumen5/index.html": {
+"h": "c5348f3081d7eacbd506cd2998674cfcfee2db49",
+"d": "2026-12-07"
+},
+"/en/tools/magicslides/index.html": {
+"h": "f28bcfe8d6d021c7117fff0ac6cbaa1a3c7a056e",
+"d": "2026-12-15"
+},
+"/en/tools/magicstudio/index.html": {
+"h": "d232d6e1f1e5b37bdd2973bcca748340a476ade4",
+"d": "2026-12-06"
+},
+"/en/tools/mailchimp/index.html": {
+"h": "2819290557e977cd4dd11a3163cf07db57a3572d",
+"d": "2026-12-07"
+},
+"/en/tools/mailerlite/index.html": {
+"h": "fe41b9a8ad2e3f5f251f9230a7f6fd68cca4c2d6",
+"d": "2026-12-07"
+},
+"/en/tools/make/index.html": {
+"h": "ecbf7d59817c74e4f5951516a5f5dab91b6f62ca",
+"d": "2026-12-07"
+},
+"/en/tools/manus/index.html": {
+"h": "e37ff4b766db7c9009495e935547a5fe0b95aff0",
+"d": "2026-12-08"
+},
+"/en/tools/mapify/index.html": {
+"h": "1b8e5e0088f8c8d62f1836d72f1daf396124e9d7",
+"d": "2026-12-07"
+},
+"/en/tools/matecat/index.html": {
+"h": "a64b1b2bd03fa0eca5dacd2199c7cee640ae3a53",
+"d": "2026-12-06"
+},
+"/en/tools/mathpix/index.html": {
+"h": "7428a4d5ff67a87f4e7864d83e64a7a825b6ce5c",
+"d": "2026-12-13"
+},
+"/en/tools/mathway/index.html": {
+"h": "8fbdb4ede98f356106f4a7be35b278a7a428f225",
+"d": "2026-12-06"
+},
+"/en/tools/mdn/index.html": {
+"h": "ad3b4df00a4ebc96ae39aea6c14790f642e5bc4b",
+"d": "2026-12-06"
+},
+"/en/tools/meta-ai/index.html": {
+"h": "a62c7b231fd68a0906bca175818793e5a56093fd",
+"d": "2026-12-06"
+},
+"/en/tools/midjourney/index.html": {
+"h": "95ea506732e44c0990baa2b2f31cfaebb269e80a",
+"d": "2026-12-14"
+},
+"/en/tools/mindgrasp/index.html": {
+"h": "ec48f97598825c71d196b31c7c7af70620a02476",
+"d": "2026-12-06"
+},
+"/en/tools/mindmeister/index.html": {
+"h": "7b60556d3ab2de1fff6e5ef385235eddccbdce1a",
+"d": "2026-12-07"
+},
+"/en/tools/miro/index.html": {
+"h": "347d119a0eb6a0a5d2f82f1a11e444a32af46ad9",
+"d": "2026-12-07"
+},
+"/en/tools/mistral-vibe/index.html": {
+"h": "5df44291c0da76084911b6bc0ef192f4dba755b7",
+"d": "2026-12-05"
+},
+"/en/tools/mistral/index.html": {
+"h": "d8c0dc529991d8559fb509e9c0dbdad916fef162",
+"d": "2026-12-07"
+},
+"/en/tools/mit-ocw/index.html": {
+"h": "1d4b60def5a0f9d7fe145a4a5e8d2528b9c8b729",
+"d": "2026-12-06"
+},
+"/en/tools/mmhmm/index.html": {
+"h": "075b71952349b5172e8e71922461962082aac705",
+"d": "2026-12-11"
+},
+"/en/tools/moises/index.html": {
+"h": "7b5ad6e341e0c39ae7b8b0cc33771c9ab61474a4",
+"d": "2026-12-06"
+},
+"/en/tools/monday/index.html": {
+"h": "8f4c67f5444116cd3a93b69c56d4356c8fd79c6e",
+"d": "2026-12-07"
+},
+"/en/tools/morgen/index.html": {
+"h": "e6741a41ede47a72ff0b643a72f08df0ae233aab",
+"d": "2026-12-07"
+},
+"/en/tools/ms-designer/index.html": {
+"h": "205766ec50931e1a705c99a9204d4e398e833e0a",
+"d": "2026-12-05"
+},
+"/en/tools/ms-translator/index.html": {
+"h": "9aaf48ee36ab0cc36b512d65826503b4d73b875d",
+"d": "2026-12-06"
+},
+"/en/tools/murf/index.html": {
+"h": "bcd46df37c82896527fbf0494f0595731ded7d10",
+"d": "2026-12-07"
+},
+"/en/tools/n8n/index.html": {
+"h": "04b1a5424ad553f495e30ab9c664fa181434a0f2",
+"d": "2026-12-06"
+},
+"/en/tools/napkin/index.html": {
+"h": "f88f2f772bc9ef40d3851869f778315d637f40e6",
+"d": "2026-12-07"
+},
+"/en/tools/neon/index.html": {
+"h": "43b11f2eea2970f53641afe6836665c12772bda4",
+"d": "2026-12-07"
+},
+"/en/tools/netlify/index.html": {
+"h": "f628f6b5eaac7724d4e701920f6b71e594437fe2",
+"d": "2026-12-07"
+},
+"/en/tools/nightcafe/index.html": {
+"h": "f20640d5213c7026729f8cb442e40343fa9dd905",
+"d": "2026-12-07"
+},
+"/en/tools/notegpt/index.html": {
+"h": "2176dbd9725c1de3d925b79a1cf4d010100c5bc9",
+"d": "2026-12-15"
+},
+"/en/tools/notion/index.html": {
+"h": "b41b758fe6b1f5b0d3852e8d8f823dcfae754db8",
+"d": "2026-12-07"
+},
+"/en/tools/nvidia-nim/index.html": {
+"h": "9186579e96531a5e5810c101dc1817b575c80565",
+"d": "2026-12-06"
+},
+"/en/tools/obsidian/index.html": {
+"h": "8f98c5fc61606ae110c00ef7590b6449c163a933",
+"d": "2026-12-07"
+},
+"/en/tools/ollama/index.html": {
+"h": "9110ee8cc4f9cb88e851c11f71da68a5c3310f45",
+"d": "2026-12-06"
+},
+"/en/tools/openrouter/index.html": {
+"h": "737370f5ff2eddb7f776e9963fe24f1c1425d588",
+"d": "2026-12-13"
+},
+"/en/tools/openstax/index.html": {
+"h": "bc408c32c2317e41e637dbe8c8d0df8e8a07846f",
+"d": "2026-12-06"
+},
+"/en/tools/openwebui/index.html": {
+"h": "733e5ac4f1e2c72b5e054df004e663368215a9f8",
+"d": "2026-12-06"
+},
+"/en/tools/opusclip/index.html": {
+"h": "c9ecb08a699f7c197f4515f741e34995cc5d1691",
+"d": "2026-12-06"
+},
+"/en/tools/otter/index.html": {
+"h": "1f0e7721b27deecf116bfda9d2d3514c8c0b38eb",
+"d": "2026-12-07"
+},
+"/en/tools/papago/index.html": {
+"h": "513d77e40b344489a7e33342e6c6ec986c7874f3",
+"d": "2026-12-06"
+},
+"/en/tools/paperpal/index.html": {
+"h": "66766c613d01e9b7992ffd6d48e91d9df8ee3b6a",
+"d": "2026-12-06"
+},
+"/en/tools/pdf24/index.html": {
+"h": "77dfb1618261718ecce5fe40d26e355f689fd077",
+"d": "2026-12-06"
+},
+"/en/tools/perplexity/index.html": {
+"h": "59c200a4ff3ab9da452334f5dc27d6f73bd796da",
+"d": "2026-12-05"
+},
+"/en/tools/pexels/index.html": {
+"h": "bde48234549bf97bf4e4a46b7fb5e0dd65ac44d9",
+"d": "2026-12-07"
+},
+"/en/tools/photomath/index.html": {
+"h": "bba6ef4209dd146d6a0ef640d56977121c92242b",
+"d": "2026-12-06"
+},
+"/en/tools/photopea/index.html": {
+"h": "1432dec66bce08be6a20c98697e5d5d1c8192825",
+"d": "2026-12-05"
+},
+"/en/tools/photoroom/index.html": {
+"h": "b83639c5c9d50e077970b14ed8f16f05749138bf",
+"d": "2026-12-07"
+},
+"/en/tools/pictory/index.html": {
+"h": "94ec3ca16504b54a495d0ed7652f91291562d147",
+"d": "2026-12-07"
+},
+"/en/tools/pika/index.html": {
+"h": "bee58be3c70718bc0cdc25e3ed3d38af3af349cc",
+"d": "2026-12-07"
+},
+"/en/tools/pixlr/index.html": {
+"h": "6c6003bfce45c544c29a142a3d43be976f794273",
+"d": "2026-12-06"
+},
+"/en/tools/pixverse/index.html": {
+"h": "adb37e631f57bbc426b1743f0b0ad82f7eea1916",
+"d": "2026-12-06"
+},
+"/en/tools/playgroundai/index.html": {
+"h": "8563cdb8a21e9cca2c5670282c82977094dedc92",
+"d": "2026-12-06"
+},
+"/en/tools/playht/index.html": {
+"h": "479b063a9df98c879496d6dd49f324fd10d04c94",
+"d": "2026-12-16"
+},
+"/en/tools/podcast-adobe/index.html": {
+"h": "59792eb5e94c6350be5f0c23175433e3dcff56e0",
+"d": "2026-12-06"
+},
+"/en/tools/poe/index.html": {
+"h": "e68af9d8ab08c32920ffa2bd99297f2da3635756",
+"d": "2026-12-06"
+},
+"/en/tools/postman/index.html": {
+"h": "3346aa6fd6b76607ad939886d8d50b77adab0576",
+"d": "2026-12-07"
+},
+"/en/tools/prowritingaid/index.html": {
+"h": "3b054b0918216a56a6d923527f9fb5d963822f84",
+"d": "2026-12-07"
+},
+"/en/tools/qodo/index.html": {
+"h": "06bb423d9dee9167616e20235eae5d73a14dfddc",
+"d": "2026-12-07"
+},
+"/en/tools/quillbot/index.html": {
+"h": "6c9bb7e6492e5b1d0bbb0427f38d774355d40daf",
+"d": "2026-12-05"
+},
+"/en/tools/quizlet/index.html": {
+"h": "20862d199755968344b816c32936d11eda2c50ec",
+"d": "2026-12-06"
+},
+"/en/tools/qwen/index.html": {
+"h": "ace696dc22ac398a68b17bbace0b34633e809450",
+"d": "2026-12-05"
+},
+"/en/tools/railway/index.html": {
+"h": "0148f5c7ac59ebee452f4b5bd128ac6c1a7e7059",
+"d": "2026-12-07"
+},
+"/en/tools/raindrop/index.html": {
+"h": "0edfc134cccaa3491c1bf558f30c96c6146c263b",
+"d": "2026-12-06"
+},
+"/en/tools/raycast/index.html": {
+"h": "cd40016ef279bf02e8b535103d3b08eee7f45eb9",
+"d": "2026-12-06"
+},
+"/en/tools/readwise/index.html": {
+"h": "f05e38dc17a10f95fdad9dfdc3973a301e550c10",
+"d": "2026-12-07"
+},
+"/en/tools/realtime-colors/index.html": {
+"h": "b424d1b483825d6b3299259b951477df7e361038",
+"d": "2026-12-06"
+},
+"/en/tools/reclaim/index.html": {
+"h": "f9baa8ecef92ccc1a84c8a1f3e3ff18af13e7f5d",
+"d": "2026-12-07"
+},
+"/en/tools/recraft/index.html": {
+"h": "f3f80f7b2cf90d3f60fc66b0a2dfb4070a179aa3",
+"d": "2026-12-07"
+},
+"/en/tools/remnote/index.html": {
+"h": "50ba7c5eac4f7bdf6ce4e4c137fe8990541f6bce",
+"d": "2026-12-06"
+},
+"/en/tools/remove-bg/index.html": {
+"h": "be39a8678995ef825a75fc2f5619d5b66b3b375d",
+"d": "2026-12-05"
+},
+"/en/tools/render/index.html": {
+"h": "24c246cbb39c45ff65f47b2102780275241c673f",
+"d": "2026-12-07"
+},
+"/en/tools/replicate/index.html": {
+"h": "db528eb8c2ed9a861c66149b8e88e7cb31b9f5f7",
+"d": "2026-12-06"
+},
+"/en/tools/replit/index.html": {
+"h": "057338ca98a1a38ac0827d6f7bf92625cc64d94d",
+"d": "2026-12-07"
+},
+"/en/tools/research-rabbit/index.html": {
+"h": "2b3cee1d36f12a85c73b8d8b9e7da990a8bf00d2",
+"d": "2026-12-06"
+},
+"/en/tools/researchrabbit/index.html": {
+"h": "001785100bce61f9d97123e64bec7d012f70a44b",
+"d": "2026-12-15"
+},
+"/en/tools/reverso/index.html": {
+"h": "9b28b93a38fc611441334adf0643e9a2c07bf159",
+"d": "2026-12-06"
+},
+"/en/tools/riffusion/index.html": {
+"h": "0d090e3c36998576f0c318c655df39cb5d758e04",
+"d": "2026-12-11"
+},
+"/en/tools/riverside/index.html": {
+"h": "0618580719afb8f0f41eef20bbbb886dea13d783",
+"d": "2026-12-15"
+},
+"/en/tools/roadmapsh/index.html": {
+"h": "b47fea2e49ca2e62dd00632236ece6c7caae6def",
+"d": "2026-12-06"
+},
+"/en/tools/runway/index.html": {
+"h": "25e21fe0b640b88128d3721589164c1d4958ebfa",
+"d": "2026-12-07"
+},
+"/en/tools/rytr/index.html": {
+"h": "802d3cfbd6f161b746f9774c1a08a972f190b0fb",
+"d": "2026-12-12"
+},
+"/en/tools/scholar/index.html": {
+"h": "f33bd2a4cd8e6954d61373a2ce7508de4f635b6f",
+"d": "2026-12-06"
+},
+"/en/tools/scispace/index.html": {
+"h": "af50cfcd74270138ebdd44adb606f187cb0ad53c",
+"d": "2026-12-06"
+},
+"/en/tools/scite/index.html": {
+"h": "1784d6a65c17767f10b19505931537623199e3da",
+"d": "2026-12-06"
+},
+"/en/tools/screenpal/index.html": {
+"h": "3557d3559cf82300274c959701aaa96ff98beca0",
+"d": "2026-12-06"
+},
+"/en/tools/semanticscholar/index.html": {
+"h": "fef5042f36cf8016fb91656b18c55f5296de50f7",
+"d": "2026-12-06"
+},
+"/en/tools/semrush/index.html": {
+"h": "70cc91b02901c2003338ed9787824ea0bdb26e63",
+"d": "2026-12-07"
+},
+"/en/tools/slack/index.html": {
+"h": "4d02440f6d71d5e77ae71e42c3688b921b57f12a",
+"d": "2026-12-07"
+},
+"/en/tools/smallpdf/index.html": {
+"h": "cc9f375b804e11dfdfdf883d42cd21c185a3da7b",
+"d": "2026-12-06"
+},
+"/en/tools/smartcat/index.html": {
+"h": "6731a9d738f810acbee08a42df2570194d6cc390",
+"d": "2026-12-06"
+},
+"/en/tools/soundraw/index.html": {
+"h": "dba5d51c6b1328eacfa8e12cc88cafadca6ba1d7",
+"d": "2026-12-06"
+},
+"/en/tools/sourcegraph/index.html": {
+"h": "ccd6fa40ee2aaf0d6f408d3f00a40589f1c3f355",
+"d": "2026-12-06"
+},
+"/en/tools/speechify/index.html": {
+"h": "802477d9032b552434e17236e07f42bdf8aeb86c",
+"d": "2026-12-07"
+},
+"/en/tools/splitwise/index.html": {
+"h": "d43953ce3c3bc54bb9d1a920c049ca535e1db902",
+"d": "2026-12-06"
+},
+"/en/tools/squoosh/index.html": {
+"h": "e55048ac3bd6d698965d6c51a7d8676474e27d29",
+"d": "2026-12-06"
+},
+"/en/tools/stability/index.html": {
+"h": "9c362158fe8a4b920289c17148d3c8402c8dd064",
+"d": "2026-12-06"
+},
+"/en/tools/stackblitz/index.html": {
+"h": "4d5e30702a3021e54ac205d6a74d95bd23a7a9de",
+"d": "2026-12-07"
+},
+"/en/tools/stirlingpdf/index.html": {
+"h": "f7ab98cd349ac6cb1c9ec759f98e5fe6cc84a450",
+"d": "2026-12-06"
+},
+"/en/tools/storm/index.html": {
+"h": "6ee831739a54ce34dbc17ce966ddcddd8bd826a2",
+"d": "2026-12-06"
+},
+"/en/tools/streamlit/index.html": {
+"h": "6b1c2a60d7154e665b0ce23d92a4eb3fd0e62afb",
+"d": "2026-12-06"
+},
+"/en/tools/stripe/index.html": {
+"h": "68b100b7d1bd30409fc41044e483b2360468ec42",
+"d": "2026-12-07"
+},
+"/en/tools/submagic/index.html": {
+"h": "0b5b43aae24ca3b828fb615f20446ced3237ebdb",
+"d": "2026-12-15"
+},
+"/en/tools/substack/index.html": {
+"h": "210c44c73ef9d9f67278c278912e1c819bff83d7",
+"d": "2026-12-07"
+},
+"/en/tools/sudowrite/index.html": {
+"h": "3859de59704195e560ee94505c6d30e82a58843a",
+"d": "2026-12-06"
+},
+"/en/tools/suno/index.html": {
+"h": "896829c2e12beca55bdce8f0c2aa524928c7f7e8",
+"d": "2026-12-07"
+},
+"/en/tools/supabase/index.html": {
+"h": "3c638505c4d899dee64c6d5698bf0c195b96493a",
+"d": "2026-12-07"
+},
+"/en/tools/surveymonkey/index.html": {
+"h": "a5641eee2d4e44dd06b8dd6ab4e31ceb516cc9c7",
+"d": "2026-12-06"
+},
+"/en/tools/symbolab/index.html": {
+"h": "5e7c2347abe580e3dd450897ee47bb05a1130ae9",
+"d": "2026-12-06"
+},
+"/en/tools/synthesia/index.html": {
+"h": "f7a587f1af923525ecc17f2f5be7f370410457e0",
+"d": "2026-12-07"
+},
+"/en/tools/tabnine/index.html": {
+"h": "9e817cce69cfea44a043b5711f67c37c1ca8737c",
+"d": "2026-12-11"
+},
+"/en/tools/tatoeba/index.html": {
+"h": "cc25faf3785b3ec2b046764a2512a575be3a6b2e",
+"d": "2026-12-06"
+},
+"/en/tools/tavily/index.html": {
+"h": "c85535fa920f88510f3844b6a18b983262617dda",
+"d": "2026-12-07"
+},
+"/en/tools/teams/index.html": {
+"h": "d62d4e09c5f778abeaa8e202a012f15fdea46002",
+"d": "2026-12-06"
+},
+"/en/tools/telegram/index.html": {
+"h": "2515742fe6bb41b6f024aeffdd01e84780dc818f",
+"d": "2026-12-06"
+},
+"/en/tools/tella/index.html": {
+"h": "d36f8004422015c55503e06c8a587097e1df4324",
+"d": "2026-12-07"
+},
+"/en/tools/tensorart/index.html": {
+"h": "4653dbdbc92155e32b10298b98aea0924e332b60",
+"d": "2026-12-06"
+},
+"/en/tools/textblaze/index.html": {
+"h": "689773287d6e6a8b2bf5344b8cb500cc26312081",
+"d": "2026-12-06"
+},
+"/en/tools/theodinproject/index.html": {
+"h": "0050890319971f59e51e09669591cd8b78a48b51",
+"d": "2026-12-06"
+},
+"/en/tools/tinypng/index.html": {
+"h": "71a11ff85b5462d92f7bd97b6102e6468f3f872f",
+"d": "2026-12-07"
+},
+"/en/tools/tinywow/index.html": {
+"h": "727dacfb1d7b4e0546236379286ef3785cc77f47",
+"d": "2026-12-06"
+},
+"/en/tools/tldraw/index.html": {
+"h": "a0e9ac5723094012f06a34f0a392bdb9cae94c26",
+"d": "2026-12-06"
+},
+"/en/tools/tldv/index.html": {
+"h": "000706ffdb3b5ff97296ffec885a8bd00cbca234",
+"d": "2026-12-07"
+},
+"/en/tools/todoist/index.html": {
+"h": "b02e54e96ad6bd2019a2a5a34c6d328ade48ef0b",
+"d": "2026-12-06"
+},
+"/en/tools/together-ai/index.html": {
+"h": "4773a9c857c0fa83d915c09798db4d9814dd1df6",
+"d": "2026-12-06"
+},
+"/en/tools/toggl/index.html": {
+"h": "4ea3825567f16a240af3fec43dbef15309036299",
+"d": "2026-12-06"
+},
+"/en/tools/trello/index.html": {
+"h": "f34b9900bcf33f70d50084d4913bf184ca236b9d",
+"d": "2026-12-07"
+},
+"/en/tools/turbolearn/index.html": {
+"h": "a33d16cdae1c675548a90f88ff6089e482e116e4",
+"d": "2026-12-12"
+},
+"/en/tools/typeform/index.html": {
+"h": "6491389337c5d33e3724e373a2b2716ff9358164",
+"d": "2026-12-07"
+},
+"/en/tools/udio/index.html": {
+"h": "24d5a11ca3ae745bab13454289ad415d581a0c2d",
+"d": "2026-12-06"
+},
+"/en/tools/uizard/index.html": {
+"h": "1bb9010810061087e629c2012e252583ef5addb2",
+"d": "2026-12-06"
+},
+"/en/tools/undraw/index.html": {
+"h": "d032adb83ec15747d13b000dcdfba7cff822e880",
+"d": "2026-12-06"
+},
+"/en/tools/unsplash/index.html": {
+"h": "7811abd12ab0e4e2fad6a76e12bb3431b96333f1",
+"d": "2026-12-07"
+},
+"/en/tools/upscayl/index.html": {
+"h": "3f7a1a2f48c75ad063cc0f677bb307c91d8b9d1d",
+"d": "2026-12-06"
+},
+"/en/tools/v0/index.html": {
+"h": "256054ebfaff978639ab4302f1ca0cce6de8126a",
+"d": "2026-12-07"
+},
+"/en/tools/veed/index.html": {
+"h": "59ba3bc02342fd019e30c81dbfe066a17b6095e6",
+"d": "2026-12-06"
+},
+"/en/tools/vercel/index.html": {
+"h": "f37c5e4c6c8cdecee2f7414c50d191bebb451c79",
+"d": "2026-12-07"
+},
+"/en/tools/vidu/index.html": {
+"h": "7120664422bb980e0b3f84a2e833d46a03cb1843",
+"d": "2026-12-06"
+},
+"/en/tools/vimeo/index.html": {
+"h": "dc05c61240ebc372460dd4fa3df5f5fd86df92f3",
+"d": "2026-12-06"
+},
+"/en/tools/vizard/index.html": {
+"h": "da9161e9c3663273cc6a70df3c542e4273af5ca1",
+"d": "2026-12-07"
+},
+"/en/tools/voicemod/index.html": {
+"h": "2e0c446ba09a5c0c4ec3b2b52ee6057c6391a399",
+"d": "2026-12-06"
+},
+"/en/tools/wave/index.html": {
+"h": "80e495410e328821b2d8be678cd9fbb9c2793b4b",
+"d": "2026-12-06"
+},
+"/en/tools/webflow/index.html": {
+"h": "b82efa5cec8df27122fece16e52af3c9836e225a",
+"d": "2026-12-07"
+},
+"/en/tools/weblate/index.html": {
+"h": "5283e763aa8516df577f9866d61fa2f3e0497e23",
+"d": "2026-12-06"
+},
+"/en/tools/whatsapp/index.html": {
+"h": "118cc6bd7632d38bfff4ce2380b9a94ddbe948d2",
+"d": "2026-12-06"
+},
+"/en/tools/whimsical/index.html": {
+"h": "cd3be63b2ccf9657ae0f2c86c17569b076c013f3",
+"d": "2026-12-07"
+},
+"/en/tools/windsurf/index.html": {
+"h": "beffcd140d65ed181b53c4b1f8bf03f2c890bf32",
+"d": "2026-12-15"
+},
+"/en/tools/wisprflow/index.html": {
+"h": "e3917493c581c03f3b85d9450e198596bc06e837",
+"d": "2026-12-07"
+},
+"/en/tools/wolframalpha/index.html": {
+"h": "744be0354f155e964d9075b1cc6bb3cb67b89f39",
+"d": "2026-12-06"
+},
+"/en/tools/wondershare-filmora/index.html": {
+"h": "e68c189ae249687a41dde6cfafc8ce1a7d7abcb8",
+"d": "2026-12-06"
+},
+"/en/tools/wordpress/index.html": {
+"h": "c177d8f309ce094fafc710c65e3e8e96826b3a77",
+"d": "2026-12-06"
+},
+"/en/tools/wordreference/index.html": {
+"h": "962d0c5642ae1963a0f9823fd1279b9515760ca8",
+"d": "2026-12-06"
+},
+"/en/tools/wordtune/index.html": {
+"h": "8b51b601004f16e527f957527bd4e1696110dc79",
+"d": "2026-12-06"
+},
+"/en/tools/writesonic/index.html": {
+"h": "e7b8338b2a79936812a9cd1aa8d7ab85506286dc",
+"d": "2026-12-12"
+},
+"/en/tools/you/index.html": {
+"h": "b6fc26d3e23f2833682ffed567d8726bc3f00a5f",
+"d": "2026-12-07"
+},
+"/en/tools/youtube/index.html": {
+"h": "4caad807e61822a5ce6d83c09073dcee827880c9",
+"d": "2026-12-06"
+},
+"/en/tools/zapier/index.html": {
+"h": "77df734d6157aa8a217d80af8d66545b40fd95be",
+"d": "2026-12-07"
+},
+"/en/tools/zight/index.html": {
+"h": "ccefeb5a1aec297d8da55640fdc7a50ed528602b",
+"d": "2026-12-07"
+},
+"/en/tools/zoom/index.html": {
+"h": "afa8049b5af44604155144b8cb27d91daaa6066c",
+"d": "2026-12-07"
+},
+"/en/tools/zotero/index.html": {
+"h": "b561e5cb2a6d14c335905439bd32a6489d83bd47",
+"d": "2026-12-07"
+},
+"/featured/index.html": {
+"h": "1aa06d9423ee97fe61e798a743d846fd26ecdb10",
+"d": "2026-12-05"
+},
+"/mawadi3-mufida/index.html": {
+"h": "90804c10fa2437ac8941e54ef3067a9ae7caef0a",
+"d": "2026-12-11"
+},
+"/paid/index.html": {
+"h": "f37aa4345c8fb7b6d7ae3a8097c3b957779872c1",
+"d": "2026-12-14"
+},
+"/privacy/index.html": {
+"h": "94d0ee64661134740ed1e8efce39cba78624da57",
+"d": "2026-12-10"
+},
+"/programs/pc/index.html": {
+"h": "b98fc89c1e799e66426cd2c6e8a8be1614888a0e",
+"d": "2026-12-11"
+},
+"/terms/index.html": {
+"h": "4128bd10e32328fb292636c996856767bdd7831b",
+"d": "2026-12-10"
+},
+"/tools/7zip/index.html": {
+"h": "431a401692f91b502a5af0fd95aa1d092c8f2545",
+"d": "2026-12-10"
+},
+"/tools/activepieces/index.html": {
+"h": "af40fbdc339c82ff8608eb2b8448cf9d853b4dab",
+"d": "2026-12-10"
+},
+"/tools/adobe-express/index.html": {
+"h": "259a50c612f134ab0c1040b94be27cc8fe5f0e3e",
+"d": "2026-12-10"
+},
+"/tools/adobe-firefly/index.html": {
+"h": "ad1e156d7c9b4ad6e562b988ad7563efa1fe0ebb",
+"d": "2026-12-14"
+},
+"/tools/ahrefs/index.html": {
+"h": "a5c2fa7893ce56b63200334c91d0fe088f213358",
+"d": "2026-12-06"
+},
+"/tools/aider/index.html": {
+"h": "05f85cd10f057ac0733eee7b0ceda9f1a88a9fce",
+"d": "2026-12-06"
+},
+"/tools/airtable/index.html": {
+"h": "111c8eafcc026c1044d5dd6cdc8c8b211761129c",
+"d": "2026-12-07"
+},
+"/tools/akiflow/index.html": {
+"h": "cdc432f2152688d44dd14a9a15558db63a20bd18",
+"d": "2026-12-10"
+},
+"/tools/andi/index.html": {
+"h": "b88088135905b6d55ab91ee31fdf831377cbcfcf",
+"d": "2026-12-06"
+},
+"/tools/anki/index.html": {
+"h": "299873bb923097eac4dc7f2e12ae8a10c45390ab",
+"d": "2026-12-06"
+},
+"/tools/antigravity/index.html": {
+"h": "a5bdd31d98ec3795b5f8b5619f435a3d12b73663",
+"d": "2026-12-10"
+},
+"/tools/anythingllm/index.html": {
+"h": "9ae8edde9067d6a2258782636bfb5984cbced105",
+"d": "2026-12-06"
+},
+"/tools/anytype/index.html": {
+"h": "031f930a8546d04b7bc5a51e114c8bf798751f29",
+"d": "2026-12-10"
+},
+"/tools/anyword/index.html": {
+"h": "9eabf58b888a72c6e11ce5a8f95902b1072102eb",
+"d": "2026-12-14"
+},
+"/tools/appflowy/index.html": {
+"h": "2e79aca9e8f0851ce990b0ad77acac8a15e60f13",
+"d": "2026-12-10"
+},
+"/tools/appwrite/index.html": {
+"h": "bd348dfc10914f78172f9662d9e47c27c1547d91",
+"d": "2026-12-06"
+},
+"/tools/archive-org/index.html": {
+"h": "8d9c0e0f27049ec69c57353d1fd1b944b36b5915",
+"d": "2026-12-06"
+},
+"/tools/ardour/index.html": {
+"h": "85e65e264811026edc47140b35bea7f782ceca51",
+"d": "2026-12-10"
+},
+"/tools/argos-translate/index.html": {
+"h": "7143c7af298068ba6293b9c08da039098ea7c2af",
+"d": "2026-12-10"
+},
+"/tools/arxiv/index.html": {
+"h": "d1c9346cb8d822e727be289e796f3482cee07cde",
+"d": "2026-12-06"
+},
+"/tools/asana/index.html": {
+"h": "5feff6b1220a9533ea93abc304cb6fcbe70dd67e",
+"d": "2026-12-07"
+},
+"/tools/askyourpdf/index.html": {
+"h": "2d275155e332c86a53e31f6484a23d21790b4cb5",
+"d": "2026-12-07"
+},
+"/tools/assemblyai/index.html": {
+"h": "cc3e57996d71d321e3ccdff27fc362f8fa3ea623",
+"d": "2026-12-07"
+},
+"/tools/audacious/index.html": {
+"h": "d9947ff66e23f439c60a6e8d2affa39ce152ec51",
+"d": "2026-12-10"
+},
+"/tools/audacity/index.html": {
+"h": "793deecd7c6210cf332f3aafadf0e892b1bf5138",
+"d": "2026-12-10"
+},
+"/tools/augment-code/index.html": {
+"h": "09e0e2514636f6d19c6ba8cd4b3649e271efcca4",
+"d": "2026-12-11"
+},
+"/tools/auphonic/index.html": {
+"h": "d19f29e5d1b8b0160b24728857f9075f04903999",
+"d": "2026-12-07"
+},
+"/tools/base44/index.html": {
+"h": "fe053ae6f2f7325bcb4e239205d3a7771138f5ec",
+"d": "2026-12-10"
+},
+"/tools/basecamp/index.html": {
+"h": "4dfdbd0286cd5e471cb475404927a79273d8e33c",
+"d": "2026-12-10"
+},
+"/tools/beacons/index.html": {
+"h": "563ec8cc0b00c2296c5ad35cbe615c2760e46c65",
+"d": "2026-12-07"
+},
+"/tools/bearly/index.html": {
+"h": "ea1e634afae4748c14aaacc362181bf31830a9b4",
+"d": "2026-12-14"
+},
+"/tools/beatoven/index.html": {
+"h": "9880bf2eb1007fdb5359b853ed7e27c238788130",
+"d": "2026-12-06"
+},
+"/tools/beautiful-ai/index.html": {
+"h": "604aa2ac4f21f5ee672fe70b19d20538a21909f7",
+"d": "2026-12-11"
+},
+"/tools/beehiiv/index.html": {
+"h": "21359083455e290f69ccacfa4824cb8de94fc121",
+"d": "2026-12-07"
+},
+"/tools/bfl/index.html": {
+"h": "bf0af0d74366fad51b90a297b1b4c712e6de7526",
+"d": "2026-12-13"
+},
+"/tools/big-agi/index.html": {
+"h": "8e7e0bf76962ec7f69363bfd0c917cf1306a29fc",
+"d": "2026-12-13"
+},
+"/tools/bitwarden/index.html": {
+"h": "27546fd61c62e118c1310fe4095447a2949dc096",
+"d": "2026-12-10"
+},
+"/tools/blackbox/index.html": {
+"h": "7e8983616be1be4e14cbc50bea852e05ed4b0f79",
+"d": "2026-12-06"
+},
+"/tools/blender/index.html": {
+"h": "1250b566c4e735d3cb4972c6860774f61ba5ac53",
+"d": "2026-12-10"
+},
+"/tools/bolt/index.html": {
+"h": "77f79bbae53bddfeea1c338cb9365d35340d8421",
+"d": "2026-12-11"
+},
+"/tools/brainscape/index.html": {
+"h": "0ee9e0988a9be8f96cf826029337f8ee2192fada",
+"d": "2026-12-10"
+},
+"/tools/brandmark/index.html": {
+"h": "7621a4d413cc0b11142ae0922a76062e4a435ad7",
+"d": "2026-12-10"
+},
+"/tools/brilliant/index.html": {
+"h": "9fd788a733f9d96450a74a0278e2fd0002203e31",
+"d": "2026-12-06"
+},
+"/tools/bruno/index.html": {
+"h": "cbd727809ec8e70b5c7dbb0662dde126e1bc7945",
+"d": "2026-12-10"
+},
+"/tools/buffer/index.html": {
+"h": "5eebba42d0cb65b4c2e2b89211e4b716d1ebbbe5",
+"d": "2026-12-07"
+},
+"/tools/buttondown/index.html": {
+"h": "7ac7e7899b618e2f0bfd0a1122d1a8e784e94a2a",
+"d": "2026-12-07"
+},
+"/tools/cal/index.html": {
+"h": "64c0bfe593671340a862d22483e5086327419438",
+"d": "2026-12-07"
+},
+"/tools/calendly/index.html": {
+"h": "049c00f7475071490b23ffaf377124698d8100fc",
+"d": "2026-12-07"
+},
+"/tools/calibre/index.html": {
+"h": "850f0a9f68e13b6a95ef915928f014e4c7f67780",
+"d": "2026-12-10"
+},
+"/tools/calorie-water-calculator/index.html": {
+"h": "20839687885651815381709fed29595889849d3f",
+"d": "2026-12-07"
+},
+"/tools/canva/index.html": {
+"h": "ca1514b839ea36bb407aa1fde4e2947b29753aa4",
+"d": "2026-12-05"
+},
+"/tools/capacities/index.html": {
+"h": "5a6b3b6acbe3bc366a6953cc660d6c9ce1d54281",
+"d": "2026-12-10"
+},
+"/tools/capcut/index.html": {
+"h": "705af3f058dfc462400b28649c43e85aa8d81833",
+"d": "2026-12-14"
+},
+"/tools/captions/index.html": {
+"h": "87af3fd8f33fb9787325a88c5aaf8a01cf1c27ca",
+"d": "2026-12-13"
+},
+"/tools/carrd/index.html": {
+"h": "f0cfab782f5df2755e4823e1494979ba611507ef",
+"d": "2026-12-07"
+},
+"/tools/cartesia/index.html": {
+"h": "0390eab9d5d64d061c51d0f925fabec001f0e8ad",
+"d": "2026-12-07"
+},
+"/tools/cerebras/index.html": {
+"h": "a9fb025132494ae8244335c32cf4b53d5ea04757",
+"d": "2026-12-06"
+},
+"/tools/character-ai/index.html": {
+"h": "c74c90fffce4a6302137adc16148a8e6fa881186",
+"d": "2026-12-06"
+},
+"/tools/chatbox-ai/index.html": {
+"h": "3a3e6b476b78277ab2491b775d269918400808a1",
+"d": "2026-12-10"
+},
+"/tools/chatglm/index.html": {
+"h": "52cb1ddb6c115bac8becdb625115ddbaceb1bceb",
+"d": "2026-12-12"
+},
+"/tools/chatgpt/index.html": {
+"h": "1b2c827de59fb7c15eebccb9b1b7ec38245d4420",
+"d": "2026-12-05"
+},
+"/tools/chatpdf/index.html": {
+"h": "d8029b3cce58d5e7c41e15010f41d611d6b958db",
+"d": "2026-12-13"
+},
+"/tools/chatterbox/index.html": {
+"h": "b0318a26fd15659b7c2cef0f8cdebc7e8ba4f99e",
+"d": "2026-12-10"
+},
+"/tools/cherry-studio/index.html": {
+"h": "199f86bc27b0e3af771d91d439ddcdd19483ab72",
+"d": "2026-12-10"
+},
+"/tools/circleback/index.html": {
+"h": "77198583cc2303ab071d0692591a0214116e882f",
+"d": "2026-12-10"
+},
+"/tools/civitai/index.html": {
+"h": "71232e9f7e14717a009c07c44318edd08c5edbcb",
+"d": "2026-12-11"
+},
+"/tools/claude/index.html": {
+"h": "757501402c339b739edfc7ba318c337b6ba8bf10",
+"d": "2026-12-05"
+},
+"/tools/cleanup/index.html": {
+"h": "b9cb1775508afd278740424c0cf0dbf080d8deba",
+"d": "2026-12-06"
+},
+"/tools/clickup/index.html": {
+"h": "9a2434bf758e196beec17b586b9657ec372593b9",
+"d": "2026-12-07"
+},
+"/tools/clideo/index.html": {
+"h": "e6f97ebb54c2e722b621368cb9211605b8e144e9",
+"d": "2026-12-06"
+},
+"/tools/cline/index.html": {
+"h": "f390f044ba0f0966306c95d2cb817c57366d8a58",
+"d": "2026-12-10"
+},
+"/tools/clipchamp/index.html": {
+"h": "0b47b34cf8a491fb0ca6ddd7b3b85e1f7e972752",
+"d": "2026-12-13"
+},
+"/tools/clipdrop/index.html": {
+"h": "b7d99df24e5d1702fce8a43b08839da4cb1a5cb0",
+"d": "2026-12-13"
+},
+"/tools/clockify/index.html": {
+"h": "9cd7a969f18634860e8f04a2bc42f0086544eafe",
+"d": "2026-12-07"
+},
+"/tools/cloudflare-pages/index.html": {
+"h": "7da151d8aa74d7cf2e744c535bda9ac29281f5b3",
+"d": "2026-12-07"
+},
+"/tools/clozemaster/index.html": {
+"h": "8f7765b6b3957b8ff8af16c430c5c41455a9167d",
+"d": "2026-12-06"
+},
+"/tools/coda/index.html": {
+"h": "79d16f33f00cb2b8ba4746616f2adcef682bb429",
+"d": "2026-12-07"
+},
+"/tools/codepen/index.html": {
+"h": "0001cc3580cef40baf9dd03476d1165835c3dd14",
+"d": "2026-12-06"
+},
+"/tools/coderabbit/index.html": {
+"h": "d7ca466e2cfb3b4bded4766ac884ff52d1cd5156",
+"d": "2026-12-11"
+},
+"/tools/codesandbox/index.html": {
+"h": "e9a28eae2cf693dddf81f1830ed59eadabf0b661",
+"d": "2026-12-06"
+},
+"/tools/codewars/index.html": {
+"h": "210a09ef3efcef01ba131ff75796ef70ad31771e",
+"d": "2026-12-06"
+},
+"/tools/cohere/index.html": {
+"h": "7f9b56feb70200e7f8e89ad4c91f90d736970af8",
+"d": "2026-12-07"
+},
+"/tools/colab/index.html": {
+"h": "22af669e3a498350fce0c2780ed9881a84d2188d",
+"d": "2026-12-07"
+},
+"/tools/comfyui/index.html": {
+"h": "7d2143088aa460bb6f0e44ba9b41c338526fde8c",
+"d": "2026-12-10"
+},
+"/tools/connectedpapers/index.html": {
+"h": "eb6394b155d81199fa7471dde602c4841b068b91",
+"d": "2026-12-07"
+},
+"/tools/consensus/index.html": {
+"h": "0235a3b9b6bf0b3cf4c8250cdb7ca2ac80725c0a",
+"d": "2026-12-06"
+},
+"/tools/continue-dev/index.html": {
+"h": "8ca57b7e941a7d1b983e74a2ec99c0ec0d7c5c52",
+"d": "2026-12-06"
+},
+"/tools/coolors/index.html": {
+"h": "843f442f7b64ad0d1ece7f673db287af574e6b40",
+"d": "2026-12-06"
+},
+"/tools/copilot-ms/index.html": {
+"h": "041d032d0049282dcf2c888c92121835a5f9c7fb",
+"d": "2026-12-05"
+},
+"/tools/copyai/index.html": {
+"h": "763be602076c37e70ed83f82a8f9c339a9605015",
+"d": "2026-12-16"
+},
+"/tools/coursera/index.html": {
+"h": "7380cf1b0a770ae53066ceefcf9de71eaac3ce53",
+"d": "2026-12-06"
+},
+"/tools/craft/index.html": {
+"h": "8396953e0ec7c91f50dbd121fa74e8c498f73bfe",
+"d": "2026-12-13"
+},
+"/tools/crowdin/index.html": {
+"h": "0a7e4b216fd82d61ab4946fefd09017cf958bd91",
+"d": "2026-12-06"
+},
+"/tools/crush/index.html": {
+"h": "df8ffe367a6d0da23434fa51410da9efecc78119",
+"d": "2026-12-10"
+},
+"/tools/cursor/index.html": {
+"h": "1a9165490d44f1975c8bdacac95a3e6509e1b853",
+"d": "2026-12-12"
+},
+"/tools/d-id/index.html": {
+"h": "9e91178457c54198461c9c653e079da8388be4b6",
+"d": "2026-12-06"
+},
+"/tools/darktable/index.html": {
+"h": "93e10ba5323ae16aa4e3432a8e28302a682de26b",
+"d": "2026-12-10"
+},
+"/tools/davinci/index.html": {
+"h": "4e77cc06cabb813c0a3cebbe31c4be1cf77c61ae",
+"d": "2026-12-07"
+},
+"/tools/dbeaver/index.html": {
+"h": "4552ef63282da4fef46ef9ff66f43479e0548a78",
+"d": "2026-12-10"
+},
+"/tools/decktopus/index.html": {
+"h": "b7542d01d31a3e2b8cc0eac396768ee74af310dd",
+"d": "2026-12-07"
+},
+"/tools/deepgram/index.html": {
+"h": "a850faf545ab80274b4eeb18504368c895e0f15f",
+"d": "2026-12-07"
+},
+"/tools/deepl/index.html": {
+"h": "22b8d07575660a3bced8bd6762ce1a7480fa8ca6",
+"d": "2026-12-05"
+},
+"/tools/deepnote/index.html": {
+"h": "d210e8120ebc114453649a29073d3fba4e259907",
+"d": "2026-12-10"
+},
+"/tools/deepseek/index.html": {
+"h": "ced54ad5fd674f95d77a009c9af1aa356b9b6441",
+"d": "2026-12-06"
+},
+"/tools/descript/index.html": {
+"h": "24c30a53b0dfcdbf996751033c7f4856ec43d66b",
+"d": "2026-12-07"
+},
+"/tools/desmos/index.html": {
+"h": "46f827fc990235e1698f753473fa2f4f14e0218b",
+"d": "2026-12-06"
+},
+"/tools/digikam/index.html": {
+"h": "ffeab2fbb95f725a7a4389f17a9efed8674e2073",
+"d": "2026-12-10"
+},
+"/tools/discord/index.html": {
+"h": "1f87aae3d4f21bc3af96ed73c53bdc8b19696a8d",
+"d": "2026-12-06"
+},
+"/tools/duck-ai/index.html": {
+"h": "7aa5cd50b1a7265811470e702526fe0e6994cc1e",
+"d": "2026-12-06"
+},
+"/tools/duolingo/index.html": {
+"h": "82852491328cc8151a4db6a8cff77cd5051d404c",
+"d": "2026-12-06"
+},
+"/tools/edx/index.html": {
+"h": "c516770f4114dab59514ceec1f25547d847e5b6e",
+"d": "2026-12-06"
+},
+"/tools/elevenlabs/index.html": {
+"h": "7a16e5a9ca6aade9c3ca723e362685c3ef954f40",
+"d": "2026-12-14"
+},
+"/tools/elicit/index.html": {
+"h": "96d978db31e9f0b4ff413106a5e182d5711a57d5",
+"d": "2026-12-07"
+},
+"/tools/evernote/index.html": {
+"h": "d595b7759b5446165838589a8e2633e41b0bbf70",
+"d": "2026-12-07"
+},
+"/tools/exa/index.html": {
+"h": "e4d325e43e65ab44b239655a31b827e86db93607",
+"d": "2026-12-07"
+},
+"/tools/excalidraw/index.html": {
+"h": "cd54c519c0acdff10ff535b0f74536d8e57cbb3e",
+"d": "2026-12-07"
+},
+"/tools/exercism/index.html": {
+"h": "a3b59d1e50c5015fb5fad29b3a60f9369887e2bb",
+"d": "2026-12-06"
+},
+"/tools/fathom/index.html": {
+"h": "5da065ade44f2718d94fbd09d1ccbf443ca5a212",
+"d": "2026-12-11"
+},
+"/tools/feedly/index.html": {
+"h": "aea394241cbf0a540d9646b0852123e6505342ee",
+"d": "2026-12-06"
+},
+"/tools/felo/index.html": {
+"h": "75a706339300caca468a9ee3c0a3fe9f9799b457",
+"d": "2026-12-06"
+},
+"/tools/ffmpeg/index.html": {
+"h": "ed59e797012a8c2a6d8f2b81aaeace643ef3a79c",
+"d": "2026-12-10"
+},
+"/tools/figjam/index.html": {
+"h": "21d8e5772988e2f3c09efc904ecce65d9f85bf38",
+"d": "2026-12-15"
+},
+"/tools/figma/index.html": {
+"h": "ec4194667d8fd328096ed6cace200e4d70b9f483",
+"d": "2026-12-07"
+},
+"/tools/fillout/index.html": {
+"h": "517c1eed6aac8c33daaa29ca8572c20feeb6821b",
+"d": "2026-12-10"
+},
+"/tools/fireflies/index.html": {
+"h": "a36839bb05309b01c49aa625e4168949db5d2c14",
+"d": "2026-12-07"
+},
+"/tools/fireworks-ai/index.html": {
+"h": "f0cbdde9651212b3256270bb90d57cd62f103b2f",
+"d": "2026-12-11"
+},
+"/tools/fish-audio/index.html": {
+"h": "eacffea748d3f250272f988c1d38fd58b2c2dc84",
+"d": "2026-12-07"
+},
+"/tools/flameshot/index.html": {
+"h": "796ee43d7fc85376daa5609ece1d5ecc3c0539ba",
+"d": "2026-12-10"
+},
+"/tools/fliki/index.html": {
+"h": "283ae23a829cebaa62a7f2a6c72cc68c878a74c3",
+"d": "2026-12-07"
+},
+"/tools/fontshare/index.html": {
+"h": "8fd421547868943116ed2c15acb4bcf5ec894a01",
+"d": "2026-12-06"
+},
+"/tools/fooocus/index.html": {
+"h": "facd36ee9875ab141da4b69bcd44703329351503",
+"d": "2026-12-10"
+},
+"/tools/forvo/index.html": {
+"h": "7bb121dc2b8af4bd616efc8fbe37f11009d9fc8f",
+"d": "2026-12-10"
+},
+"/tools/framer/index.html": {
+"h": "195063eb36c27fbcd9eafdfe1ecf804ac8949fe5",
+"d": "2026-12-07"
+},
+"/tools/freecad/index.html": {
+"h": "01a153540be0fdeb73e0489ffe6e0e391a20cf99",
+"d": "2026-12-10"
+},
+"/tools/freecodecamp/index.html": {
+"h": "b5b2ad113fd9105af3892c1ecf4eace6e3c70f31",
+"d": "2026-12-06"
+},
+"/tools/freefilesync/index.html": {
+"h": "e411fa907b9ea7d65e04352b58babbf29497ca1f",
+"d": "2026-12-10"
+},
+"/tools/freepik/index.html": {
+"h": "8725b94750d4684af6a23a1530a1314c0f39fc96",
+"d": "2026-12-06"
+},
+"/tools/gamma/index.html": {
+"h": "649cbd4ed491a385a7fc1e6d2feb0074ac6a5ecc",
+"d": "2026-12-07"
+},
+"/tools/geany/index.html": {
+"h": "f3fb1cf46499547bbb7f3511218d3390e4fe1291",
+"d": "2026-12-10"
+},
+"/tools/gemini-cli/index.html": {
+"h": "362e2ad991a279739106475bbdec05a3772f5684",
+"d": "2026-12-13"
+},
+"/tools/gemini-notebook/index.html": {
+"h": "7504ae6d5ee3f25a5104c289e18021c02b1dca7c",
+"d": "2026-12-05"
+},
+"/tools/gemini/index.html": {
+"h": "3c0b8ce9adb9066939ebd1b5ec38b7862f2af592",
+"d": "2026-12-05"
+},
+"/tools/geogebra/index.html": {
+"h": "0ff354b1aa7dcc4d82b309925005c5ca4010ed7f",
+"d": "2026-12-06"
+},
+"/tools/getimg/index.html": {
+"h": "24eb1396ed0580b78350043ff2d5d6406e691024",
+"d": "2026-12-15"
+},
+"/tools/ghost/index.html": {
+"h": "f90136235e0e61342228c8ee3af6fbe8e17677f0",
+"d": "2026-12-07"
+},
+"/tools/gimp/index.html": {
+"h": "bb34fa871168c9af36ba4010268fa4eced817ff9",
+"d": "2026-12-10"
+},
+"/tools/github-copilot/index.html": {
+"h": "b1f1f1c2285e1cea990801e5131bebb62545d01a",
+"d": "2026-12-05"
+},
+"/tools/glide/index.html": {
+"h": "bafdd30818a5b51ed0bb2a67092ca37ee815d4aa",
+"d": "2026-12-10"
+},
+"/tools/glosbe/index.html": {
+"h": "ac24509189dcead712db82a276f03ee634f7d7e6",
+"d": "2026-12-06"
+},
+"/tools/gnumeric/index.html": {
+"h": "400f780733b9359bd933fb206fba50ba2813afae",
+"d": "2026-12-10"
+},
+"/tools/godot/index.html": {
+"h": "1b715209d9fc2d4b7b9a7fd3dce956af99d870ce",
+"d": "2026-12-10"
+},
+"/tools/google-ai-studio/index.html": {
+"h": "567335d11d24bb622eaa7fcff08ef6876eda14b3",
+"d": "2026-12-07"
+},
+"/tools/google-fonts/index.html": {
+"h": "df4363415b5a0f1cd4aa89f0828a0b321a0cc83e",
+"d": "2026-12-06"
+},
+"/tools/google-sheets/index.html": {
+"h": "4aedec1f60adc783c18d42c880cace4a1fb95bf1",
+"d": "2026-12-07"
+},
+"/tools/google-translate/index.html": {
+"h": "39dc2ea06462ea3cb323e5e638e76ece94476542",
+"d": "2026-12-05"
+},
+"/tools/goose/index.html": {
+"h": "6759b095e3107de60130ba57371766b5298c6e8c",
+"d": "2026-12-10"
+},
+"/tools/grain/index.html": {
+"h": "867dff9e78e01ecc8eba190e1b5b1df216f34289",
+"d": "2026-12-11"
+},
+"/tools/grammarly/index.html": {
+"h": "e11163008312c3b7bcd1dc258e3db3b7ab193b80",
+"d": "2026-12-05"
+},
+"/tools/granola/index.html": {
+"h": "1ba7fdb456d201b2cdd987f1119724bac5950909",
+"d": "2026-12-07"
+},
+"/tools/grok/index.html": {
+"h": "63929b2d1873e31dd5565d7eea4961d53cebc463",
+"d": "2026-12-06"
+},
+"/tools/groq/index.html": {
+"h": "fa38803b2a957ade56404b514bc6a98ed8a2d62f",
+"d": "2026-12-11"
+},
+"/tools/gumroad/index.html": {
+"h": "f1477b0fc208bac20de5d0c8ae39817406e19009",
+"d": "2026-12-07"
+},
+"/tools/gutenberg/index.html": {
+"h": "a9fd08328a8a8c3e081c3b3deb74c08c01bdf47e",
+"d": "2026-12-06"
+},
+"/tools/hailuoai/index.html": {
+"h": "29660f4a933bfebf5d2a54e6c65e6318664bbb1e",
+"d": "2026-12-14"
+},
+"/tools/handbrake/index.html": {
+"h": "bc25c48dd8a5ea3cd760d480ad93c61044ce5dc8",
+"d": "2026-12-10"
+},
+"/tools/harvest/index.html": {
+"h": "33ec2595263999c89837c29ddd2178973a1528d2",
+"d": "2026-12-07"
+},
+"/tools/hedra/index.html": {
+"h": "4595ae0c6bf1cf67eb9d477055cdf63fb46716d8",
+"d": "2026-12-13"
+},
+"/tools/hemingway/index.html": {
+"h": "31bebdd28dd37fb333bb3c63213e13c0aa0c5c60",
+"d": "2026-12-06"
+},
+"/tools/heygen/index.html": {
+"h": "c61b72b21f21705e8766e2e1c0fe14a031541b50",
+"d": "2026-12-07"
+},
+"/tools/home-assistant/index.html": {
+"h": "f5f1e2cddb51d5bb09e29f2c2211bb0501fd0875",
+"d": "2026-12-10"
+},
+"/tools/hootsuite/index.html": {
+"h": "8e418a05ca814ebb82154788626adc09bdd969ee",
+"d": "2026-12-10"
+},
+"/tools/hoppscotch/index.html": {
+"h": "b3b4fc367baf08ce00180f0500af7418c9a62e8d",
+"d": "2026-12-10"
+},
+"/tools/huggingchat/index.html": {
+"h": "ae433acdc8e545cc86fc5ab49f9a344d843529ed",
+"d": "2026-12-06"
+},
+"/tools/huggingface/index.html": {
+"h": "c2c3c928897046a725f9e6aecf11ef8b16eada4c",
+"d": "2026-12-11"
+},
+"/tools/huly/index.html": {
+"h": "848f59499f1730d019bba5a42ebb39ed352d3af0",
+"d": "2026-12-10"
+},
+"/tools/humata/index.html": {
+"h": "6b807952f5a92f7704be7f3f4734cfbee3f52da7",
+"d": "2026-12-07"
+},
+"/tools/hume/index.html": {
+"h": "62c5b509c11e802ef017fe07c006f9dc7d8e3535",
+"d": "2026-12-11"
+},
+"/tools/iconify/index.html": {
+"h": "e150f8bd20859b3d0574e776846c0f61c4f3d1f0",
+"d": "2026-12-10"
+},
+"/tools/icons8/index.html": {
+"h": "4dae55944d569c903e500bbdbc1ad95b04d58052",
+"d": "2026-12-15"
+},
+"/tools/ideogram/index.html": {
+"h": "b5c1c31aa5169fb52d9315451a29d58947c5879b",
+"d": "2026-12-14"
+},
+"/tools/ifttt/index.html": {
+"h": "ec3dd6e527bd6469635fadf09ebf5ab900143636",
+"d": "2026-12-12"
+},
+"/tools/ilovepdf/index.html": {
+"h": "87b5a032e69af2316cdcf98219c13dee1609220b",
+"d": "2026-12-06"
+},
+"/tools/inciteful/index.html": {
+"h": "6d9f0bcf1e1b2848fb7ff443886f23e8c625d0ac",
+"d": "2026-12-12"
+},
+"/tools/inkscape/index.html": {
+"h": "95861b38ba373ecaa12974e2aff39dbec89c5232",
+"d": "2026-12-10"
+},
+"/tools/inoreader/index.html": {
+"h": "21c4cba982de26835d1304a0c631b4966ec5abd6",
+"d": "2026-12-06"
+},
+"/tools/invideo/index.html": {
+"h": "f72f22ea818fb9d3d1aa5e34b8dfa84aa3964571",
+"d": "2026-12-13"
+},
+"/tools/invoiceninja/index.html": {
+"h": "f7126c0b6979e499b29ffc6dc136bb02c9949f8e",
+"d": "2026-12-07"
+},
+"/tools/invokeai/index.html": {
+"h": "dbe37db909d3767901d97d392b1bda6d58887587",
+"d": "2026-12-10"
+},
+"/tools/jabref/index.html": {
+"h": "950fd3fc93f01afc2fd31e956aa3ec3025ffc691",
+"d": "2026-12-10"
+},
+"/tools/jan/index.html": {
+"h": "e72efa4e58c95124ab0b051b2fda9ef12b4f34d3",
+"d": "2026-12-06"
+},
+"/tools/jasper/index.html": {
+"h": "fe0e57200d130ee507a57e0ceb0c616814959c8f",
+"d": "2026-12-07"
+},
+"/tools/jellyfin/index.html": {
+"h": "f6ef7781bde90b9933cad36c37dccfd39204e6d1",
+"d": "2026-12-10"
+},
+"/tools/jenni/index.html": {
+"h": "ab133bfce49cdd196174ecf1a66b938ceab09cc1",
+"d": "2026-12-07"
+},
+"/tools/jina-ai/index.html": {
+"h": "375697d4dc0abf8b2f7e68a30f582b3e28ff4ce1",
+"d": "2026-12-07"
+},
+"/tools/joplin/index.html": {
+"h": "3e4335bdf9bf78e72f8e0b0f8c18c5c49d083102",
+"d": "2026-12-10"
+},
+"/tools/jotform/index.html": {
+"h": "585ffafaf1e9b593bf7fe340c9f598309070982b",
+"d": "2026-12-10"
+},
+"/tools/kaggle/index.html": {
+"h": "93d509b1460147ae6773a60231ed5a997c343d71",
+"d": "2026-12-07"
+},
+"/tools/kagi/index.html": {
+"h": "84bcb40b1cd52fb90390caa7f612f7fec3140dcd",
+"d": "2026-12-14"
+},
+"/tools/kapwing/index.html": {
+"h": "d697cdce6c9c80827f0a6114a63fc9b9f32534ff",
+"d": "2026-12-07"
+},
+"/tools/kdenlive/index.html": {
+"h": "9fc2900ec3617bccc40b81e86556259c1f398640",
+"d": "2026-12-10"
+},
+"/tools/keepassxc/index.html": {
+"h": "ef4dee146dcc64f81f04a25683a424595a0bfaba",
+"d": "2026-12-10"
+},
+"/tools/khanacademy/index.html": {
+"h": "eb1762f7cb3b13ca9c1fa6035608e5788836a514",
+"d": "2026-12-06"
+},
+"/tools/khanmigo/index.html": {
+"h": "f069739743d3eccc6580bdaba4087605162b6fc7",
+"d": "2026-12-13"
+},
+"/tools/kicad/index.html": {
+"h": "6d24b7e46392a08d183839d040419e3ded5fbf01",
+"d": "2026-12-10"
+},
+"/tools/kilo-code/index.html": {
+"h": "e58e8be4a6c95dbc6a7f74343f59d38d80b47a27",
+"d": "2026-12-10"
+},
+"/tools/kimi/index.html": {
+"h": "8dfb24cad1aca5df42e3d575ada46cb6d18faf23",
+"d": "2026-12-06"
+},
+"/tools/kittl/index.html": {
+"h": "e024b865ab24c048d4fd751a0f1498e4550e3853",
+"d": "2026-12-06"
+},
+"/tools/klap/index.html": {
+"h": "56fad79bb3818419bf9d47f0cfb462e676d9ee98",
+"d": "2026-12-07"
+},
+"/tools/kling/index.html": {
+"h": "04deda49ff4d7f465baddec9f881e11f24b4e8a1",
+"d": "2026-12-14"
+},
+"/tools/knowt/index.html": {
+"h": "9b01ed7f7e8f4e0f20fa1837fab4fc282c6e4c4f",
+"d": "2026-12-10"
+},
+"/tools/koboldcpp/index.html": {
+"h": "169dc451231060c7a0e2d61d1ce55be4adde09d2",
+"d": "2026-12-10"
+},
+"/tools/kodi/index.html": {
+"h": "4a2ac586bda807d1a2e71923bb87fe63b9818d3d",
+"d": "2026-12-10"
+},
+"/tools/kokoro/index.html": {
+"h": "6a692c7bc79ead43b05e942486722922d342d063",
+"d": "2026-12-10"
+},
+"/tools/krea/index.html": {
+"h": "a78ebb1aeb0e92248d4c163fc69db605693200bc",
+"d": "2026-12-15"
+},
+"/tools/krisp/index.html": {
+"h": "608277b12332976e7aad2ee6399471ba6fa3bac6",
+"d": "2026-12-07"
+},
+"/tools/krita/index.html": {
+"h": "87cd9961746fd371a162e3e35af7b40e9ff1a3fc",
+"d": "2026-12-10"
+},
+"/tools/lalal/index.html": {
+"h": "c6f75f2ef36c3d2ef5c85b26d8086edfa5de4d56",
+"d": "2026-12-06"
+},
+"/tools/languagetool/index.html": {
+"h": "ea2876b1aa3c5078cf83d49368590c5621379c63",
+"d": "2026-12-13"
+},
+"/tools/lara-translate/index.html": {
+"h": "d5732bb3bffdcc5996598955f1fbe2012d22f8d9",
+"d": "2026-12-10"
+},
+"/tools/leetcode/index.html": {
+"h": "30c730feab430eb9429e995bfe7211234796e4d4",
+"d": "2026-12-06"
+},
+"/tools/lemonsqueezy/index.html": {
+"h": "e8c8a668d78e102d7fa561afd473b67238aa4af8",
+"d": "2026-12-07"
+},
+"/tools/leonardo/index.html": {
+"h": "51c1fc105aaab07685fce51419977917b51e867b",
+"d": "2026-12-14"
+},
+"/tools/lexica/index.html": {
+"h": "c315b308bfd1eb0b26addcfd4da622e595896522",
+"d": "2026-12-11"
+},
+"/tools/librechat/index.html": {
+"h": "2465883b7d24bccaebb10c2b886c1273ef4cdd31",
+"d": "2026-12-10"
+},
+"/tools/libreoffice/index.html": {
+"h": "00b0338f250ce1687d4292b333635b36e9a5cd4f",
+"d": "2026-12-10"
+},
+"/tools/libretranslate/index.html": {
+"h": "be6998dc5f0375e945e258ce5690f2a473e332d2",
+"d": "2026-12-10"
+},
+"/tools/linear/index.html": {
+"h": "1924da1c59c6e8366dc822e4acdce240d49a52f8",
+"d": "2026-12-07"
+},
+"/tools/lingq/index.html": {
+"h": "6a930b4121eb1f26a15c0e2252f8cb74bcebf765",
+"d": "2026-12-06"
+},
+"/tools/linguee/index.html": {
+"h": "b512253c8c825e53b559bd45315e6b091ce59ade",
+"d": "2026-12-06"
+},
+"/tools/linktree/index.html": {
+"h": "c22c2fde3c85513407f08a83fa62137e084196f1",
+"d": "2026-12-07"
+},
+"/tools/litmaps/index.html": {
+"h": "ddbf61ec15f41d4ea05e5eb7763d15a24592696a",
+"d": "2026-12-07"
+},
+"/tools/llama-cpp/index.html": {
+"h": "f2da9ccdfa88ed42c2a01599cde07416a5b36144",
+"d": "2026-12-10"
+},
+"/tools/lmarena/index.html": {
+"h": "c966452506663476a91fabc93cdccad9ac198564",
+"d": "2026-12-10"
+},
+"/tools/lmms/index.html": {
+"h": "854fa366ae1444f7086f53a585221470307852c0",
+"d": "2026-12-10"
+},
+"/tools/lmstudio/index.html": {
+"h": "0b5d33eb8fbcbbcdc0c71bff143da2c9786637e2",
+"d": "2026-12-12"
+},
+"/tools/lobechat/index.html": {
+"h": "d7dd1b6efea3aa89646181214239e5ae9bf0894e",
+"d": "2026-12-10"
+},
+"/tools/locally-uncensored/index.html": {
+"h": "40299c9ac830008a1ed54081b116e21d0a53bec7",
+"d": "2026-12-09"
+},
+"/tools/logseq/index.html": {
+"h": "b620df06e04b2330812134b41a68802abbfbfad7",
+"d": "2026-12-10"
+},
+"/tools/lokalise/index.html": {
+"h": "e5b668c34360d8d89eb39788f1fe1077492ed8a5",
+"d": "2026-12-10"
+},
+"/tools/loom/index.html": {
+"h": "af16e2fdf124f6cf28d4bb47adf7c99088fb7534",
+"d": "2026-12-07"
+},
+"/tools/lovable/index.html": {
+"h": "f470a2fbcfc30c0f9272184a646b42fe4a5e7551",
+"d": "2026-12-07"
+},
+"/tools/ltx-studio/index.html": {
+"h": "de1a3946a0583eebab2ca8ce75cc804adbec6763",
+"d": "2026-12-10"
+},
+"/tools/ltx-video/index.html": {
+"h": "e3134a397cfea977368396aa1c78143366c0090a",
+"d": "2026-12-10"
+},
+"/tools/lucid/index.html": {
+"h": "3b150f24a15f460a10cc54f6e777b13341e2245d",
+"d": "2026-12-06"
+},
+"/tools/lucide/index.html": {
+"h": "ed77bb70d911bfa9f27b6cc4ae12d48cdbacc7da",
+"d": "2026-12-10"
+},
+"/tools/luma/index.html": {
+"h": "ac1a4935a0d2d8e407bcc84eb723f07c9a035e55",
+"d": "2026-12-14"
+},
+"/tools/lumen5/index.html": {
+"h": "0ebda2889e8cc882ab3269c183fe88bfb3a04f93",
+"d": "2026-12-07"
+},
+"/tools/magicslides/index.html": {
+"h": "cf91dec832ef446f1e873af770e61580e8e6aafd",
+"d": "2026-12-15"
+},
+"/tools/magicstudio/index.html": {
+"h": "8f23a757c09f4d0451d8e3c226975f5d95a12591",
+"d": "2026-12-06"
+},
+"/tools/mailchimp/index.html": {
+"h": "7119bc773d0ead655a0777d3643a6f91c6ab0da9",
+"d": "2026-12-07"
+},
+"/tools/mailerlite/index.html": {
+"h": "db936de1f4a8938e985fc68bf902cdd9336027c3",
+"d": "2026-12-07"
+},
+"/tools/make/index.html": {
+"h": "b3d8b14249145d96337472ef1a72a6642c372ebc",
+"d": "2026-12-07"
+},
+"/tools/manus/index.html": {
+"h": "62baa77fd3620e0bd0c7d49df00c1664b735ccdc",
+"d": "2026-12-08"
+},
+"/tools/mapify/index.html": {
+"h": "0fbbbfc67c2acd393af1d775f77869ece7d502ce",
+"d": "2026-12-07"
+},
+"/tools/marian-nmt/index.html": {
+"h": "64b158d6f12cd71dbe26bd32246b311f975bdd77",
+"d": "2026-12-10"
+},
+"/tools/matecat/index.html": {
+"h": "24a19653f0fa7e8b4d948d2e105a61c686699cac",
+"d": "2026-12-06"
+},
+"/tools/mathpix/index.html": {
+"h": "a3bd979d53cbf047d9d5efcfd9df570acfad1dc7",
+"d": "2026-12-13"
+},
+"/tools/mathway/index.html": {
+"h": "1a34a08ae96db04789f106e2a5f82bb334beb95d",
+"d": "2026-12-06"
+},
+"/tools/maxai/index.html": {
+"h": "4d41e9e6a6332db2a53398ef90a3d237a1b3b841",
+"d": "2026-12-10"
+},
+"/tools/mdn/index.html": {
+"h": "cfedf986b5b33edef24fa66779414d0773d2b646",
+"d": "2026-12-06"
+},
+"/tools/meta-ai/index.html": {
+"h": "00c90fe13ef67c4dc0b00dafb3733fe0783d7c55",
+"d": "2026-12-06"
+},
+"/tools/metricool/index.html": {
+"h": "e94cdd28ef63e6f226fa380fbf5e873b94b711de",
+"d": "2026-12-10"
+},
+"/tools/midjourney/index.html": {
+"h": "c35328ec9976c508d762817dabb9eafc3b2abbeb",
+"d": "2026-12-14"
+},
+"/tools/mindgrasp/index.html": {
+"h": "16c45102783665c909d2e26e766a80eb9475b9cf",
+"d": "2026-12-06"
+},
+"/tools/mindmeister/index.html": {
+"h": "91860f704b26b74e8dc60688e1e79dba74361961",
+"d": "2026-12-07"
+},
+"/tools/miro/index.html": {
+"h": "4d5b25155aed95e9b9bc13b6dbfa51196628f249",
+"d": "2026-12-07"
+},
+"/tools/missive/index.html": {
+"h": "8251b60e5a238f939533dd6416c26a2000fb3ae1",
+"d": "2026-12-10"
+},
+"/tools/mistral-vibe/index.html": {
+"h": "25092e67b79d0d04826603d09d6273a9a5351ac9",
+"d": "2026-12-05"
+},
+"/tools/mistral/index.html": {
+"h": "a6a879848f24d5aadf3eccc0b40d2335200f04a1",
+"d": "2026-12-11"
+},
+"/tools/mit-ocw/index.html": {
+"h": "1ce68e534e65f928d79b376cdb8d56c551d16fa1",
+"d": "2026-12-06"
+},
+"/tools/mmhmm/index.html": {
+"h": "b1fbd04c8c9951e5b879673b01e3cc7ff9dd8043",
+"d": "2026-12-11"
+},
+"/tools/moises/index.html": {
+"h": "3834a9e154b7195b2f4a2cf0b0369985aea77ea6",
+"d": "2026-12-06"
+},
+"/tools/monday/index.html": {
+"h": "aff6934c0e8a57582fc6899c660ca28807cc1057",
+"d": "2026-12-07"
+},
+"/tools/monica/index.html": {
+"h": "aab22f751e940cc55406a505a23647398dda13f8",
+"d": "2026-12-11"
+},
+"/tools/morgen/index.html": {
+"h": "c12d3ce0eae6939bd9decc7ed9591cdd18d6bebf",
+"d": "2026-12-07"
+},
+"/tools/mpv/index.html": {
+"h": "9d69f1adb5ef360be4c2e28634939acb95fa1aed",
+"d": "2026-12-10"
+},
+"/tools/ms-designer/index.html": {
+"h": "6458343bf1b3166d02676b2ceb93ccf8b5f376da",
+"d": "2026-12-05"
+},
+"/tools/ms-translator/index.html": {
+"h": "982a2c203fe9a4bc795396646d463dd9fcbe0605",
+"d": "2026-12-06"
+},
+"/tools/msty/index.html": {
+"h": "2d18496e92b65ce2914b67072269d0829e712203",
+"d": "2026-12-10"
+},
+"/tools/mubert/index.html": {
+"h": "693090e96720883445841a487f38c46b0fd21de0",
+"d": "2026-12-10"
+},
+"/tools/mullvad/index.html": {
+"h": "80042b121cc338335775e3a7fd11ba2863f5e11d",
+"d": "2026-12-14"
+},
+"/tools/mural/index.html": {
+"h": "d3a17dd00dda24fbd83693d8373f120aad8d1fa8",
+"d": "2026-12-11"
+},
+"/tools/murf/index.html": {
+"h": "fe85d006f16b4057ee67fdfc397fe69fab7cf1ad",
+"d": "2026-12-07"
+},
+"/tools/n8n/index.html": {
+"h": "c733e08748e19beef16eca1ecc55678e6ee96d97",
+"d": "2026-12-06"
+},
+"/tools/napkin/index.html": {
+"h": "231ad0636d676e5530a3efcd56fa7b5dfb161a45",
+"d": "2026-12-07"
+},
+"/tools/natron/index.html": {
+"h": "5c0a6dcd0f978af3a5a2089a4933eccc60a187b3",
+"d": "2026-12-10"
+},
+"/tools/neon/index.html": {
+"h": "51c3f9e5c91c618f9f9dbcacc4cec6c3e9f1412d",
+"d": "2026-12-07"
+},
+"/tools/netlify/index.html": {
+"h": "55984f6be189771cdd95c53f020f1bdb715f4672",
+"d": "2026-12-07"
+},
+"/tools/nextchat/index.html": {
+"h": "a8a400e7666c4c6e55dd33b057f25a3ab3628f10",
+"d": "2026-12-10"
+},
+"/tools/nextcloud/index.html": {
+"h": "f7d36c09fb43dd81de07c3cd8837a217f3b71e37",
+"d": "2026-12-10"
+},
+"/tools/nightcafe/index.html": {
+"h": "a8b0f5f0ec21431ae2fa32ff191fc16b5a371453",
+"d": "2026-12-07"
+},
+"/tools/notegpt/index.html": {
+"h": "7d9f56b15ccd22ebb2fcd2252dd451eaf84e685a",
+"d": "2026-12-15"
+},
+"/tools/notepadpp/index.html": {
+"h": "5b4ed1cb6d4e2337ff9dca33d2bb6fa63d9644e8",
+"d": "2026-12-10"
+},
+"/tools/notion-calendar/index.html": {
+"h": "e6fc17b79bd92f7ad9d8239d49743908e4c3f616",
+"d": "2026-12-10"
+},
+"/tools/notion/index.html": {
+"h": "f2fed8af952256282f1735d2ade26a1c0095d99e",
+"d": "2026-12-07"
+},
+"/tools/notta/index.html": {
+"h": "da8c06e0a52b1831105d2660bee86249b145bf20",
+"d": "2026-12-12"
+},
+"/tools/nvidia-nim/index.html": {
+"h": "b24f3fa201eb466c0f5a4baba0abe9e7016dc477",
+"d": "2026-12-06"
+},
+"/tools/obs/index.html": {
+"h": "566a0e4d4a5edddcc861f6bc919d5f4861787327",
+"d": "2026-12-10"
+},
+"/tools/obsidian/index.html": {
+"h": "8a8294b61668a5cbe61dcd468e0b0eab2ac4d91d",
+"d": "2026-12-07"
+},
+"/tools/ollama/index.html": {
+"h": "1a65a285121ec30225bbc843bced17203ce41a38",
+"d": "2026-12-06"
+},
+"/tools/onlyoffice/index.html": {
+"h": "d8230bdc36b19b9b1fa4a03fded4de5bf95205bb",
+"d": "2026-12-10"
+},
+"/tools/openalex/index.html": {
+"h": "3d7958ab3e7ea28304d1ec91248b723e3a122b39",
+"d": "2026-12-10"
+},
+"/tools/opencode/index.html": {
+"h": "477f0e09c91927a61c30ea52711b05c80f292c0b",
+"d": "2026-12-10"
+},
+"/tools/openhands/index.html": {
+"h": "360490750349d5178777dd7105a90f457753863b",
+"d": "2026-12-10"
+},
+"/tools/opennmt/index.html": {
+"h": "92783856d6fb2662562c531b3152c19ea003c933",
+"d": "2026-12-10"
+},
+"/tools/openrouter/index.html": {
+"h": "048f4751e0e7070bf41fef1d09584a5b5c8182e7",
+"d": "2026-12-13"
+},
+"/tools/openscad/index.html": {
+"h": "9e48d48125a475fc0b95df375c858830fac3bb97",
+"d": "2026-12-10"
+},
+"/tools/openshot/index.html": {
+"h": "6b9b0af8de59ac5d14ec3d0f21af0e80e29312e2",
+"d": "2026-12-10"
+},
+"/tools/openstax/index.html": {
+"h": "d5d3816c3c1af6c657ffdd5d094aca545e916f53",
+"d": "2026-12-06"
+},
+"/tools/opentoonz/index.html": {
+"h": "f7c6fbf84595ccf9a445aad3fee3e0badebd3019",
+"d": "2026-12-10"
+},
+"/tools/openwebui/index.html": {
+"h": "81cbcf48bde1327a96ff84d787d74b97c55463ae",
+"d": "2026-12-06"
+},
+"/tools/opusclip/index.html": {
+"h": "54da456fefdd7fccf58ae4b360a06087407a628b",
+"d": "2026-12-06"
+},
+"/tools/otter/index.html": {
+"h": "7f3bc8bcccf15c9bee1a8472fad7c6fb30fd639d",
+"d": "2026-12-07"
+},
+"/tools/papago/index.html": {
+"h": "fa36c0e5a60454592a6776c74467c6e4e8260784",
+"d": "2026-12-06"
+},
+"/tools/paper-digest/index.html": {
+"h": "6e65db7c82ddea7ff2e8410d81da1bd02caaf0e4",
+"d": "2026-12-10"
+},
+"/tools/paperguide/index.html": {
+"h": "e2365c6015b1740c84be39c51058cf789a8a8de2",
+"d": "2026-12-10"
+},
+"/tools/paperpal/index.html": {
+"h": "4dd793eaf6f199578a759deb69f44e62a7b3c1a4",
+"d": "2026-12-06"
+},
+"/tools/pdf24/index.html": {
+"h": "b25bcad85393fb8bbec81b803b82d0e312a024a9",
+"d": "2026-12-06"
+},
+"/tools/pdfgear/index.html": {
+"h": "9e24c797771c0829ff9fb14083ce2a1a01f4214a",
+"d": "2026-12-10"
+},
+"/tools/pdfsam/index.html": {
+"h": "677e735a6308bd6a03940929d06e80ab32592975",
+"d": "2026-12-10"
+},
+"/tools/pencil2d/index.html": {
+"h": "2571229daff2cbdd9fe5c42afde5bc965c6f8099",
+"d": "2026-12-10"
+},
+"/tools/penpot/index.html": {
+"h": "1177c63b3fb2dd65be4f98f5272cdfb4211f8d5a",
+"d": "2026-12-10"
+},
+"/tools/perplexity/index.html": {
+"h": "a5d65d82336b0e13f463f08f62a61769c0173cc7",
+"d": "2026-12-11"
+},
+"/tools/pexels/index.html": {
+"h": "3304a491d99602678eca82d7b9b57994847bb0f5",
+"d": "2026-12-14"
+},
+"/tools/photomath/index.html": {
+"h": "49c3a26f703d92a26835042bacad604815b84e68",
+"d": "2026-12-06"
+},
+"/tools/photopea/index.html": {
+"h": "4e6e4ca2149d7579c1512d01c100b7a5cda2bca2",
+"d": "2026-12-05"
+},
+"/tools/photoroom/index.html": {
+"h": "f86bdb285a251813bc09a844bc3bad427275f26f",
+"d": "2026-12-07"
+},
+"/tools/pi-hole/index.html": {
+"h": "87191a081ef9bb103907b53a8b91f3bee1ac665b",
+"d": "2026-12-10"
+},
+"/tools/pictory/index.html": {
+"h": "cd2fac387ce17fc6550fab3f1aa90817e81244b4",
+"d": "2026-12-07"
+},
+"/tools/pika/index.html": {
+"h": "9032d05479da075c17e1dc9ab0a6f2b4df035b6d",
+"d": "2026-12-14"
+},
+"/tools/pipedream/index.html": {
+"h": "7c26853c02cbf3a1a1c5e2f1242b089c5fd63ae5",
+"d": "2026-12-10"
+},
+"/tools/pitch/index.html": {
+"h": "cebbbad5f21d77c9395d725eaaa61c483faa31be",
+"d": "2026-12-11"
+},
+"/tools/pixelcut/index.html": {
+"h": "b7f07871a5e73dcdeca692be45c1962eb3efc43c",
+"d": "2026-12-10"
+},
+"/tools/pixlr/index.html": {
+"h": "490fa25f73fce88617ead0ec83a44426011b6966",
+"d": "2026-12-06"
+},
+"/tools/pixverse/index.html": {
+"h": "39f562a2de8ccb026c3367a81adf2584aaadd33c",
+"d": "2026-12-14"
+},
+"/tools/plane/index.html": {
+"h": "574b7193065006bb27a49ef4aaceaea7b904e9ad",
+"d": "2026-12-10"
+},
+"/tools/playgroundai/index.html": {
+"h": "3a885842fc5755a25dec74206d36ad1516118316",
+"d": "2026-12-06"
+},
+"/tools/playht/index.html": {
+"h": "6e0d75c526924625081503c0dbbdcc298763c6db",
+"d": "2026-12-16"
+},
+"/tools/podcast-adobe/index.html": {
+"h": "a5c52e5f20ebaf9768f3c46bf997f2a0ce302b98",
+"d": "2026-12-06"
+},
+"/tools/poe/index.html": {
+"h": "eaab823f619ec4a6f1e433df6b1b7763b2f934ba",
+"d": "2026-12-06"
+},
+"/tools/poeditor/index.html": {
+"h": "b111215f1061ed3922fd0fa327a27eb2fc13158a",
+"d": "2026-12-11"
+},
+"/tools/pons/index.html": {
+"h": "93db5de30826142c16f9148e701fecc388e49942",
+"d": "2026-12-10"
+},
+"/tools/postman/index.html": {
+"h": "7a64fd7a0bbd13f2c94e9018f92262205bd576ab",
+"d": "2026-12-07"
+},
+"/tools/proton-mail/index.html": {
+"h": "b9b2e5de61a1dacc7828be15866c8366cf547d82",
+"d": "2026-12-10"
+},
+"/tools/proton-vpn/index.html": {
+"h": "4cd8a13bc0143134182b2bb5d129a565d3695890",
+"d": "2026-12-10"
+},
+"/tools/prowritingaid/index.html": {
+"h": "9b5fdde9644ad0ab6a824a7b139b473089212dea",
+"d": "2026-12-07"
+},
+"/tools/qbittorrent/index.html": {
+"h": "6d9e330323ecce57d2c58da70bcd5b8ed4d94c5f",
+"d": "2026-12-10"
+},
+"/tools/qodo/index.html": {
+"h": "bbf2e073773785096fbae138fc46758aebb539ed",
+"d": "2026-12-07"
+},
+"/tools/quillbot/index.html": {
+"h": "0d325149ffe1f739858b3c90cffee83394532e09",
+"d": "2026-12-05"
+},
+"/tools/quizlet/index.html": {
+"h": "0c80683500e23ccf2f85b57a9f650fe945a5f91f",
+"d": "2026-12-06"
+},
+"/tools/qwen-code/index.html": {
+"h": "19b675a53eb3d6b5c9c0df9e16a8e809abe41688",
+"d": "2026-12-10"
+},
+"/tools/qwen/index.html": {
+"h": "ad79567287a8401b52ecddcdc95c1dec5c306599",
+"d": "2026-12-05"
+},
+"/tools/railway/index.html": {
+"h": "56d6190e24f89df9bdc964dcf6a039d88702a41f",
+"d": "2026-12-07"
+},
+"/tools/raindrop/index.html": {
+"h": "b3a1aed5c8b7a3b432c0d5502100b65ffdca1e08",
+"d": "2026-12-15"
+},
+"/tools/rawtherapee/index.html": {
+"h": "8df00a0284becceaa5a717c575873f624d4df0da",
+"d": "2026-12-10"
+},
+"/tools/raycast/index.html": {
+"h": "e6e73afa7161e8e5c902bea0445849aa041f1b29",
+"d": "2026-12-06"
+},
+"/tools/rclone/index.html": {
+"h": "cd0c267bbb60a22fd602e3ae47b467145d79e822",
+"d": "2026-12-10"
+},
+"/tools/read-ai/index.html": {
+"h": "0c06a3d8e65337de9f5a6d53bc8e9742d46d26db",
+"d": "2026-12-10"
+},
+"/tools/readwise/index.html": {
+"h": "785fcf95f053bfbb67b4a8526b509c20f981b0e3",
+"d": "2026-12-07"
+},
+"/tools/realtime-colors/index.html": {
+"h": "22f3b8cc9570b98d4b1ba0f998701f9a4206a12c",
+"d": "2026-12-06"
+},
+"/tools/reclaim/index.html": {
+"h": "53798dd666b5ce35417b837e140f31d629441d1b",
+"d": "2026-12-07"
+},
+"/tools/recraft/index.html": {
+"h": "8204d30d49d1d4b8ab9404317742131fdd29780c",
+"d": "2026-12-07"
+},
+"/tools/rembg/index.html": {
+"h": "3af56397c631824fb73adff53b83b55e830620ca",
+"d": "2026-12-10"
+},
+"/tools/remnote/index.html": {
+"h": "087512d83383928f278268dfc1d994b9128896e6",
+"d": "2026-12-15"
+},
+"/tools/remove-bg/index.html": {
+"h": "b5089064727ade9ac2ec004a2c1f8c968786a928",
+"d": "2026-12-15"
+},
+"/tools/render/index.html": {
+"h": "6aec867eca1248df16bbe104f98fd4ce98139371",
+"d": "2026-12-07"
+},
+"/tools/replicate/index.html": {
+"h": "fd0dc41cba162dc94f3957d3a7d836b13369aee7",
+"d": "2026-12-06"
+},
+"/tools/replit/index.html": {
+"h": "53f3cf6331b5daa1671567d0c8f43cfd0829a001",
+"d": "2026-12-07"
+},
+"/tools/researchrabbit/index.html": {
+"h": "b7c9ceaf915a9d291000a9d40f88c1b274a8ba3e",
+"d": "2026-12-13"
+},
+"/tools/reverso/index.html": {
+"h": "c21836678f33580722b44193261ddfd8b061d0a9",
+"d": "2026-12-06"
+},
+"/tools/riffusion/index.html": {
+"h": "f4475072184e667221e578286bd346594ab0daf0",
+"d": "2026-12-11"
+},
+"/tools/riverside/index.html": {
+"h": "1b182417a2cf912894c8a39b68111fd62f0ca51b",
+"d": "2026-12-13"
+},
+"/tools/roadmapsh/index.html": {
+"h": "54a3c4a25d5cf261ec6de3a466093d4b74e5c25f",
+"d": "2026-12-06"
+},
+"/tools/routine/index.html": {
+"h": "9bb0cfbf22cf60022225176e9b6ee36f7d584488",
+"d": "2026-12-10"
+},
+"/tools/rows/index.html": {
+"h": "4943796085e4357db43e752886af796a93c6be40",
+"d": "2026-12-11"
+},
+"/tools/runway/index.html": {
+"h": "8586f1e50745507634e21d00d11567bbe65a3ad6",
+"d": "2026-12-14"
+},
+"/tools/rytr/index.html": {
+"h": "fc99fcc0bfae8ba752d25035b36b9f3e9b56b187",
+"d": "2026-12-12"
+},
+"/tools/scholar/index.html": {
+"h": "3d626b841b3c2a8ad4e0bc2a2db056a598a2a2fb",
+"d": "2026-12-06"
+},
+"/tools/scholarcy/index.html": {
+"h": "2f90a50dbcdd31091cdb20d3886915c6d3f8f6fd",
+"d": "2026-12-10"
+},
+"/tools/scispace/index.html": {
+"h": "6b3da61e472f2237b72fe0e31d3bc130c4393dcd",
+"d": "2026-12-06"
+},
+"/tools/scite/index.html": {
+"h": "6143e26bcc40652f53fca6a6da5c7fb8871199bc",
+"d": "2026-12-06"
+},
+"/tools/screenpal/index.html": {
+"h": "c8c6dff0d68502f984ac38384ec2bd47db7490fa",
+"d": "2026-12-06"
+},
+"/tools/semanticscholar/index.html": {
+"h": "b683bd8469c103f13b47f1c0aff0f2e36141b5af",
+"d": "2026-12-06"
+},
+"/tools/semrush/index.html": {
+"h": "5c11295d7e17d67726e22dfbf9275a7ea8a96f49",
+"d": "2026-12-07"
+},
+"/tools/sharex/index.html": {
+"h": "4bd895bca7128ad7adf7eb460f0946894335233e",
+"d": "2026-12-10"
+},
+"/tools/shortwave/index.html": {
+"h": "e2f185221fbb47077a777559762e49e96f4bb5b2",
+"d": "2026-12-10"
+},
+"/tools/shotcut/index.html": {
+"h": "af5c3dfe44ce2915b2c308fc8e4346be6bef8d13",
+"d": "2026-12-10"
+},
+"/tools/signal/index.html": {
+"h": "a21bb28923b513548d745b7efb45a4c093bc2222",
+"d": "2026-12-10"
+},
+"/tools/sillytavern/index.html": {
+"h": "68366d026daad99d3fb58f8fec3492678fd18928",
+"d": "2026-12-10"
+},
+"/tools/slack/index.html": {
+"h": "2b04fa62158ed7e9192b1a6683bf0b8f7379517f",
+"d": "2026-12-07"
+},
+"/tools/slidesai/index.html": {
+"h": "67f586e514c3314ae118e6c66b34d3d7ad3c4b8e",
+"d": "2026-12-10"
+},
+"/tools/smallpdf/index.html": {
+"h": "e04e636b10c7997a3eda3dbc0653488ca699b277",
+"d": "2026-12-15"
+},
+"/tools/smartcat/index.html": {
+"h": "3d9f1ab022735dfd56d9fcb84199d490e5e4f1e5",
+"d": "2026-12-06"
+},
+"/tools/softr/index.html": {
+"h": "9cfb187fa1efbaf39d5d436a89a1480804bbdb0f",
+"d": "2026-12-10"
+},
+"/tools/soundraw/index.html": {
+"h": "bc3ca7c010d0374e3c214d9bbcb1f7b02e74950b",
+"d": "2026-12-06"
+},
+"/tools/sourcegraph/index.html": {
+"h": "acba37ef947fbcc522d5d90c52e550e7f6e70db0",
+"d": "2026-12-06"
+},
+"/tools/spark/index.html": {
+"h": "019899dbc4605d1efe5f0e8082c893724461a7c5",
+"d": "2026-12-10"
+},
+"/tools/speechify/index.html": {
+"h": "dd03a90e126c6f6bb32b5ef0c3fc410517d78f9a",
+"d": "2026-12-07"
+},
+"/tools/spline/index.html": {
+"h": "07ec0d1e14acb7118fa0342138a577de6b74a4ac",
+"d": "2026-12-10"
+},
+"/tools/splitwise/index.html": {
+"h": "9f7e588084cef60b23275472af7a74d485778779",
+"d": "2026-12-06"
+},
+"/tools/squoosh/index.html": {
+"h": "94567045544d0df9ac09f8c0e0a96b074bfa40ab",
+"d": "2026-12-06"
+},
+"/tools/stability/index.html": {
+"h": "a4cbb639a02d492e5e5a52ae918b1fd9b5b78a3a",
+"d": "2026-12-06"
+},
+"/tools/stable-diffusion-webui/index.html": {
+"h": "30aed53ddcafd8dffa3760f203ef06e2b6ec2f26",
+"d": "2026-12-10"
+},
+"/tools/stackblitz/index.html": {
+"h": "fb76d7f7273cb4d0c13504bcd3287e57dd2436f4",
+"d": "2026-12-14"
+},
+"/tools/standard-notes/index.html": {
+"h": "d5c470c6d5a9cd6eaa75d3be58bdf400e00ed11f",
+"d": "2026-12-10"
+},
+"/tools/stirlingpdf/index.html": {
+"h": "ceaebbe547a22831de33771aa3d46ec303f6f3f8",
+"d": "2026-12-06"
+},
+"/tools/storm/index.html": {
+"h": "a51c4a5bb90704b91ee1b31c267fa08bbaf81d06",
+"d": "2026-12-06"
+},
+"/tools/streamlit/index.html": {
+"h": "142a42834d1f2e5536c1c64d6951988f450022c6",
+"d": "2026-12-06"
+},
+"/tools/stripe/index.html": {
+"h": "32d3cba3eacbd9fca0724f2f51f8bf92cbe76af5",
+"d": "2026-12-07"
+},
+"/tools/submagic/index.html": {
+"h": "10dc6c65fcc582da82794001f3f92a3b2449adfe",
+"d": "2026-12-15"
+},
+"/tools/substack/index.html": {
+"h": "e0fa8071ddcdac0db314c8756462ddeec85899af",
+"d": "2026-12-07"
+},
+"/tools/sudowrite/index.html": {
+"h": "17953fca2d15113ce7c1e84377b5d53e3591a811",
+"d": "2026-12-06"
+},
+"/tools/sumatrapdf/index.html": {
+"h": "63cd4d307f3469f2eac673a5c40cbc9781e931aa",
+"d": "2026-12-10"
+},
+"/tools/suno/index.html": {
+"h": "86c935bd7f6e5512a41b032365ea68b1601bea52",
+"d": "2026-12-07"
+},
+"/tools/sunsama/index.html": {
+"h": "cf877556230a926488818b3684057d7e26039fd2",
+"d": "2026-12-10"
+},
+"/tools/supabase/index.html": {
+"h": "2adea676682ac49f4c575a895e50ae46cb13b277",
+"d": "2026-12-07"
+},
+"/tools/superhuman/index.html": {
+"h": "41b5bb4153863d5d39c729b02b0216d46e4cc7f4",
+"d": "2026-12-10"
+},
+"/tools/superlist/index.html": {
+"h": "46180777add441d3852c2d2f157e5f3c5faf5188",
+"d": "2026-12-11"
+},
+"/tools/surveymonkey/index.html": {
+"h": "73a5ae8b04ac2e60504ca4d2a06bd6aaa9062b98",
+"d": "2026-12-06"
+},
+"/tools/symbolab/index.html": {
+"h": "c7444e454df109a4529bc11e2a12448ac85366cd",
+"d": "2026-12-06"
+},
+"/tools/syncthing/index.html": {
+"h": "cbc56450446432af3d347fa8abf2eec537b9001d",
+"d": "2026-12-10"
+},
+"/tools/synfig/index.html": {
+"h": "ae8a9939d6b0747e15d4fbe4372580f4f0c256b7",
+"d": "2026-12-10"
+},
+"/tools/synthesia/index.html": {
+"h": "e27ec914edf28e561df8fc64e11933034db5245f",
+"d": "2026-12-11"
+},
+"/tools/tabnine/index.html": {
+"h": "9a5ef6d7c634c21bf0b2802f044f64ddd1bcab7f",
+"d": "2026-12-11"
+},
+"/tools/tailscale/index.html": {
+"h": "baa630938ee4a6be73b45dec4a2cc3ad42a65996",
+"d": "2026-12-10"
+},
+"/tools/tally/index.html": {
+"h": "4569fa0b4845713f18f45fe7fb79f3ef8c976684",
+"d": "2026-12-10"
+},
+"/tools/tana/index.html": {
+"h": "3b1ddc93850472447bfe4e6423ce143a4837010f",
+"d": "2026-12-10"
+},
+"/tools/taskade/index.html": {
+"h": "0d9fbf18ef59af10b773ea897ed6927a0ea97479",
+"d": "2026-12-10"
+},
+"/tools/tatoeba/index.html": {
+"h": "4d707a48cd8afed7f80609217d18ad0ad2cf0d1e",
+"d": "2026-12-06"
+},
+"/tools/tavily/index.html": {
+"h": "56c80cacd328ea22e9747706397667fd1c8d8cd0",
+"d": "2026-12-07"
+},
+"/tools/tavus/index.html": {
+"h": "c5e72a299e39c0a8707ab7dd9957e555a25c428f",
+"d": "2026-12-13"
+},
+"/tools/teams/index.html": {
+"h": "8548bb90dd804f928ede930b4421be13db5c2f5f",
+"d": "2026-12-06"
+},
+"/tools/telegram/index.html": {
+"h": "bba7ab99ced2f5ca3f24f236e30b43a342d02e61",
+"d": "2026-12-06"
+},
+"/tools/tella/index.html": {
+"h": "bc57f01c7eba0847df863a2a7dc2defc52bdbf23",
+"d": "2026-12-07"
+},
+"/tools/tensorart/index.html": {
+"h": "90b4c852d89d5216a7e36afcf072a75c55fd2c8b",
+"d": "2026-12-06"
+},
+"/tools/text-generation-webui/index.html": {
+"h": "071d348b249af95f177641ec6ad787d62e987f74",
+"d": "2026-12-10"
+},
+"/tools/textblaze/index.html": {
+"h": "87d73c18f41205d6142cf434b21e2a3557425b2d",
+"d": "2026-12-06"
+},
+"/tools/theodinproject/index.html": {
+"h": "6ece8bc61ece976e16203af08bed6020293a27fe",
+"d": "2026-12-06"
+},
+"/tools/thonny/index.html": {
+"h": "e3573f17b574664f9271397618d0fbbbf015457a",
+"d": "2026-12-10"
+},
+"/tools/thunderbird/index.html": {
+"h": "0a055171f2f6d834b3ffee16ce80a12c30c17be4",
+"d": "2026-12-10"
+},
+"/tools/ticktick/index.html": {
+"h": "40daceac2965e56bf7ab506571f7919d61d34f0d",
+"d": "2026-12-11"
+},
+"/tools/tidycal/index.html": {
+"h": "73ca7007f8cccaa1368e46cd288276175a98af46",
+"d": "2026-12-10"
+},
+"/tools/tinypng/index.html": {
+"h": "5933f662625d89f6b8264fdb37ee04a7a55d73cb",
+"d": "2026-12-07"
+},
+"/tools/tinywow/index.html": {
+"h": "9f28075dd7236343129b046512fdf3b3e967bc6f",
+"d": "2026-12-06"
+},
+"/tools/tldraw/index.html": {
+"h": "8d303e30f0186d2239c2fd820c51b90bb5710b68",
+"d": "2026-12-06"
+},
+"/tools/tldv/index.html": {
+"h": "290304d225df9b318b9647ec2369c85662e14339",
+"d": "2026-12-07"
+},
+"/tools/todoist/index.html": {
+"h": "9d57eaf29c3c3f670a39fb7499857e58d97217c9",
+"d": "2026-12-06"
+},
+"/tools/together-ai/index.html": {
+"h": "5f676c5e69b2d6458f52b2e5d9110f458ab0872e",
+"d": "2026-12-06"
+},
+"/tools/toggl/index.html": {
+"h": "08610694ab2e4cdc49cea2afd374a584656e8f77",
+"d": "2026-12-14"
+},
+"/tools/trae/index.html": {
+"h": "b5298a10db2c2f35d154e41442ec633213faf088",
+"d": "2026-12-10"
+},
+"/tools/trello/index.html": {
+"h": "bb5e39835277c02f6bd7a1d9deb72be842544c31",
+"d": "2026-12-07"
+},
+"/tools/trilium/index.html": {
+"h": "5aeab565d9f057e1821b9093ad9d3df1e6775980",
+"d": "2026-12-10"
+},
+"/tools/turbolearn/index.html": {
+"h": "deceab56ed5428e4933ce8059c1b8f16299443d6",
+"d": "2026-12-12"
+},
+"/tools/type/index.html": {
+"h": "80f7288df1bb055fcd75248017481b4af1a082f8",
+"d": "2026-12-10"
+},
+"/tools/typeform/index.html": {
+"h": "62dd29b0e30dc18d6ce69581c91fcc85db4ea635",
+"d": "2026-12-07"
+},
+"/tools/typingmind/index.html": {
+"h": "5cacd88e89a3b4d9634245cb465817b45eb797d5",
+"d": "2026-12-10"
+},
+"/tools/udio/index.html": {
+"h": "2c4f8c8fdc0d5d2bf68c15e13b5bde6c3197d0b0",
+"d": "2026-12-15"
+},
+"/tools/uizard/index.html": {
+"h": "076be3c4a6befe916d1333964a9b93194269780b",
+"d": "2026-12-06"
+},
+"/tools/undraw/index.html": {
+"h": "8b529a3f16ca8458117d7e8fb91ac4a8b2ea394a",
+"d": "2026-12-06"
+},
+"/tools/unsplash/index.html": {
+"h": "0b3196f4931606db0d966994a66a99c7bd75302d",
+"d": "2026-12-07"
+},
+"/tools/upscayl/index.html": {
+"h": "148ebb068138c01f846ccff5d449158d114c6c87",
+"d": "2026-12-06"
+},
+"/tools/v0/index.html": {
+"h": "c2b8a3e0a11bd23f14571679a69a56a6680585c5",
+"d": "2026-12-07"
+},
+"/tools/veed/index.html": {
+"h": "a082d6eb58d7a4216f42bdbe55ea94fc38c6c1eb",
+"d": "2026-12-06"
+},
+"/tools/veracrypt/index.html": {
+"h": "207d819e85469f85d469be502d7c2183b5c3c93a",
+"d": "2026-12-10"
+},
+"/tools/vercel/index.html": {
+"h": "c44fa9b52d305e51beb4a456a409e9f23d9922b7",
+"d": "2026-12-07"
+},
+"/tools/vidu/index.html": {
+"h": "381d77111c8092a884b4876a0de43707b1bd6f6e",
+"d": "2026-12-14"
+},
+"/tools/vimeo/index.html": {
+"h": "19a268e90712c23c13e3fbea1a508e11e3322c4c",
+"d": "2026-12-06"
+},
+"/tools/vizard/index.html": {
+"h": "3c7ce573019cab8691f79be788f365bf1ed4292d",
+"d": "2026-12-07"
+},
+"/tools/vlc/index.html": {
+"h": "b3c43bfc20e180626e1d95359eff96834e55aae9",
+"d": "2026-12-10"
+},
+"/tools/voicemod/index.html": {
+"h": "957a6f9ed5ffce24435664d3b5ec933a26f11d7e",
+"d": "2026-12-06"
+},
+"/tools/void/index.html": {
+"h": "ac3143ead6e8e47955472a7c968c5e5e21f98a0e",
+"d": "2026-12-10"
+},
+"/tools/vscode/index.html": {
+"h": "c6686c2a00e1cd194b81f9fc4b1ee9048e1feca8",
+"d": "2026-12-10"
+},
+"/tools/vscodium/index.html": {
+"h": "16a27f8ba95baf81926154c095716751d216e94b",
+"d": "2026-12-10"
+},
+"/tools/wan-video/index.html": {
+"h": "1a32c6f14926325931169c267b636ff364b6cf09",
+"d": "2026-12-14"
+},
+"/tools/warp/index.html": {
+"h": "f425f46074a913b772ce9da4012f26c840f14c5b",
+"d": "2026-12-10"
+},
+"/tools/wave/index.html": {
+"h": "ad384affe774b9125d688da716f91d31889f4974",
+"d": "2026-12-06"
+},
+"/tools/webflow/index.html": {
+"h": "d924530253ad978ac3d0a32f4b294f0845cf2be6",
+"d": "2026-12-07"
+},
+"/tools/weblate/index.html": {
+"h": "f1ce971e80673a2a3315271136642cea6132b742",
+"d": "2026-12-06"
+},
+"/tools/whatsapp/index.html": {
+"h": "2721ee4f9f1275b9427f49c4e48132d845b6f0b7",
+"d": "2026-12-06"
+},
+"/tools/whimsical/index.html": {
+"h": "e365d69b33f7eaab727df55842a6f23c4567e422",
+"d": "2026-12-07"
+},
+"/tools/whisper/index.html": {
+"h": "80185bce274194419e4a3108e58dc103e33126c0",
+"d": "2026-12-11"
+},
+"/tools/windmill/index.html": {
+"h": "64e2387c1d5176117d64f1811cc73e30eab69c73",
+"d": "2026-12-10"
+},
+"/tools/windsurf/index.html": {
+"h": "b6af54018fc3cdf22b9780b04044b1a0df6d91cd",
+"d": "2026-12-14"
+},
+"/tools/wisprflow/index.html": {
+"h": "37abe0e909eef085481271333ca5c057edb9bd85",
+"d": "2026-12-07"
+},
+"/tools/wolframalpha/index.html": {
+"h": "9ebb4439b9277dcff7e21e093d37ac0c093f9732",
+"d": "2026-12-06"
+},
+"/tools/wondershare-filmora/index.html": {
+"h": "4a235c502a6219eda58203c91027a0dafa530cb6",
+"d": "2026-12-06"
+},
+"/tools/wordpress/index.html": {
+"h": "e41742781cf0956aa70b6b730e39512973cc71c6",
+"d": "2026-12-06"
+},
+"/tools/wordreference/index.html": {
+"h": "6d431e163ef4877a5bd844aed43674c3be046df1",
+"d": "2026-12-06"
+},
+"/tools/wordtune/index.html": {
+"h": "866e454721aeb44a2629babdc117bf0a41a6a790",
+"d": "2026-12-06"
+},
+"/tools/wrike/index.html": {
+"h": "2e9ee0edcac1a4fe3bd5b8505a8501ad74ed06c9",
+"d": "2026-12-11"
+},
+"/tools/writesonic/index.html": {
+"h": "a1a44b6d628bd28bb5e5c1dc11ff355859b74821",
+"d": "2026-12-12"
+},
+"/tools/xmind/index.html": {
+"h": "6c2ed316639d2cb1a71dba5b35b4af558f5df377",
+"d": "2026-12-10"
+},
+"/tools/yandex-translate/index.html": {
+"h": "b20c14c5630413dcd6d02d6d7d2cceb4a06f11fb",
+"d": "2026-12-11"
+},
+"/tools/you/index.html": {
+"h": "06fa72124bf59cafa957e87e8321221aa2e0b794",
+"d": "2026-12-07"
+},
+"/tools/youglish/index.html": {
+"h": "b5cf580118c2a79eef4c24a8782bb6ed54ce466b",
+"d": "2026-12-10"
+},
+"/tools/youtube/index.html": {
+"h": "854af969c332cede2bf0c1cd2f18eb8e8384579c",
+"d": "2026-12-06"
+},
+"/tools/zapier/index.html": {
+"h": "a1f317ff9cfdc9480b8d951cc8e3ebc7db3dc753",
+"d": "2026-12-07"
+},
+"/tools/zed/index.html": {
+"h": "64be87dbe80d335274a6b0eefa6d3a161d1c8880",
+"d": "2026-12-10"
+},
+"/tools/zettlr/index.html": {
+"h": "dc2d44edaf1f147249c011aaa88579ddf82cc654",
+"d": "2026-12-10"
+},
+"/tools/zight/index.html": {
+"h": "41f0554a76e65615500e8d80535cef35d21e98d2",
+"d": "2026-12-07"
+},
+"/tools/zoom/index.html": {
+"h": "d76ba29fea30aa504264c66d05821b2f818d3185",
+"d": "2026-12-07"
+},
+"/tools/zotero/index.html": {
+"h": "94173979addfc9a6f6a2f889cf4b993efdb0a697",
+"d": "2026-12-07"
+},
+"/offline.html": {
+"h": "8b78989412981c984bbf0a5182c6bcb77da29c62",
+"d": "2026-12-15"
+},
+"/index.html": {
+"h": "5c1b900f228f6a0dc7e3323656bdd4681f2ad0ac",
+"d": "2026-12-15"
+},
+"/ai-tools/index.html": {
+"h": "62efcc331f4be769586fe8f3332c8ed92d34a76b",
+"d": "2026-12-15"
+},
+"/download/index.html": {
+"h": "19f3099c60c5cdfedc70b3fce2e605fd9aa00e43",
+"d": "2026-12-11"
+},
+"/compare/index.html": {
+"h": "71a119eca6039f5b374d9a42ff0d3912d4db6894",
+"d": "2026-12-11"
+},
+"/news/index.html": {
+"h": "3cf8081b5220f51ee8bc5a759953425827705ba4",
+"d": "2026-12-11"
+},
+"/news/egypt-targets-30-000-ai-specialists-250-startups-by-2030/index.html": {
+"h": "e8c7bbd6b01ba43d382700900261594c6c28c17e",
+"d": "2026-12-11"
+},
+"/news/four-years-of-chatgpt-arabic-users/index.html": {
+"h": "c0d367d4c93bb9ab5db55dd04d76141f17356197",
+"d": "2026-12-11"
+},
+"/news/android-17-december-2026-release/index.html": {
+"h": "f4b1bf62748e8d9eb04f6861db41448573e06214",
+"d": "2026-12-11"
+},
+"/news/amazon-ergo/index.html": {
+"h": "479266b9f9b7114c82abda598b318357b0afee11",
+"d": "2026-12-11"
+},
+"/news/xiaomi-third-price-rise-2026/index.html": {
+"h": "2f9ed97e06db1f626acfc0cfc4457f0d4d611017",
+"d": "2026-12-11"
+},
+"/news/ask-youtube-live-streams-3741466/index.html": {
+"h": "b3181133b9e505dcaca2afff5fff63ac62f7d751",
+"d": "2026-12-11"
+},
+"/news/bringing-dots-to-more-people-in-chatgpt/index.html": {
+"h": "4042570ca8ecc606a43cd878172635d686ec013b",
+"d": "2026-12-11"
+},
+"/news/gemini-tasks-free-world/index.html": {
+"h": "ddf4a1ecd3540d9c4fb59af6fdc5bec89f7e61f4",
+"d": "2026-12-11"
+},
+"/news/youtube-finally-begins-rolling-out-for-android-auto/index.html": {
+"h": "36ac2544374a137c89817e769f8633f81279c2bd",
+"d": "2026-12-11"
+},
+"/news/gemini-4-live-gemini-4-live-translate/index.html": {
+"h": "8369067b74d90d7ce50c1c319a7bd2926c7f1005",
+"d": "2026-12-11"
+},
+"/news/whatsapp-scheduled-messages/index.html": {
+"h": "120e81ccffd440bc05340b4b1828fd8b09712a86",
+"d": "2026-12-11"
+},
+"/news/keeping-https-connections-safe-in-chrome/index.html": {
+"h": "0b6fb10e6896c52aea50b20dc121ed5820572987",
+"d": "2026-12-11"
+},
+"/news/smartphone-prices-30-percent-increase-2027/index.html": {
+"h": "09758a809cc4558c032109bf215cea1e96effb09",
+"d": "2026-12-11"
+},
+"/news/google-pillowfort-browser-games/index.html": {
+"h": "02f88e71f4dcf14f75f9fe0b6d2358025cd90f6b",
+"d": "2026-12-11"
+},
+"/news/apple-reveals-the-winners-of-the-2026-app-store-awards/index.html": {
+"h": "3335854e32fff20c18c274e6be983f6dfcce3d14",
+"d": "2026-12-11"
+},
+"/news/google-antigravity-5-million-users/index.html": {
+"h": "379789c093129e82142a95823ada211817b03294",
+"d": "2026-12-11"
+},
+"/news/openai-aws-reinvent-2026/index.html": {
+"h": "da82f95812cf9e1b8a152bb1b9b1c5b77f92a992",
+"d": "2026-12-11"
+},
+"/news/google-photos-recap-2026/index.html": {
+"h": "a2f54f0b7b84d366df8256e9c6a22eb1ee7b9b5e",
+"d": "2026-12-11"
+},
+"/en/index.html": {
+"h": "3a4ad0b4b08db6962ec05d596d5d854f5edce8c9",
+"d": "2026-12-15"
+},
+"/en/tools/hugging-face/index.html": {
+"h": "0320470c425c6d82974c747b4f9228bd93d28157",
+"d": "2026-12-11"
+},
+"/en/tools/semantic-scholar/index.html": {
+"h": "0320470c425c6d82974c747b4f9228bd93d28157",
+"d": "2026-12-11"
+},
+"/en/tools/tome/index.html": {
+"h": "0320470c425c6d82974c747b4f9228bd93d28157",
+"d": "2026-12-11"
+},
+"/en/text/index.html": {
+"h": "292d4b55846e1ce058116e9b8a7a296939914839",
+"d": "2026-12-11"
+},
+"/en/compare/index.html": {
+"h": "831176d00c3d08941a5a43f56425d587e6c4ab87",
+"d": "2026-12-11"
+},
+"/en/news/index.html": {
+"h": "23ed0a09f978fbd286c8d83eb5ef21efe48559c7",
+"d": "2026-12-11"
+},
+"/en/news/egypt-targets-30-000-ai-specialists-250-startups-by-2030/index.html": {
+"h": "5a4e914d1131bfeb18692420516ddb0d62229ac7",
+"d": "2026-12-11"
+},
+"/en/news/four-years-of-chatgpt-arabic-users/index.html": {
+"h": "dbc220e5fe8dd59e33e87a0048647263caae2ef8",
+"d": "2026-12-11"
+},
+"/en/news/android-17-december-2026-release/index.html": {
+"h": "b25fd78a274e3e95258b89cb24e6288eca6f0a23",
+"d": "2026-12-11"
+},
+"/en/news/amazon-ergo/index.html": {
+"h": "e67555c458a3851af5399b54995aaaf577d285f4",
+"d": "2026-12-11"
+},
+"/en/news/xiaomi-third-price-rise-2026/index.html": {
+"h": "12599fbb57405ea4759832ebcda1c33bafa0cca9",
+"d": "2026-12-11"
+},
+"/en/news/ask-youtube-live-streams-3741466/index.html": {
+"h": "7a1688dc177ca6cfb5a297bccbddf5a9fc380687",
+"d": "2026-12-11"
+},
+"/en/news/bringing-dots-to-more-people-in-chatgpt/index.html": {
+"h": "d457800b8ac610124a540ad98a04d3a19f67b71e",
+"d": "2026-12-11"
+},
+"/en/news/gemini-tasks-free-world/index.html": {
+"h": "dd23f637ccd9fd88494f7c0ee895fcb8e9992a54",
+"d": "2026-12-11"
+},
+"/en/news/youtube-finally-begins-rolling-out-for-android-auto/index.html": {
+"h": "8f20bda2bc631a975201c34de2891c891208422f",
+"d": "2026-12-11"
+},
+"/en/news/gemini-4-live-gemini-4-live-translate/index.html": {
+"h": "3f62e0cdc4f421722d7bbfa0c590b9412e2e2c05",
+"d": "2026-12-11"
+},
+"/en/news/whatsapp-scheduled-messages/index.html": {
+"h": "5cac64595c7b477dcb68bcba430271900cf3c30f",
+"d": "2026-12-11"
+},
+"/en/news/keeping-https-connections-safe-in-chrome/index.html": {
+"h": "f9b6b654d6ad339bc47be83772eada41f6955e74",
+"d": "2026-12-11"
+},
+"/en/news/smartphone-prices-30-percent-increase-2027/index.html": {
+"h": "15c5300958a683cbc396d7f3fdd62d733c2eb893",
+"d": "2026-12-11"
+},
+"/en/news/google-pillowfort-browser-games/index.html": {
+"h": "451fd3cf52c29530886df8569bad0355ebd92370",
+"d": "2026-12-11"
+},
+"/en/news/apple-reveals-the-winners-of-the-2026-app-store-awards/index.html": {
+"h": "9f4b96f833494524753d4568b87ccb925e2bf253",
+"d": "2026-12-11"
+},
+"/en/news/google-antigravity-5-million-users/index.html": {
+"h": "c5a3ca76f290d0d9335df375177fff5ed43e0ffa",
+"d": "2026-12-11"
+},
+"/en/news/openai-aws-reinvent-2026/index.html": {
+"h": "6b815a51bcd42d046b250c1f6c26cf27e9379d60",
+"d": "2026-12-11"
+},
+"/en/news/google-photos-recap-2026/index.html": {
+"h": "e2d59c763d036552935a31eb828c30789b6ffae4",
+"d": "2026-12-11"
+},
+"/en/apps/index.html": {
+"h": "ee77e155b7cd59a4b4332cc7d32caabec30a6146",
+"d": "2026-12-11"
+},
+"/search/index.html": {
+"h": "f2c2b54875de6fd40074d8e8172b8eb7b0519d8c",
+"d": "2026-12-11"
+},
+"/apps/index.html": {
+"h": "898e82963469549fd870bb8a58d84f3c0e7499e5",
+"d": "2026-12-14"
+},
+"/category/productivity/pdf/index.html": {
+"h": "38dcafe3676fda2973496962a5a68681df04df65",
+"d": "2026-12-11"
+},
+"/404.html": {
+"h": "100a20bbc877a169e0cd882299fa8b506d0fbc30",
+"d": "2026-12-12"
+},
+"/news/gemini-transcribe-1/index.html": {
+"h": "8c645e4d3d588c6a8d85fec02a2f3123cc40138c",
+"d": "2026-12-12"
+},
+"/news/gpt-6-3-astra/index.html": {
+"h": "eb71dc8f6b6a43b1e96fa33b0da5931feb57c20e",
+"d": "2026-12-12"
+},
+"/news/gemini-agent-business-global/index.html": {
+"h": "dbfa95a4ed187dae2132dd9b16cc85daf5d9e3a3",
+"d": "2026-12-12"
+},
+"/en/news/gemini-transcribe-1/index.html": {
+"h": "5032aa931428ea5bb6e290b54fb471fc95cee498",
+"d": "2026-12-12"
+},
+"/en/news/gpt-6-3-astra/index.html": {
+"h": "6fb1ef20adf36cd9c749fd62a3732716919e0cd2",
+"d": "2026-12-12"
+},
+"/en/news/gemini-agent-business-global/index.html": {
+"h": "69b0bfc61c02a2e7a01156f162e293b1c8ef967b",
+"d": "2026-12-12"
+},
+"/news/copilot-gpt-6-3-astra/index.html": {
+"h": "7635624d3f5ae33119461342c64155e53850b616",
+"d": "2026-12-12"
+},
+"/en/news/copilot-gpt-6-3-astra/index.html": {
+"h": "ec193ad66f99591bcbd637708124f7c213a96d2b",
+"d": "2026-12-12"
+},
+"/en/tools/7zip/index.html": {
+"h": "72ea8d6611bcd73dd66dad991ec5b8090a8536bd",
+"d": "2026-12-13"
+},
+"/en/tools/audacity/index.html": {
+"h": "9edf984ace4bc70fdaeb9a1a33ce6db9a67a83c3",
+"d": "2026-12-13"
+},
+"/en/tools/bitwarden/index.html": {
+"h": "59fae09461f6c7ae94bb3f77153f61a0b95e895a",
+"d": "2026-12-13"
+},
+"/en/tools/blender/index.html": {
+"h": "e26dc85f9ac1233d0493c79536c356ad336dbe27",
+"d": "2026-12-13"
+},
+"/en/tools/ffmpeg/index.html": {
+"h": "ef0f4f2240859b79408ea0697e94db60509e12fa",
+"d": "2026-12-13"
+},
+"/en/tools/calibre/index.html": {
+"h": "01c456437b914c03dda5154319a130774017ad28",
+"d": "2026-12-13"
+},
+"/earn/index.html": {
+"h": "14a6f19434579f6cd6ea694451b888982d814a59",
+"d": "2026-12-14"
+},
+"/tools/canva-dream-lab/index.html": {
+"h": "ba9b7ba29368246c2f5a8c7b02329b22f9a1060d",
+"d": "2026-12-18"
+},
+"/tools/dreamina/index.html": {
+"h": "b3f0427fb6a54606336ed0ccbfedc7cada5faa7e",
+"d": "2026-12-18"
+},
+"/tools/higgsfield/index.html": {
+"h": "fe0b00a2dc89f46b7c8c6763ce18dc118e4bab3b",
+"d": "2026-12-18"
+},
+"/tools/google-vids/index.html": {
+"h": "673430d1295b0e030fe0b9ce56f1f49e7a4dbda8",
+"d": "2026-12-18"
+},
+"/tools/remipop/index.html": {
+"h": "ddc18d811c277f97f5fe57ec5d29df7c1982b541",
+"d": "2026-12-18"
+},
+"/tools/loremotion/index.html": {
+"h": "e0f2556249135cc31ae87862600ece69fc7b3510",
+"d": "2026-12-18"
+},
+"/tools/captioniz/index.html": {
+"h": "0bf9a05d6ddd9ba6a8db45ee6c570e5b0e6d5cf0",
+"d": "2026-12-18"
+},
+"/tools/paa-video/index.html": {
+"h": "044c3fbfc3d12f7e85cec0ad0cb9ec861c1a7c08",
+"d": "2026-12-18"
+},
+"/tools/wondertake/index.html": {
+"h": "e1dc9b018f3315087465bae8605afff0d8b2a585",
+"d": "2026-12-18"
+},
+"/tools/orkas-video-studio/index.html": {
+"h": "2af83fbf33262dbc7289e6ec77f5fcd2ee271523",
+"d": "2026-12-18"
+},
+"/tools/hypemigo/index.html": {
+"h": "cb13a8410f6a63f01556fcafaf8788a556053050",
+"d": "2026-12-18"
+},
+"/tools/cliptalk/index.html": {
+"h": "fb8daafd76d39864fb61bc341e7115fdfc41da8f",
+"d": "2026-12-18"
+},
+"/tools/short-now/index.html": {
+"h": "fe839918c52b37ae1d3b49d0c4e6738e38700084",
+"d": "2026-12-18"
+},
+"/tools/shortsai/index.html": {
+"h": "4300ed0ed83dd32df2d36ca5b002e3935db92908",
+"d": "2026-12-18"
+},
+"/tools/poseloop/index.html": {
+"h": "5fb01dcad0c0e4ecc860de53bdf5da6600cfb87a",
+"d": "2026-12-18"
+},
+"/tools/hyperframes/index.html": {
+"h": "f0f2962f51a540a5c289d4a10be1f48c00ec6778",
+"d": "2026-12-18"
+}
+}
