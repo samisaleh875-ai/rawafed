@@ -25,5 +25,4 @@
 
 # احتياطي — ٢٣ ديسمبر ٢٠٢٦
 User-agent: *
-Disallow: /get
 Disallow: /get.html
