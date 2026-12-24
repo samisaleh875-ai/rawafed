@@ -5,7 +5,7 @@
     apk: (me && me.getAttribute('data-apk')) || '',
     apkLabel: (me && me.getAttribute('data-apk-label')) || '⬇️ حمّل التطبيق (APK)',
     counter: (me && me.getAttribute('data-counter')) || '',
-    rawabeti: 'https://rawabti.pages.dev/'
+    rawabeti: 'https://samisaleh875-ai.github.io/rawabti/'
   };
   function ready(f) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', f); else f(); }
   var CSS = ''
