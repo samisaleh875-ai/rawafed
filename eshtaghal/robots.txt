@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://eshtaghal-min-elbait.pages.dev/sitemap.xml

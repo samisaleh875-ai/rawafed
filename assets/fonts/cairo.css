@@ -1,9 +1,0 @@
-/* Cairo — self-hosted variable subset (Arabic + Latin, weights 400-800) */
-@font-face {
-  font-family: 'CairoOld';
-  font-style: normal;
-  font-weight: 400 800;
-  font-display: swap;
-  src: url(/assets/fonts/cairo-ar-lat.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0600-06FF, U+0750-077F, U+08A0-08FF, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+2212, U+2215, U+22EE-22EF, U+25B2-25BE, U+2605-2606, U+2713-2716, U+2913, U+2B50, U+FE0F, U+FEFF, U+FFFD, U+FF08-FF09;
-}
