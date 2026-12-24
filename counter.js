@@ -54,7 +54,7 @@
   function skipTraffic() {
     var ua = navigator.userAgent || '';
     return !ua || ua.length < 20 || navigator.webdriver || BOT.test(ua) ||
-      location.hostname !== 'rawafed-dio.pages.dev' ||
+      location.hostname !== 'samisaleh875-ai.github.io/rawafed' ||
       new URLSearchParams(location.search).get('nocount') === '1';
   }
 
