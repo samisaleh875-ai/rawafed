@@ -1,0 +1,44 @@
+{
+ "id": "/",
+ "name": "متجر سند — خدمات رقمية أصلية",
+ "short_name": "سند",
+ "description": "٢٤ خدمة رقمية أصلية: سيرة ذاتية، لينكدإن، ترجمة، تصميم، محتوى وصفحات هبوط. الدفع فودافون كاش داخل مصر بعد تأكيد الطلب بالإيميل.",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "/?src=pwa",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0A0714",
+ "theme_color": "#0A0714",
+ "categories": [
+  "business",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "/brand/sanad-v1/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/brand/sanad-v1/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/brand/sanad-v1/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/brand/sanad-v1/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

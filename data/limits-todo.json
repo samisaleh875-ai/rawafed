@@ -1,0 +1,217 @@
+[
+ {
+  "slug": "calorie-water-calculator",
+  "name": "حاسبة السعرات والمياه",
+  "site": "https://bawsala-tools.pages.dev/tools/calorie-water-calculator/"
+ },
+ {
+  "slug": "chatgpt",
+  "name": "ChatGPT",
+  "site": "https://chatgpt.com",
+  "pricing": "https://chatgpt.com/pricing"
+ },
+ {
+  "slug": "windsurf",
+  "name": "Windsurf",
+  "site": "https://windsurf.com",
+  "pricing": "https://windsurf.com/pricing"
+ },
+ {
+  "slug": "cursor",
+  "name": "Cursor (Grok Build)",
+  "site": "https://cursor.com",
+  "pricing": "https://cursor.com/pricing"
+ },
+ {
+  "slug": "photopea",
+  "name": "Photopea",
+  "site": "https://www.photopea.com",
+  "pricing": "https://www.photopea.com/pricing"
+ },
+ {
+  "slug": "google-translate",
+  "name": "Google Translate",
+  "site": "https://translate.google.com",
+  "pricing": "https://translate.google.com/pricing"
+ },
+ {
+  "slug": "qwen",
+  "name": "Qwen Chat",
+  "site": "https://chat.qwen.ai",
+  "pricing": "https://chat.qwen.ai/pricing"
+ },
+ {
+  "slug": "deepseek",
+  "name": "DeepSeek",
+  "site": "https://chat.deepseek.com",
+  "pricing": "https://chat.deepseek.com/pricing"
+ },
+ {
+  "slug": "grok",
+  "name": "Grok",
+  "site": "https://grok.com",
+  "pricing": "https://grok.com/pricing"
+ },
+ {
+  "slug": "luma",
+  "name": "Luma Dream Machine",
+  "site": "https://lumalabs.ai/app",
+  "pricing": "https://lumalabs.ai/app/pricing"
+ },
+ {
+  "slug": "consensus",
+  "name": "Consensus",
+  "site": "https://consensus.app",
+  "pricing": "https://consensus.app/pricing"
+ },
+ {
+  "slug": "quizlet",
+  "name": "Quizlet",
+  "site": "https://quizlet.com",
+  "pricing": "https://quizlet.com/pricing"
+ },
+ {
+  "slug": "ms-translator",
+  "name": "Microsoft Translator",
+  "site": "https://www.microsoft.com/en-us/translator",
+  "pricing": "https://www.microsoft.com/en-us/translator/pricing"
+ },
+ {
+  "slug": "papago",
+  "name": "Papago",
+  "site": "https://papago.naver.com",
+  "pricing": "https://papago.naver.com/pricing"
+ },
+ {
+  "slug": "riverside",
+  "name": "Riverside",
+  "site": "https://riverside.com",
+  "pricing": "https://riverside.com/pricing"
+ },
+ {
+  "slug": "midjourney",
+  "name": "Midjourney",
+  "site": "https://www.midjourney.com",
+  "pricing": "https://www.midjourney.com/pricing"
+ },
+ {
+  "slug": "reverso",
+  "name": "Reverso",
+  "site": "https://www.reverso.net",
+  "pricing": "https://www.reverso.net/pricing"
+ },
+ {
+  "slug": "semanticscholar",
+  "name": "Semantic Scholar",
+  "site": "https://www.semanticscholar.org",
+  "pricing": "https://www.semanticscholar.org/pricing"
+ },
+ {
+  "slug": "meta-ai",
+  "name": "Meta AI",
+  "site": "https://www.meta.ai",
+  "pricing": "https://www.meta.ai/pricing"
+ },
+ {
+  "slug": "kling",
+  "name": "Kling AI",
+  "site": "https://kling.ai",
+  "pricing": "https://kling.ai/pricing"
+ },
+ {
+  "slug": "copyai",
+  "name": "Copy.ai",
+  "site": "https://www.copy.ai",
+  "pricing": "https://www.copy.ai/pricing"
+ },
+ {
+  "slug": "invideo",
+  "name": "InVideo",
+  "site": "https://invideo.io",
+  "pricing": "https://invideo.io/pricing"
+ },
+ {
+  "slug": "captions",
+  "name": "Captions",
+  "site": "https://www.captions.ai",
+  "pricing": "https://www.captions.ai/pricing"
+ },
+ {
+  "slug": "khanmigo",
+  "name": "Khanmigo",
+  "site": "https://www.khanmigo.ai",
+  "pricing": "https://www.khanmigo.ai/pricing"
+ },
+ {
+  "slug": "hume",
+  "name": "Hume AI",
+  "site": "https://www.hume.ai",
+  "pricing": "https://www.hume.ai/pricing"
+ },
+ {
+  "slug": "bfl",
+  "name": "FLUX",
+  "site": "https://bfl.ai",
+  "pricing": "https://bfl.ai/pricing"
+ },
+ {
+  "slug": "clipdrop",
+  "name": "Clipdrop",
+  "site": "https://clipdrop.co",
+  "pricing": "https://clipdrop.co/pricing"
+ },
+ {
+  "slug": "hedra",
+  "name": "Hedra",
+  "site": "https://www.hedra.com",
+  "pricing": "https://www.hedra.com/pricing"
+ },
+ {
+  "slug": "chatpdf",
+  "name": "ChatPDF",
+  "site": "https://www.chatpdf.com",
+  "pricing": "https://www.chatpdf.com/pricing"
+ },
+ {
+  "slug": "pixverse",
+  "name": "PixVerse",
+  "site": "https://pixverse.ai",
+  "pricing": "https://pixverse.ai/pricing"
+ },
+ {
+  "slug": "mathpix",
+  "name": "Mathpix",
+  "site": "https://mathpix.com",
+  "pricing": "https://mathpix.com/pricing"
+ },
+ {
+  "slug": "rytr",
+  "name": "Rytr",
+  "site": "https://rytr.me",
+  "pricing": "https://rytr.me/pricing"
+ },
+ {
+  "slug": "writesonic",
+  "name": "Writesonic",
+  "site": "https://writesonic.com",
+  "pricing": "https://writesonic.com/pricing"
+ },
+ {
+  "slug": "researchrabbit",
+  "name": "ResearchRabbit",
+  "site": "https://www.researchrabbit.ai",
+  "pricing": "https://www.researchrabbit.ai/pricing"
+ },
+ {
+  "slug": "kittl",
+  "name": "Kittl",
+  "site": "https://www.kittl.com",
+  "pricing": "https://www.kittl.com/pricing"
+ },
+ {
+  "slug": "tldraw",
+  "name": "tldraw",
+  "site": "https://tldraw.com",
+  "pricing": "https://tldraw.com/pricing"
+ }
+]

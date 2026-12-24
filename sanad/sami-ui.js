@@ -1,0 +1,71 @@
+/* © سامي صالح — شريط التنقّل (رجوع · تقدم · أعلى · أسفل) + ترتيب الفوتر والعدادات.
+   المصدر الوحيد: shared/sami-ui.js — بيتنزّل على كل المواقع زي ما هو. */
+(function () {
+  'use strict';
+  if (window.__samiUiLoaded) return;
+  window.__samiUiLoaded = true;
+
+  var COUNTER_SEL = '[data-counter],.counter,#counter,.counters,#counters,[id*="count"],[class*="counter"],[class*="visit"]';
+
+  function ready(fn) {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+    else fn();
+  }
+
+  /* شريط التنقّل — رجوع/تقدم في التاريخ، وأعلى/أسفل في الصفحة */
+  function mountNav() {
+    if (document.querySelector('.sami-nav')) return;
+    var nav = document.createElement('div');
+    nav.className = 'sami-nav';
+    nav.setAttribute('role', 'group');
+    nav.setAttribute('aria-label', 'تنقّل سريع');
+    var mk = function (label, title, fn) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.textContent = label; b.title = title; b.setAttribute('aria-label', title);
+      b.addEventListener('click', fn);
+      nav.appendChild(b); return b;
+    };
+    var back = mk('→', 'رجوع', function () { history.back(); });
+    var fwd = mk('←', 'تقدّم', function () { history.forward(); });
+    var up = mk('↑', 'أعلى الصفحة', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    var down = mk('↓', 'أسفل الصفحة', function () { window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' }); });
+    var sync = function () {
+      back.disabled = history.length < 2;
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      up.disabled = window.scrollY <= 4;
+      down.disabled = max <= 4 || window.scrollY >= max - 4;
+    };
+    window.addEventListener('scroll', sync, { passive: true });
+    document.body.appendChild(nav);
+    sync();
+  }
+
+  /* الفوتر: العدادات صغيرة وآخر حاجة، وبعدها الحقوق */
+  function fixFooter() {
+    var footer = document.querySelector('footer, .footer, #footer');
+    if (!footer) return;
+    footer.classList.add('sami-footer');
+    var counters = Array.prototype.slice.call(footer.querySelectorAll(COUNTER_SEL));
+    if (!counters.length) return;
+    // كل عناصر العدّاد في صندوق واحد، آخر حاجة قبل الحقوق
+    var box = footer.querySelector('.sami-counters');
+    if (!box) {
+      box = document.createElement('div');
+      box.className = 'sami-counters';
+      footer.appendChild(box);
+    }
+    counters.forEach(function (el) {
+      if (el.closest('.sami-counters') === box && el.parentElement === box) return;
+      if (el.closest('.sami-counters') && el.closest('.sami-counters') !== box) return;
+      box.appendChild(el);
+    });
+    var copy = footer.querySelector('.sami-copy, .copyright, [class*="copyright"], [id*="copyright"]');
+    if (copy) { footer.appendChild(box); footer.appendChild(copy); }
+    else { footer.appendChild(box); }
+  }
+
+  ready(function () {
+    try { fixFooter(); } catch (e) {}
+    try { mountNav(); } catch (e) {}
+  });
+})();

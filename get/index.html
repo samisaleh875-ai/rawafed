@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نزّل حزمتك | روافد</title>
+<meta name="description" content="صفحة تحميل حزم متجر روافد: اكتب رقم طلبك ورقم الموبايل اللي كتبته في الطلب، وهتلاقي لينك التحميل بعد تأكيد التحويل.">
+<meta name="theme-color" content="#0f3d2e">
+<link rel="stylesheet" href="/assets/styles.css?v=20261223c">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://rawafed-dio.pages.dev/get/">
+<style>
+  .get-box{max-width:560px;margin:0 auto}
+  .get-box label{display:block;font-weight:700;margin:14px 0 6px}
+  .get-box input{width:100%;padding:12px 14px;font-size:17px;border:1px solid #cbd5cf;border-radius:12px;background:#fff}
+  .get-box input:focus{outline:2px solid #0f3d2e33}
+  .get-msg{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px;line-height:1.7}
+  .get-msg.ok{background:#e8f5ee;border:1px solid #b7e0c9}
+  .get-msg.wait{background:#fff8e6;border:1px solid #f0dca6}
+  .get-msg.err{background:#fdecec;border:1px solid #f3c2c2}
+  .get-dl{display:block;text-align:center;margin-top:14px;padding:16px;border-radius:14px;background:#0f3d2e;color:#fff;font-size:19px;font-weight:800;text-decoration:none}
+  .get-dl:hover{opacity:.92}
+  .get-help{margin-top:22px;font-size:15px;color:#42584f}
+  #getBtn{background:#0f3d2e;color:#fff;border:0;border-radius:14px;padding:16px;font-size:19px;font-weight:800;cursor:pointer;width:100%}
+  #getBtn:disabled{opacity:.6;cursor:default}
+</style>
+<link rel="stylesheet" href="/sami-ui.css?v=20261223c"><script src="/sami-theme-apply.js?v=mxxo0jgs"></script><link rel="stylesheet" href="/sami-color-icon.css?v=mxxo0jgs"><link rel="stylesheet" href="/sami-theme-adapter.css?v=mxxo0jgs"><script src="/sami-color-icon.js?v=mxxo0jgs" defer></script></head>
+<body><div class="sc-wrap"><button class="sc-btn" type="button" aria-label="تغيير الألوان"></button></div>
+<header class="site" id="accessibility-slot">
+  <a class="brand" href="/"> روافد</a>
+  <a class="menu-btn" href="/store/" style="text-decoration:none">المتجر</a>
+  <a class="menu-btn" href="/" style="text-decoration:none">رجوع</a>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="/">الرئيسية</a> ← <a href="/store/">المتجر</a> ← تحميل الحزمة</p>
+  <h1>نزّل حزمتك</h1>
+  <p class="lead">اكتب رقم طلبك ورقم الموبايل اللي كتبته في الطلب. لو التحويل اتأكد، هتلاقي زرار التحميل تحت.</p>
+
+  <form class="get-box" id="getForm" novalidate data-api="https://rawafed-store-api.samisaleh875.workers.dev/api/track">
+    <label for="oid">رقم الطلب</label>
+    <input id="oid" name="oid" type="text" dir="ltr" placeholder="RF-XXXX-XXXX" autocomplete="off" inputmode="text" required>
+
+    <label for="phone">رقم الموبايل اللي كتبته في الطلب</label>
+    <input id="phone" name="phone" type="tel" dir="ltr" placeholder="01xxxxxxxxx" autocomplete="off" inputmode="numeric" required>
+
+    <div class="gbtns" style="margin-top:18px"><button class="btn wide" type="submit" id="getBtn">هات لينك التحميل</button></div>
+    <div id="getOut" aria-live="polite"></div>
+  </form>
+
+  <p class="get-help">لو حوّلت ومش لاقي طلبك، أو الرقم مش متطابق، كلّمنا على واتساب <b dir="ltr">01015484014</b> وابعت رقم الطلب.</p>
+  <p class="get-help">محتاج تعرف رقم طلبك؟ موجود في صفحة التأكيد اللي ظهرت بعد ما بعتّ الطلب — الرقم اللي شكله <b dir="ltr">RF-XXXX-XXXX</b>.</p>
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="site-actions">
+      <a class="act" href="/d/99a1cfee1d6d/app.apk" download>⬇️ حمّل تطبيق روافد (APK)</a>
+      <button class="act" id="rfShare" type="button">🔗 شارك الصفحة</button>
+      <a class="act" href="/en/">English</a>
+    </div>
+    <p class="mylinks"><a href="/about">عن روافد</a> · <a href="/privacy">سياسة الخصوصية</a> · <a href="/terms">شروط الاستخدام</a> · <a href="/contact">تواصل معنا</a> · <a href="https://sami-apps.pages.dev" target="_blank" rel="noopener">تطبيقاتي</a> · <a href="https://rawabti.pages.dev/" target="_blank" rel="noopener">كل روابطي</a></p>
+    <p class="copy"><b>© ٢٠٢٦ سامي صالح — جميع الحقوق محفوظة</b></p>
+  </div>
+</footer>
+
+<script src="/assets/app.js?v=inbox-20261219" defer></script>
+<script defer src="/sami-a11y.js?v=2.2"></script>
+<script>
+(function(){
+  var form=document.getElementById("getForm"), out=document.getElementById("getOut"), btn=document.getElementById("getBtn");
+  var API=form.getAttribute("data-api")||"https://rawafed-store-api.samisaleh875.workers.dev/api/track";
+  function msg(cls, html){ out.innerHTML='<div class="get-msg '+cls+'">'+html+'</div>'; }
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var id=(document.getElementById("oid").value||"").trim().toUpperCase().replace(/\s+/g,"");
+    var phone=(document.getElementById("phone").value||"").replace(/[\s-]/g,"").trim();
+    out.innerHTML="";
+    if(!/^RF-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(id)){ msg("err","اكتب رقم الطلب بالشكل ده: <b dir=\"ltr\">RF-XXXX-XXXX</b> — نفس الرقم اللي ظهر لك بعد ما بعتّ الطلب."); return; }
+    if(!/^01[0-9]{9}$/.test(phone)){ msg("err","اكتب رقم الموبايل اللي كتبته في الطلب بالشكل ده: <b dir=\"ltr\">01xxxxxxxxx</b>."); return; }
+    btn.disabled=true; msg("wait","بندوّر على طلبك…");
+    fetch(API+"?no="+encodeURIComponent(id)+"&phone="+encodeURIComponent(phone),{cache:"no-store"})
+      .then(function(r){ return r.json().then(function(j){ return {s:r.status,j:j}; }); })
+      .then(function(res){
+        var j=res.j||{};
+        if(res.s===404 || j.ok===false){ msg("err","الرقمين دول مش متطابقين مع أي طلب عندنا. راجع رقم الطلب ورقم الموبايل اللي كتبتهم في الطلب — لازم يكونوا نفس اللي بعتّهم."); return; }
+        if(j.ok && j.link && (j.status==="paid" || j.status==="delivered")){
+          out.innerHTML='<div class="get-msg ok">التحويل اتأكد ✔ حزمتك جاهزة للتحميل.</div>'+
+            '<a class="get-dl" href="'+String(j.link).replace(/"/g,"%22")+'" rel="noopener">⬇️ نزّل حزمتك دلوقتي</a>'+
+            '<p class="get-help">اللينك خاص بطلبك، وشغال ٧ أيام أو ٥ تحميلات. حمّل الملفات واحتفظ بها.</p>';
+          return;
+        }
+        if(j.ok && j.status==="new"){ msg("wait","طلبك موجود — لسه بنراجع التحويل. المراجعة يدوية وعادةً في نفس اليوم. لو حوّلت قريب، استنى دقيقة وجرّب تاني. ولو استنيت كتير، كلّمنا على واتساب <b dir=\"ltr\">01015484014</b>."); return; }
+        if(j.ok){ msg("wait","طلبك متسجل، واللينك لسه بيتجهّز. جرّب تاني بعد شوية، أو كلّمنا على واتساب <b dir=\"ltr\">01015484014</b>."); return; }
+        msg("err","حصلت مشكلة مؤقتة. جرّب تاني بعد لحظات، أو كلّمنا على واتساب <b dir=\"ltr\">01015484014</b>.");
+      })
+      .catch(function(){ msg("err","مش قادرين نوصل للسيرفر دلوقتي. جرّب تاني، أو كلّمنا على واتساب <b dir=\"ltr\">01015484014</b>."); })
+      .then(function(){ btn.disabled=false; });
+  });
+})();
+</script>
+<script src="/sami-ui.js?v=20261223c" defer></script><script src="/sami-colors.js?v=21ec8183" defer></script></script></body>
+</html>

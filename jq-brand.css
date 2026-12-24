@@ -1,0 +1,36 @@
+/* ===== هوية «جنة القرءان» اللونية — متغيّرات موحّدة لكل المواقع =====
+   نسخة ١٣ ديسمبر ٢٠٢٦ — اللوحة الأساس اللي جنة القرءان بتعرضها فعلاً
+   (كريمي #f6f2e8 + فيروزي #0e7490 + ذهبي #8a6a3a).
+   استبدل ملف jq-brand.css الموجود على الموقع بالملف ده بالحرف، وأعد النشر.
+   ===== */
+:root{
+  --jq-bg1:#f6f2e8; --jq-bg2:#efe9dc;
+  --jq-card:#fffdf8; --jq-soft:#fbf7ee; --jq-line:#e2dccb;
+  --jq-ink:#1d2a24; --jq-muted:#5f6f67;
+  --jq-primary:#0e7490; --jq-primary2:#1595a8; --jq-primaryD:#0a4f5c;
+  --jq-gold:#8a6a3a; --jq-on:#ffffff;
+  --jq-teal:#0e7490; --jq-tealD:#0a4f5c;
+  /* الهيدر: تدرّج فيروزي بنص أبيض — آمن على كل المواقع اللي نص هيدرها أبيض.
+     لو حابب هيدر كريمي زي جنة القرءان بالحرف، خليه:
+     linear-gradient(180deg,#f6f2e8 0%,#f6f2e8 100%)  — بس ساعتها لازم تغيّر لون نص الهيدر
+     والعناصر اللي جوّه لـ#1d2a24 وإلا هتختفي. */
+  --jq-head:linear-gradient(165deg,#0a4f5c 0%,#0e7490 60%,#1595a8 130%);
+}
+::selection{background:#0e7490;color:#fff}
+:focus-visible{outline:3px solid var(--jq-gold);outline-offset:2px}
+
+/* ===== لوحة جنة القرءان ===== */
+:root:root{
+ --paper:#fffdf8; --cream:#f6f2e8; --ink:#1d2a24; --ink-soft:#5f6f67; --line:#e2dccb;
+ --gold:#8a6a3a; --gold-soft:#f6efdf; --gold-ink:#7a5c2e; --green:#0e7490; --green-mid:#0e7490;
+}
+body{background:#f6f2e8;color:#1d2a24}
+
+/* ===== SAMI-A11Y: حد أدنى لحجم الخط 16px (١٥ ديسمبر ٢٠٢٦) ===== */
+.hint,span.tag,a:not(.btn),figcaption,small,em,time,cite{font-size:max(16px,1em)!important}
+p,.srcnote,.crumbs{font-size:max(16px,1em)!important}
+
+button,.btn,.mini{font-size:max(16px,1em)!important}
+
+/* ===== تباين لينك «تخطَّ إلى المحتوى» (٢١ ديسمبر ٢٠٢٦): كان 1.66 على البني ===== */
+.skip{color:#fffdf8!important}

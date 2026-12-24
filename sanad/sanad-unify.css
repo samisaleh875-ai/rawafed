@@ -1,0 +1,54 @@
+/* سند — توحيد الهيدر: صف واحد جوّه عمود المحتوى، الاسم يمين، الأيقونات شمال، ☰ أقصى الشمال. */
+body{flex-wrap:nowrap!important}
+#sanadTools{display:none!important}
+.sami-nav,.st-tools,.si-fab,.si-bar{display:none!important}
+html .hdr{padding-top:0!important;position:relative;display:flex;align-items:center;gap:10px;max-width:1080px;margin:0 auto;padding-inline:0;min-width:0}
+html .hdr .row{flex:1 1 auto;height:auto!important;max-width:none!important;margin:0!important;padding:0!important;gap:10px;flex-wrap:nowrap!important;min-width:0;align-items:center}
+html .hdr .row>.grow{display:none!important}
+html .hdr .row>.logo{order:1;flex:0 0 auto}
+html .hdr .row>.brand{order:2;flex:0 1 auto;min-width:0}
+html .hdr .row>.brand b{white-space:nowrap}
+html .hdr .row>.navrow{order:3;flex:0 1 auto;min-width:0;justify-content:flex-end;flex-wrap:nowrap!important;overflow:hidden;padding:0!important;margin:0!important;max-width:none!important;gap:2px}
+html .hdr .row>.chip{display:none!important}
+html .hdr .row>.sami-headbar{order:5!important;flex:0 0 auto!important;margin:0!important;gap:4px}
+html .hdr .row>.sami-headbar a,html .hdr .row>.sami-headbar button{width:34px;height:34px;min-width:34px}
+html .hdr .row>.sanad-burger{order:6;flex:0 0 auto;width:38px;height:38px;min-width:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);color:#fff;cursor:pointer;padding:0}
+html .hdr .navrow a{font-size:14px;padding:6px 8px}
+/* تباين: أبيض و#E3B047 على التركواز */
+html .brand span{color:#fff!important;opacity:.88}
+html .stats .stat b{color:#E3B047!important}
+html .stats .stat span{color:#fff!important;opacity:.9}
+html .hero p.lead,html .hero .en,html .hero .sub{color:#fff!important;opacity:.9}
+@media (min-width:1024px){
+  html .hdr .row>.brand{flex:0 0 auto}
+  html .hdr .row>.brand>span{display:none!important}
+  html .hdr .navrow a{font-size:11px;padding:6px 3px;letter-spacing:0}
+  html .hdr .row>.sami-headbar a,html .hdr .row>.sami-headbar button{width:30px;height:30px;min-width:30px}
+  html .hdr .row>.sanad-burger{width:34px;height:34px;min-width:34px}
+}
+@media (max-width:1023px){
+  html .hdr .row>.sami-headbar{margin-right:auto!important;margin-left:0!important}
+  html .hdr .row>.navrow{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;background:#0a0714;border-top:1px solid rgba(255,255,255,.18);padding:8px 14px 12px!important;gap:2px;max-height:70vh;overflow:auto;z-index:70}
+  html .hdr .row>.navrow.open{display:flex}
+  html .hdr .navrow a{text-align:start;font-size:15px;padding:9px 6px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+@media (max-width:480px){
+  html .hdr .row{gap:8px}
+  html .hdr .row>.brand{flex:0 0 auto}
+  html .hdr .row>.brand>span{display:none!important}
+  html .hdr .row>.sami-headbar a,html .hdr .row>.sami-headbar button{width:30px;height:30px;min-width:30px}
+  html .hdr .row>.sanad-burger{width:34px;height:34px;min-width:34px}
+}
+
+/* ── جولة الأب ٠٦:٤٠: العنوان يدخل جوّه بنفس مسافة باقي العناصر + زرار «استكشف خدماتنا» مقروء ── */
+html .hero{padding-inline:14px}
+html .hdr .row{padding-inline:14px}
+html body .hero .btn.ghost{background:rgba(255,255,255,.12)!important;color:#fff!important;border-color:rgba(255,255,255,.62)!important}
+html body .hero .btn.ghost:hover,html body .hero .btn.ghost:focus{border-color:#E3B047!important;color:#E3B047!important}
+
+/* إصلاح تباين (٢٢ ديسمبر) — لون النص فقط */
+div.sami-copy .legal a{color:#564d35}
+div.shead p{color:#645f72}
+
+/* عدّاد التحميل اتشال مع عدّاد sami-stats (٢٢ ديسمبر) — رقم ميت أسوأ من مفيش رقم */
+#sanadDlCount,#sanadDlMeta{display:none!important}

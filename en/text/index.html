@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f7fb">
+<script>try{var t=localStorage.getItem("bs-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<title>Arabic Text Cleaner — join broken lines, fix punctuation | Bawsala</title>
+<meta name="description" content="A free browser tool that cleans Arabic text: joins broken PDF lines, strips diacritics and tatweel, unifies hamza forms, digits and punctuation. No signup, nothing uploaded.">
+<link rel="canonical" href="https://rawafed-dio.pages.dev/en/text/">
+<link rel="alternate" hreflang="ar" href="https://rawafed-dio.pages.dev/apps/"><link rel="alternate" hreflang="en" href="https://rawafed-dio.pages.dev/en/apps/"><link rel="alternate" hreflang="x-default" href="https://rawafed-dio.pages.dev/apps/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arabic Text Cleaner — join broken lines, fix punctuation | Bawsala">
+<meta property="og:description" content="A free browser tool that cleans Arabic text: joins broken PDF lines, strips diacritics and tatweel, unifies hamza forms, digits and punctuation. No signup, nothing uploaded.">
+<meta property="og:url" content="https://rawafed-dio.pages.dev/en/text/">
+<meta property="og:locale" content="en_US">
+
+<link rel="manifest" href="/site.webmanifest">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bawsala">
+<link href="/assets/fonts/cairo.css?v=3" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=55">
+<script src="/assets/app.js?v=10"></script>
+
+<style>
+.tool-wrap{max-width:1100px;margin:0 auto;padding:0 16px 40px}
+.tcol{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:860px){.tcol{grid-template-columns:1fr 1fr}}
+.tbox{border:1px solid #e3e6ef;border-radius:14px;background:#fff;padding:12px;display:flex;flex-direction:column;min-height:240px}
+[data-theme="dark"] .tbox{background:#171a21;border-color:#2a2f3a}
+.tbox label{font-weight:800;font-size:17px;margin-bottom:8px;display:block}
+.tbox textarea{flex:1;width:100%;min-height:210px;border:0;outline:0;resize:vertical;background:transparent;color:inherit;font-family:inherit;font-size:18px;line-height:1.9;font-weight:600}
+.tbtns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.tbtns button{border:0;border-radius:12px;padding:14px 22px;font-size:17px;font-weight:800;font-family:inherit;cursor:pointer}
+.b-main{background:#4b3bd8;color:#fff}
+.b-ghost{background:#eceafd;color:#3a2fb0}
+[data-theme="dark"] .b-ghost{background:#2a2740;color:#c9c4ff}
+.topts{display:grid;gap:10px;margin:6px 0 4px}
+.topt{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700}
+.topt input{width:22px;height:22px}
+.tmeta{display:flex;gap:18px;flex-wrap:wrap;font-size:15px;opacity:.8;margin-top:6px}
+.tnote{margin-top:16px;font-size:16px;line-height:1.8;background:#f2f0ff;border-radius:12px;padding:12px 14px}
+[data-theme="dark"] .tnote{background:#221f33}
+.tsay{font-weight:800;color:#2f8f4e;margin-top:8px;min-height:22px;font-size:16px}
+</style><link rel="stylesheet" href="/assets/footer-pill.css?v=1">
+
+<!-- seo-patch -->
+<meta property="og:site_name" content="بوصلة">
+<meta property="og:image" content="https://rawafed-dio.pages.dev/brand/bawsala-v1/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arabic Text Cleaner — join broken lines, fix punctuation | Bawsala">
+<meta name="twitter:description" content="A free browser tool that cleans Arabic text: joins broken PDF lines, strips diacritics and tatweel, unifies hamza forms, digits and punctuation. No signup, nothing uploaded.">
+<meta name="twitter:image" content="https://rawafed-dio.pages.dev/brand/bawsala-v1/og.jpg">
+<meta name="google-site-verification" content="frUmbP6bc0FECl_uMYOinpgCl_LzohXf8MRw045uj6A">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "بوصلة", "url": "https://rawafed-dio.pages.dev/", "inLanguage": "ar", "publisher": {"@type": "Organization", "name": "بوصلة", "url": "https://rawafed-dio.pages.dev/"}}</script>
+<link rel="icon" href="/brand/bawsala-v1/favicon.ico" sizes="16x16 32x32 48x48 64x64"><link rel="apple-touch-icon" href="/brand/bawsala-v1/apple-touch-icon.png"><link rel="stylesheet" href="/brand/bawsala-v1/header.css"><link rel="stylesheet" href="/assets/rf-chrome.css"></head>
+<body>
+
+<header class="rf-chrome" id="accessibility-slot">
+  <a class="brand" href="/"> روافد</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav"><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> القائمة</button>
+  <nav class="main-nav" id="mainNav" aria-label="أقسام الموقع">
+    <a href="/">الرئيسية</a>
+    <a href="/tools/">الأدوات</a>
+    <a href="/category/">التصنيفات</a>
+    <a href="/apps/">برامج</a>
+    <a href="/news/">أخبار التقنية</a>
+    <a href="/ai-tools/">ذكاء اصطناعي</a>
+    <a href="/compare/">قارن الأدوات</a>
+    <a href="/projects/">ابدأ مشروعك</a>
+  </nav>
+</header>
+<main id="main">
+<div class="hero"><div class="wrap">
+<h1>Arabic Text Cleaner</h1>
+<p>Joins broken PDF lines, strips diacritics and tatweel, unifies hamza forms, digits and punctuation — all inside your browser.</p>
+
+</div></div>
+<div class="tool-wrap">
+<div class="tcol">
+  <div class="tbox"><label for="tsrc">Original text</label><textarea id="tsrc" placeholder="Paste Arabic text with broken lines, diacritics or Arabic-Indic digits…"></textarea></div>
+  <div class="tbox"><label for="tout">Result</label><textarea id="tout"></textarea></div>
+</div>
+<div class="topts">
+  <label class="topt"><input type="checkbox" id="oJoin" checked>Join broken lines into paragraphs</label>
+  <label class="topt"><input type="checkbox" id="oTash">Remove diacritics (tashkeel)</label>
+  <label class="topt"><input type="checkbox" id="oHamza">Unify hamza forms (أ إ آ → ا)</label>
+  <label class="topt"><input type="checkbox" id="oDigits">Convert digits to Arabic-Indic (012)</label>
+</div>
+<div class="tbtns">
+  <button class="b-main" id="tclean" type="button">Clean</button>
+  <button class="b-ghost" id="tcopy" type="button">Copy</button>
+  <button class="b-ghost" id="tdl" type="button">Download txt</button>
+  <button class="b-ghost" id="tsample" type="button">Try a sample</button>
+  <button class="b-ghost" id="tclear" type="button">Clear</button>
+</div>
+<div class="tsay" id="tsay"></div>
+<div class="tmeta"><span>Words: <strong id="twords">0</strong></span><span>Characters: <strong id="tchars">0</strong></span></div>
+<div class="tnote">Everything runs inside your browser. The text is never sent to a server or stored.</div>
+<article class="body">
+<h2>What does it do?</h2>
+<p><ul><li>Joins lines broken by PDF or ebook copying back into paragraphs.</li><li>Removes Arabic diacritics, tatweel (ـ) and extra spaces.</li><li>Unifies hamza forms (أ إ آ → ا) when selected, plus brackets and quotes.</li><li>Converts between Arabic-Indic (0123) and Western (0123) digits in both directions.</li><li>Fixes Arabic punctuation spacing: no space before ، ؛ ؟ ! and one space after.</li><li>Drops extra blank lines and invisible characters (zero-width space).</li></ul></p>
+<h2>When do you need it?</h2>
+<p>When text copied from a PDF or Word arrives with every line broken, when a published article has messy spacing and punctuation, or when you are preparing Arabic text for search or translation and need unified digits and hamza forms.</p>
+<h2>How to use it</h2>
+<p>Paste the text in the first box, pick your options, press Clean, then Copy or Download txt. No signup and no upload.</p>
+<h2>Important limits</h2>
+<p>The tool does not add diacritics, translate, or fix spelling and grammar; it only fixes layout, spacing and punctuation. Review the result before publishing, especially with names and technical terms.</p>
+</article>
+</div>
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)};
+  var src=$('#tsrc'), out=$('#tout'), say=$('#tsay');
+  var HARAKAT=/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g;
+  var TATWEEL=/\u0640/g;
+  var ZW=/[\u200B-\u200F\u202A-\u202E\u2066-\u2069\uFEFF]/g;
+  var AR_D=/[\u0660-\u0669]/g, FA_D=/[\u06F0-\u06F9]/g;
+  var ENDP=/[.!?:؟…۔»"”')\]]$/;
+
+  function toLatin(s){
+    return s.replace(AR_D,function(c){return String.fromCharCode(c.charCodeAt(0)-0x0660+48)})
+            .replace(FA_D,function(c){return String.fromCharCode(c.charCodeAt(0)-0x06F0+48)});
+  }
+  function toArabicIndic(s){
+    return s.replace(/[0-9]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-48+0x0660)});
+  }
+  function joinLines(t){
+    var lines=t.split(/\r?\n/), buf=[], para=[];
+    function flushPara(){ if(para.length){ buf.push(para.join(' ')); para=[]; } }
+    for(var i=0;i<lines.length;i++){
+      var ln=lines[i].replace(/[ \t]+$/,'').replace(/^[ \t]+/,'');
+      if(!ln){ flushPara(); buf.push(''); continue; }
+      var isBullet=/^([-*•–—]|\d+[.)]|[0-9]+[.)])\s/.test(ln);
+      if(isBullet){ flushPara(); buf.push(ln); continue; }
+      para.push(ln);
+      if(ENDP.test(ln)) flushPara();
+    }
+    flushPara();
+    return buf.join('\n');
+  }
+  function fixPunct(t){
+    t=t.replace(/\s+([،؛؟!.,:])/g,'$1');
+    t=t.replace(/([،؛؟])(?=[^\s\n])/g,'$1 ');
+    t=t.replace(/([!؟])\1+/g,'$1');
+    t=t.replace(/[«»“”„]/g,'"').replace(/[‘’]/g,"'");
+    t=t.replace(/[（]/g,'(').replace(/[）]/g,')');
+    t=t.replace(/[ \t]{2,}/g,' ');
+    t=t.replace(/ *\n */g,'\n');
+    t=t.replace(/\n{3,}/g,'\n\n');
+    return t.replace(/^\s+|\s+$/g,'');
+  }
+  function clean(){
+    var t=src.value||'';
+    if(!t.trim()){ out.value=''; upd(); say.textContent=''; return; }
+    t=t.replace(ZW,'');
+    if($('#oJoin').checked) t=joinLines(t);
+    t=t.replace(TATWEEL,'');
+    if($('#oTash').checked) t=t.replace(HARAKAT,'');
+    if($('#oHamza').checked) t=t.replace(/[أإآ]/g,'ا');
+    if($('#oDigits').checked) t=toArabicIndic(toLatin(t)); else t=toLatin(t);
+    t=fixPunct(t);
+    out.value=t; upd(); say.textContent='';
+  }
+  function upd(){
+    var t=(out.value||src.value||'');
+    var w=t.trim()?t.trim().split(/\s+/).length:0;
+    $('#twords').textContent=w.toLocaleString(document.documentElement.lang==='ar'?'ar-EG':'en-US');
+    $('#tchars').textContent=(t.length).toLocaleString(document.documentElement.lang==='ar'?'ar-EG':'en-US');
+  }
+  function copy(){
+    if(!out.value){ return; }
+    var done=function(ok){ say.textContent=ok?say.dataset.ok:say.dataset.err; setTimeout(function(){say.textContent=''},2500); };
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(out.value).then(function(){done(true)},function(){done(false)}); }
+    else { try{ out.select(); document.execCommand('copy'); done(true);}catch(e){ done(false); } }
+  }
+  function dl(){
+    if(!out.value) return;
+    var b=new Blob([out.value],{type:'text/plain;charset=utf-8'});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(b); a.download='bawsala-text.txt'; document.body.appendChild(a); a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href); a.remove();},500);
+  }
+  var SAMPLE = document.documentElement.lang==='ar'
+    ? "الفكرة الأساسية إن النص العربي\nلما بيتنسخ من PDF بيطلع كل سطر\nمقطوع في نص الجملة، وده بيخلي\nالقراءة صعبة جدًا على أي حد.\n\nوكمان الأرقام بتطلع 2026 وأحيانًا\nبتتكتب 2026، والتشكيل بيربك.\n\nالمطلوب: فقرة واحدة نظيفة، ترقيم\nمظبوط ، ومسافات موحّدة !"
+    : "Arabic text copied from a PDF often\nbreaks in the middle of a sentence,\nwhich makes it hard to read.\n\nDigits appear as 2026 and sometimes\nas 2026, and diacritics add noise.\n\nGoal: one clean paragraph with\ncorrect punctuation , and spacing !";
+  $('#tclean').addEventListener('click',clean);
+  $('#tcopy').addEventListener('click',copy);
+  $('#tdl').addEventListener('click',dl);
+  $('#tsample').addEventListener('click',function(){src.value=SAMPLE;clean();});
+  $('#tclear').addEventListener('click',function(){src.value='';out.value='';upd();say.textContent='';});
+  ['#oJoin','#oTash','#oHamza','#oDigits'].forEach(function(s){$(s).addEventListener('change',clean)});
+  src.addEventListener('input',upd);
+  say.dataset.ok='Copied <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6.5L9.5 17 4 11.5"/></svg>'; say.dataset.err='Copy manually from the box';
+  window.BS_TEXT_CLEAN=clean;
+  upd();
+})();
+</script>
+</main>
+<footer class="rf-foot">
+  <div class="wrap">
+    <div class="site-actions">
+      <a class="act" href="/d/99a1cfee1d6d/app.apk" download>⬇️ حمّل تطبيق روافد (APK)</a>
+      <a class="act" href="/en/">English</a>
+    </div>
+    <p class="copy">روافد يبدأ بفكرة… وينمو بالثقة.</p>
+    <p class="mylinks"><a href="/about">عن روافد</a> · <a href="/privacy">سياسة الخصوصية</a> · <a href="/terms">شروط الاستخدام</a> · <a href="/contact">تواصل معنا</a> · <a href="https://sami-apps.pages.dev" target="_blank" rel="noopener">تطبيقاتي</a> · <a href="https://rawabti.pages.dev/" target="_blank" rel="noopener">كل روابطي</a></p>
+    <p class="copy"><b>© ٢٠٢٦ سامي صالح — جميع الحقوق محفوظة</b></p>
+  </div>
+</footer>
+<script src="/assets/counter.js?v=26" defer></script>
+<script src="/assets/navbtns.js?v=10" defer></script>
+<script defer src="/sami-a11y-3.js?v=3.0"></script>
+<script src="/sami-actions.js" defer></script>
+<script>(function(){var b=document.getElementById('menuBtn'),n=document.getElementById('mainNav');if(b&&n&&!b.__rf){b.__rf=1;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}})();</script><link rel="stylesheet" href="/sami-ui.css"><script src="/sami-ui.js" defer></script></body></html>
+

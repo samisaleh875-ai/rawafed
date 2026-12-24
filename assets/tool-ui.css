@@ -1,0 +1,38 @@
+/* ---- tool pages: keep the visitor inside the site ---- */
+.tmore{padding:6px 0 28px}
+.tmore h2{font-size:21px;font-weight:800;margin:0 0 4px;letter-spacing:-.2px}
+.tmore .tsub{color:var(--mut);font-size:14px;font-weight:700;margin:0 0 14px}
+.tmore .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.tcard{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s,border-color .18s;color:var(--ink)}
+.tcard:hover{transform:translateY(-2px);box-shadow:var(--shadow2);border-color:var(--line2);text-decoration:none}
+.tcard b{font-size:16.5px;font-weight:800;letter-spacing:-.2px}
+.tcard span{font-size:14px;color:var(--mut);line-height:1.6;font-weight:600}
+.tcard .badge{align-self:flex-start}
+.tcard .tgo{margin-top:auto;font-size:13.5px;font-weight:800;color:var(--brand)}
+.tall{display:inline-flex;align-items:center;gap:6px;min-height:46px;margin-top:14px;font-weight:800;font-size:15px;color:var(--brand);text-decoration:none;border-bottom:1px dotted currentColor}
+
+/* the free-alternatives list becomes scannable rows */
+article.body ul.trellist{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px}
+article.body ul.trellist li{margin:0}
+article.body ul.trellist a{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px;text-decoration:none;color:var(--ink);min-height:48px}
+article.body ul.trellist a:hover{border-color:var(--brand)}
+article.body ul.trellist b{font-weight:800;font-size:15.5px}
+article.body ul.trellist span{color:var(--mut);font-size:14px;font-weight:600}
+
+/* phones: the main action never scrolls away */
+.tbar{display:none}
+@media(max-width:640px){
+  .tbar{display:flex;gap:8px;position:fixed;inset-inline:0;bottom:0;z-index:80;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--card);background:var(--card);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .tbar{display:flex;gap:8px;position:fixed;inset-inline:0;bottom:0;z-index:80;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--card);background:color-mix(in srgb,var(--card) 96%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .tbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:12px;font-weight:800;font-size:15px;text-decoration:none;border:1px solid var(--line);background:var(--bg2);color:var(--ink)}
+  .tbar a.prim{flex:1 1 auto;background:var(--brand);border-color:var(--brand);color:#fff}
+  .tbar a.sec{flex:0 0 auto;padding:0 14px}
+  body{padding-bottom:78px}
+  .tmore .tgrid{grid-template-columns:1fr 1fr}
+  .tcard{padding:12px}
+  .tcard b{font-size:15px}
+  .tcard span{font-size:13px}
+}
+
+/* the site's own bottom bar carries the main action on tool pages */
+.mbar a.tvisit{font-size:12.5px;letter-spacing:0;white-space:nowrap}
