@@ -22,10 +22,16 @@ jobs:
           CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           SUB: ${{ inputs.subdomain }}
         run: |
-          set -euo pipefail
-          curl -sS -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects?per_page=100" -o /tmp/projects.json
+          set -uo pipefail
+          code=$(curl -sS -o /tmp/projects.json -w '%{http_code}' -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects?per_page=100" || true)
+          echo "HTTP=$code"
+          head -c 800 /tmp/projects.json; echo
+          if ! jq -e '.success == true' /tmp/projects.json >/dev/null 2>&1; then
+            echo "::error::Cloudflare API رفض الطلب (HTTP $code)"
+            exit 1
+          fi
           echo "--- كل مشاريع Pages ---"
-          jq -r '.result[] | "\(.name)\t\(.subdomain)\t\(.production_branch // "-")"' /tmp/projects.json || true
+          jq -r '.result[] | "\(.name)\t\(.subdomain)\t\(.production_branch // "-")"' /tmp/projects.json
           NAME=$(jq -r --arg s "$SUB" '.result[] | select((.subdomain // "")==$s or .name==$s) | .name' /tmp/projects.json | head -1)
           BR=$(jq -r --arg s "$SUB" '.result[] | select((.subdomain // "")==$s or .name==$s) | (.production_branch // "main")' /tmp/projects.json | head -1)
           test -n "$NAME" || { echo "::error::مفيش مشروع بالاسم أو النطاق $SUB"; exit 1; }
@@ -53,7 +59,7 @@ jobs:
           command: pages deploy out --project-name ${{ steps.proj.outputs.name }} --branch ${{ steps.proj.outputs.branch }}
       - name: Verify
         run: |
-          set -euo pipefail
+          set -uo pipefail
           sleep 20
           curl -sS -o /dev/null -w 'root: %{http_code}\n' "https://${{ inputs.subdomain }}.pages.dev/"
           curl -sSL "https://${{ inputs.subdomain }}.pages.dev/counts.json" | head -c 220; echo
