@@ -4,3 +4,6 @@
 /deploy.sh /404.html 404
 # صفحة غريبة (Physician Pipeline) اتشالت — ٢٣ ديسمبر ٢٠٢٦
 /get.html / 301
+# بوصلة بقت قسم جوه روافد — ٢٥ ديسمبر ٢٠٢٦
+/bawsala/* /rawafed/bawsala/:splat 301
+/rawafed/بوصلة/* /rawafed/bawsala/:splat 301
