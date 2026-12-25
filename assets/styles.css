@@ -101,7 +101,7 @@ nav.main-nav a:hover{background:rgba(255,255,255,.1)}
   color:#fffdf8;padding:34px 16px 30px;text-align:center;
 }
 .hero h1{font-size:1.85rem;line-height:1.35;margin:0 0 10px}
-.hero p{margin:0;font-size:1.1rem;color:#efe9dc}
+.hero p{margin:0;font-size:1.1rem;color:#fff}
 @media (min-width:760px){.hero h1{font-size:2.3rem}}
 
 .search{max-width:640px;margin:20px auto 0;display:flex;flex-direction:column;gap:10px}
