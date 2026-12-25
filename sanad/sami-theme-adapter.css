@@ -9,6 +9,8 @@ html[data-theme]{
   --t-ink:var(--sc-ink); --t-muted:var(--sc-muted); --t-line:var(--sc-line);
   --t-accent:var(--sc-accent); --t-accent2:var(--sc-accent);
   --bg:var(--sc-bg); --card:var(--sc-panel); --ink:var(--sc-ink); --muted:var(--sc-muted); --line:var(--sc-line);
+  /* أسماء سند الخاصة: --txt/--mut كانت أبيض ثابت فتفضل أبيض على الخلفية الفاتحة */
+  --txt:var(--sc-ink); --mut:var(--sc-muted);
 }
 html[data-theme] body{background:var(--sc-bg)!important;color:var(--sc-ink)!important}
 /* الهيدر: خلفية من السمات ونص بلون الحبر — بدل النص الكريمي اللي كان بيختفي على الفاتح */
