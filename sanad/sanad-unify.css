@@ -18,7 +18,7 @@ html .hdr .navrow a{font-size:14px;padding:6px 8px}
 html .brand span{color:#fff!important;opacity:.88}
 html .stats .stat b{color:#E3B047!important}
 html .stats .stat span{color:#fff!important;opacity:.9}
-html[data-jqt] .hero p.lead,html[data-jqt] .hero .en,html[data-jqt] .hero .sub{color:#fff!important;opacity:.9}
+.hero p.lead,.hero .en,.hero .sub{color:#0f2434!important;opacity:1!important}
 @media (min-width:1024px){
   html .hdr .row>.brand{flex:0 0 auto}
   html .hdr .row>.brand>span{display:none!important}
@@ -43,8 +43,8 @@ html[data-jqt] .hero p.lead,html[data-jqt] .hero .en,html[data-jqt] .hero .sub{c
 /* ── جولة الأب ٠٦:٤٠: العنوان يدخل جوّه بنفس مسافة باقي العناصر + زرار «استكشف خدماتنا» مقروء ── */
 html .hero{padding-inline:14px}
 html .hdr .row{padding-inline:14px}
-html[data-jqt] body .hero .btn.ghost{background:rgba(255,255,255,.12)!important;color:#fff!important;border-color:rgba(255,255,255,.62)!important}
-html[data-jqt] body .hero .btn.ghost:hover,html[data-jqt] body .hero .btn.ghost:focus{border-color:#E3B047!important;color:#E3B047!important}
+.hero .btn.ghost{background:#fff!important;color:#0f2434!important;border-color:#0f2434!important}
+.hero .btn.ghost:hover,.hero .btn.ghost:focus{border-color:#0f2434!important;color:#0f2434!important}
 
 /* إصلاح تباين (٢٢ ديسمبر) — لون النص فقط */
 div.sami-copy .legal a{color:#564d35}
