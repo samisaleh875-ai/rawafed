@@ -52,3 +52,38 @@ div.shead p{color:#645f72}
 
 /* عدّاد التحميل اتشال مع عدّاد sami-stats (٢٢ ديسمبر) — رقم ميت أسوأ من مفيش رقم */
 #sanadDlCount,#sanadDlMeta{display:none!important}
+
+/* ═══ ٢٥ ديسمبر ٢٠٢٦ — تباين: الصفحة بقت فاتحة (حزمة الألوان data-theme) والنص فضل بلون الوضع الليلي
+   (كريمي #F8F6FF · لافندر #A79FBE · ذهبي #F6DE9A) → كان بيقيس ١:١. الحل: نص غامق، والأرقام ذهبي غامق. */
+html[data-theme]:not([data-jqt]){
+  --txt:#0f2434; --ink:#0f2434; --mut:#334155; --muted:#334155; --ok:#14532d; --warn:#7a5c22;
+}
+html[data-theme]:not([data-jqt]) .chip,
+html[data-theme]:not([data-jqt]) .search,
+html[data-theme]:not([data-jqt]) .fld input,
+html[data-theme]:not([data-jqt]) .fld select,
+html[data-theme]:not([data-jqt]) .fld textarea,
+html[data-theme]:not([data-jqt]) #sanadNav button,
+html[data-theme]:not([data-jqt]) #sanadInstall,
+html[data-theme]:not([data-jqt]) .bun ul,
+html[data-theme]:not([data-jqt]) .wcard ul,
+html[data-theme]:not([data-jqt]) .ok .kv b{color:#0f2434!important}
+html[data-theme]:not([data-jqt]) .price,
+html[data-theme]:not([data-jqt]) .lbl,
+html[data-theme]:not([data-jqt]) .vf,
+html[data-theme]:not([data-jqt]) .badge,
+html[data-theme]:not([data-jqt]) .sum,
+html[data-theme]:not([data-jqt]) .ctxlink,
+html[data-theme]:not([data-jqt]) .note,
+html[data-theme]:not([data-jqt]) .note b,
+html[data-theme]:not([data-jqt]) [style*="var(--gold2)"]{color:#7a5c22!important}
+html[data-theme]:not([data-jqt]) [style*="var(--ok)"],
+html[data-theme]:not([data-jqt]) .ok h3{color:#14532d!important}
+html[data-theme]:not([data-jqt]) .fld span,
+html[data-theme]:not([data-jqt]) .step p,
+html[data-theme]:not([data-jqt]) .shead p,
+html[data-theme]:not([data-jqt]) .svc p,
+html[data-theme]:not([data-jqt]) .faq p{color:#334155!important}
+html[data-theme]:not([data-jqt]) .old{color:#6b7280!important}
+html[data-theme]:not([data-jqt]) .sami-fo .sami-apk,
+html[data-theme]:not([data-jqt]) a.sami-apk{background:#7a5c2e!important;color:#fffdf8!important}
