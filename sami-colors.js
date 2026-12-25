@@ -53,7 +53,11 @@
     + 'html[data-mode="dark"] body{background:var(--si-bg)!important;color:var(--si-ink)!important}'
     + 'html[data-mode="dark"] .card,html[data-mode="dark"] .box,html[data-mode="dark"] article,html[data-mode="dark"] section{background-color:var(--si-card)!important;border-color:var(--si-line)!important;color:var(--si-ink)!important}'
     + 'html[data-mode="dark"] input,html[data-mode="dark"] select,html[data-mode="dark"] textarea{background:#12161c!important;color:var(--si-ink)!important;border-color:var(--si-line)!important}'
-    + 'header.site .menu-btn{position:static!important;inset:auto!important;transform:none!important}'
+    + 'html[data-jqt] body>header.site .menu-btn,header.site .menu-btn{position:static!important;inset:auto!important;transform:none!important;order:99!important}'
+    + 'html[data-mode="dark"] :is(p,h1,h2,h3,h4,h5,h6,li,label,td,th,span,b,strong,small,em,i,figcaption,blockquote){color:var(--si-ink)!important}'
+    + 'html[data-mode="dark"] a:not(.btn){color:var(--t-accent2)!important}'
+    + 'html[data-mode="dark"] .btn,html[data-mode="dark"] button{color:#fff!important}'
+    + 'html[data-mode="dark"] .chip{color:var(--si-ink)!important;background:var(--si-card)!important}'
 
     + 'body>.si-bar,body>.saminav,body>.sami-nav,body>.samiui-nav,.si-bar,.saminav,.samiui-nav{display:none!important}'
     + 'sami-a11y{display:none!important}'
@@ -89,7 +93,8 @@
   var saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
   var st = document.createElement('style'); st.textContent = PALETTE + CSS;
-  (document.head || document.documentElement).appendChild(st);
+  /* آخر ورقة في المستند — عشان قواعدنا تكسب على أوراق الموقع اللي بتتحمّل بعدنا */
+  (document.body || document.head || document.documentElement).appendChild(st);
   /* ٢٥ ديسمبر ٢٠٢٦ — تحقق: أي لون محفوظ مش من باليتات الموقع يتمسح (كان بيقلب الصفحة لمتغيّرات مش موجودة) */
   if (saved && !VALID[saved]) { try { localStorage.removeItem(KEY); } catch (e) {} saved = null; }
   apply(saved || DEF);
