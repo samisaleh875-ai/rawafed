@@ -69,8 +69,8 @@ html[data-theme="paper"]{
   --sc-ink:#1c1c1a; --sc-muted:#575755; --sc-ok:#14633d; --sc-bad:#981f1c; --sc-accent:#2f5d69;
 }
 html[data-theme]{
-  --sc-surface: color-mix(in srgb, var(--sc-ink) 7%, transparent);
-  --sc-hair: color-mix(in srgb, var(--sc-ink) 20%, transparent);
+  --sc-surface:transparent;--sc-surface: color-mix(in srgb, var(--sc-ink) 7%, transparent);
+  --sc-hair:var(--sc-ink);--sc-hair: color-mix(in srgb, var(--sc-ink) 20%, transparent);
 }
 .sc-wrap{position:relative;display:inline-flex}
 .sc-btn{

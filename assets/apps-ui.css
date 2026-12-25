@@ -1,13 +1,13 @@
 /* ---- /apps/ : find a tool in one tap instead of scrolling 190 cards ---- */
 .abar{position:sticky;top:53px;z-index:45;background:var(--bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:8px 0 6px;margin-bottom:6px}
-.abar{position:sticky;top:53px;z-index:45;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:8px 0 6px;margin-bottom:6px}
+.abar{position:sticky;top:53px;z-index:45;background:var(--bg);background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:8px 0 6px;margin-bottom:6px}
 .abar .wrap{padding-top:0;padding-bottom:0}
 .asearch{position:relative;display:flex;align-items:center}
 .asearch .aic{position:absolute;inset-inline-start:14px;width:18px;height:18px;color:var(--mut);pointer-events:none}
 .asearch input{flex:1;min-height:48px;border:1.5px solid var(--line2);border-radius:14px;background:var(--card);color:var(--ink);font-family:inherit;font-weight:700;font-size:16px;padding:10px 44px;appearance:none}
 .asearch input::-webkit-search-cancel-button{display:none}
 .asearch input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brandsoft)}
-.asearch input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
+.asearch input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px transparent;box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
 .aclear{position:absolute;inset-inline-end:8px;width:34px;height:34px;border-radius:50%;border:0;background:var(--bg2);color:var(--mut);font-size:19px;line-height:1;cursor:pointer;display:grid;place-items:center}
 .aclear[hidden],.aempty[hidden],.card[hidden]{display:none!important}
 .aclear:hover{background:var(--brandsoft);color:var(--brand)}
