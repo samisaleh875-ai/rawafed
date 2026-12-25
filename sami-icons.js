@@ -133,7 +133,8 @@
     var st = btn('settings', 'الإعدادات', 'nb-extra si-settings-btn');
     st.addEventListener('click', function (e) { e.stopPropagation(); settings(st); });
     if (host) { /* الشريط موجود: نضيف عليه الألوان والإعدادات بس */
-      if (!host.querySelector('.si-theme-btn')) host.appendChild(th);
+      /* زرار الألوان بقى واحد بس في الهيدر (sami-header.js) — منع التكرار */
+      if (!host.querySelector('.si-theme-btn') && !document.querySelector('[data-sami-colors]')) host.appendChild(th);
       if (!host.querySelector('.si-settings-btn')) host.appendChild(st);
       return host;
     }
