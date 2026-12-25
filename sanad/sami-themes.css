@@ -22,8 +22,10 @@ html[data-jqt] .hero,html[data-jqt] .hero-wrap{background:linear-gradient(165deg
 html[data-jqt] .card,html[data-jqt] .box,html[data-jqt] .panel,html[data-jqt] article{
   background:var(--si-card)!important;border-color:var(--si-line)!important;color:var(--si-ink)!important}
 html[data-jqt] .btn,html[data-jqt] .button,html[data-jqt] .b,html[data-jqt] button.primary,html[data-jqt] .cta{
-  background:linear-gradient(180deg,var(--si-hd2),var(--si-hd1))!important;color:#fdf9ee!important;
+  background:linear-gradient(180deg,var(--t-accent2),var(--t-accent))!important;color:#fff!important;
   border-color:transparent!important}
+/* أمان التباين: أي زرار بخلفية فاتحة لازم نصه غامق (كان أبيض على أبيض = ١٫٠٣:١) */
+html[data-jqt] .btn.ghost,html[data-jqt] .btn.wide,html[data-jqt] .chip{color:var(--si-ink)!important}
 html[data-jqt] .btn.ghost,html[data-jqt] .chip{background:transparent!important;color:var(--si-ink)!important;border-color:var(--si-line)!important}
 html[data-jqt] a:not(header a):not(.btn):not(.button):not(.cta):not(.dl){color:var(--t-accent)!important}
 html[data-jqt] h1,html[data-jqt] h2,html[data-jqt] h3{color:var(--si-hd1)!important}

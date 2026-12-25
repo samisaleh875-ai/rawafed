@@ -1,12 +1,25 @@
-/* يطبّق السمة على <html data-theme> فورًا (قبل الرسم) */
+/* © سامي صالح — طبقة السمة الواحدة (قبل الرسم)
+   سمة واحدة على <html>: data-jqt للّون، وdata-mode للّيل/النهار.
+   مفتاحان فقط: sami.color و sami.mode. أي قيمة قديمة مش في القائمة بتترمي ويرجع الافتراضي. */
 (function () {
-  var KEY = 'sami:theme', OLD = 'sami.theme', DEF = 'sky';
-  function read() { try { return localStorage.getItem(KEY) || localStorage.getItem(OLD) || DEF; } catch (e) { return DEF; } }
-  function apply(t) { document.documentElement.setAttribute('data-theme', t || DEF); }
-  apply(read());
-  document.addEventListener('sami:theme', function (e) {
-    var t = e && e.detail && e.detail.theme; apply(t);
-    try { if (t) { localStorage.setItem(KEY, t); localStorage.removeItem(OLD); } } catch (err) {}
-  });
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { apply(read()); });
+  var CK = 'sami.color', MK = 'sami.mode', DEF = 'bronze';
+  var VALID = { bronze: 1, gold: 1, emerald: 1, sky: 1, sand: 1, olive: 1, rose: 1, amber: 1, turquoise: 1, violet: 1 };
+  function color() {
+    try {
+      var v = localStorage.getItem(CK);
+      if (v && !VALID[v]) { localStorage.removeItem(CK); return DEF; }
+      return v || DEF;
+    } catch (e) { return DEF; }
+  }
+  function mode() { try { return localStorage.getItem(MK) === 'dark' ? 'dark' : 'light'; } catch (e) { return 'light'; } }
+  function paint() {
+    var r = document.documentElement;
+    r.setAttribute('data-jqt', color());
+    r.setAttribute('data-mode', mode());
+    r.removeAttribute('data-theme');
+  }
+  paint();
+  document.addEventListener('sami:color', paint);
+  document.addEventListener('sami:mode', paint);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint);
 })();

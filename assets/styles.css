@@ -420,3 +420,10 @@ html,body{overflow-x:clip!important}
 /* أيقونة الموقع مش أيقونة زر: زر الألوان يبقى لوحة ألوان SVG مش صورة التطبيق */
 header button[aria-label="الألوان"], header button[title="الألوان"]{background-image:none!important}
 header button[aria-label="الألوان"]>*,header button[title="الألوان"]>*{opacity:1!important}
+
+/* ٢٦ ديسمبر ٢٠٢٦ — القائمة أيقونة هامبرجر على الطرف الشمال، والاسم في اليمين لوحده */
+header.site{display:flex!important;align-items:center;gap:10px}
+header.site .brand{margin-inline-end:auto}
+header.site .menu-btn{order:99!important;font-size:0!important;gap:0!important;min-width:44px!important;min-height:44px!important;width:44px!important;padding:0!important;order:99!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+header.site .menu-btn .bars{width:22px!important;height:16px!important;display:block!important}
+header.site .menu-btn .bars span{position:absolute!important;inset-inline:0!important;height:3px!important}

@@ -13,7 +13,7 @@ html[data-jqt] .hero,html[data-jqt] .hero-wrap{background:linear-gradient(165deg
 html[data-jqt] .card,html[data-jqt] .box,html[data-jqt] .panel,html[data-jqt] article{
   background:var(--si-card)!important;border-color:var(--si-line)!important;color:var(--si-ink)!important}
 html[data-jqt] .btn,html[data-jqt] .button,html[data-jqt] .b,html[data-jqt] button.primary,html[data-jqt] .cta{
-  background:linear-gradient(180deg,var(--si-hd2),var(--si-hd1))!important;color:#fdf9ee!important;
+  background:linear-gradient(180deg,var(--t-accent2),var(--t-accent))!important;color:#fff!important;
   border-color:transparent!important}
 html[data-jqt] .btn.ghost,html[data-jqt] .chip{background:transparent!important;color:var(--si-ink)!important;border-color:var(--si-line)!important}
 html[data-jqt] a:not(header a):not(.btn):not(.button){color:var(--t-accent)!important}
@@ -44,7 +44,7 @@ html[data-jqt] .hero,html[data-jqt] .hero-wrap{background:linear-gradient(165deg
 html[data-jqt] .card,html[data-jqt] .box,html[data-jqt] .panel,html[data-jqt] article{
   background:var(--si-card)!important;border-color:var(--si-line)!important;color:var(--si-ink)!important}
 html[data-jqt] .btn,html[data-jqt] .button,html[data-jqt] .b,html[data-jqt] button.primary,html[data-jqt] .cta{
-  background:linear-gradient(180deg,var(--si-hd2),var(--si-hd1))!important;color:#fdf9ee!important;
+  background:linear-gradient(180deg,var(--t-accent2),var(--t-accent))!important;color:#fff!important;
   border-color:transparent!important}
 html[data-jqt] .btn.ghost,html[data-jqt] .chip{background:transparent!important;color:var(--si-ink)!important;border-color:var(--si-line)!important}
 html[data-jqt] a:not(header a):not(.btn):not(.button):not(.cta):not(.dl){color:var(--t-accent)!important}
@@ -155,3 +155,15 @@ html[data-jqt] .hero *{text-shadow:0 1px 6px rgba(0,0,0,.75)!important}
 html[data-jqt="gold"] header,html[data-jqt="gold"] .site-header,html[data-jqt="gold"] .topbar,html[data-jqt="gold"] .navbar,html[data-jqt="gold"] #accessibility-slot,html[data-jqt="night"] header,html[data-jqt="night"] .site-header,html[data-jqt="night"] .topbar,html[data-jqt="night"] .navbar,html[data-jqt="night"] #accessibility-slot{color:#1b1408!important}
 html[data-jqt="gold"] header *,html[data-jqt="gold"] .site-header *,html[data-jqt="gold"] .topbar *,html[data-jqt="gold"] .navbar *,html[data-jqt="night"] header *,html[data-jqt="night"] .site-header *,html[data-jqt="night"] .topbar *,html[data-jqt="night"] .navbar *{color:#1b1408!important}
 html[data-jqt="gold"] header a,html[data-jqt="gold"] header button,html[data-jqt="gold"] .site-header a,html[data-jqt="night"] header a,html[data-jqt="night"] header button,html[data-jqt="night"] .site-header a{color:#1b1408!important}
+
+/* © سامي صالح — الوضع الليلي/النهاري منفصل تمامًا عن اللون (٢٦ ديسمبر ٢٠٢٦)
+   اللون بيتحكم في --t-accent / --si-hd* فقط. الوضع بيتحكم في الخلفية والنص والخطوط.
+   مفتاح مستقل: sami.mode — وسمة مستقلة: html[data-mode]. */
+html[data-mode="dark"]{color-scheme:dark;--si-bg:#0f1216;--si-bg2:#12161c;--si-card:#171d25;--si-line:#2b333e;--si-ink:#e9eef5;--si-muted:#a8b3c1;--si-soft:#1d242d;
+  --t-bg1:#0f1216;--t-bg2:#12161c;--t-card:#171d25;--t-line:#2b333e;--t-ink:#e9eef5;--t-muted:#a8b3c1;--t-soft:#1d242d}
+html[data-mode="dark"] body{background:var(--si-bg)!important;color:var(--si-ink)!important}
+html[data-mode="dark"] .card,html[data-mode="dark"] .box,html[data-mode="dark"] .panel,html[data-mode="dark"] article,html[data-mode="dark"] section{background-color:var(--si-card);border-color:var(--si-line);color:var(--si-ink)}
+html[data-mode="dark"] a{color:var(--t-accent2)}
+html[data-mode="dark"] header.site,html[data-mode="dark"] .site{background:linear-gradient(180deg,var(--si-hd1),var(--si-hd2))!important}
+html[data-mode="dark"] input,html[data-mode="dark"] select,html[data-mode="dark"] textarea{background:#12161c!important;color:var(--si-ink)!important;border-color:var(--si-line)!important}
+html[data-mode="dark"] .hero,html[data-mode="dark"] .sami-net,html[data-mode="dark"] footer{color:var(--si-ink)}
