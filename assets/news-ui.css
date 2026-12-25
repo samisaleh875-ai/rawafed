@@ -18,7 +18,7 @@
 .nsearch input{flex:1;min-height:48px;border:1.5px solid var(--line2);border-radius:14px;background:var(--card);color:var(--ink);font-family:inherit;font-weight:700;font-size:16px;padding:10px 44px;appearance:none}
 .nsearch input::-webkit-search-cancel-button{display:none}
 .nsearch input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brandsoft)}
-.nsearch input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
+.nsearch input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px transparent;box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent)}
 .nclear{position:absolute;inset-inline-end:8px;width:34px;height:34px;border-radius:50%;border:0;background:var(--bg2);color:var(--mut);font-size:19px;line-height:1;cursor:pointer;display:grid;place-items:center}
 .nclear:hover{background:var(--brandsoft);color:var(--brand)}
 .nclear[hidden],.nempty[hidden],.nact[hidden]{display:none!important}
@@ -31,7 +31,7 @@
 .nbar .chip.on b{opacity:.95}
 .ncount{margin:2px 2px 0;font-size:13px;font-weight:800;color:var(--mut)}
 .nbar{position:sticky;top:53px;z-index:45;background:var(--bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:6px 0 4px;margin-bottom:10px}
-.nbar{position:sticky;top:53px;z-index:45;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:6px 0 4px;margin-bottom:10px}
+.nbar{position:sticky;top:53px;z-index:45;background:var(--bg);background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:6px 0 4px;margin-bottom:10px}
 @media(max-width:640px){.nbar{padding:6px 0 2px;margin-bottom:8px}.nsearch input{min-height:46px}.nbar .chip{min-height:38px;padding:6px 14px;font-size:13.5px}}
 .nbar .wrap{padding-top:0;padding-bottom:0}
 
@@ -41,7 +41,7 @@
 .nbtn:hover{border-color:var(--brand);color:var(--brand)}
 .nbtn svg{width:17px;height:17px;flex:0 0 auto}
 .nbtn.on{background:var(--brandsoft);border-color:var(--brandsoft);color:var(--brand)}
-.nbtn.on{background:var(--brandsoft);border-color:color-mix(in srgb,var(--brand) 40%,transparent);color:var(--brand)}
+.nbtn.on{background:var(--brandsoft);border-color:var(--brand);border-color:color-mix(in srgb,var(--brand) 40%,transparent);color:var(--brand)}
 .card[hidden]{display:none!important}
 
 /* ---- empty state + toast ---- */
