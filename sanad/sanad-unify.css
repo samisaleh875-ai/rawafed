@@ -16,8 +16,8 @@ html .hdr .row>.sanad-burger{order:6;flex:0 0 auto;width:38px;height:38px;min-wi
 html .hdr .navrow a{font-size:14px;padding:6px 8px}
 /* تباين: أبيض و#E3B047 على التركواز */
 html .brand span{color:#fff!important;opacity:.88}
-html .stats .stat b{color:#E3B047!important}
-html .stats .stat span{color:#fff!important;opacity:.9}
+html .stats .stat b{color:#7a5c22!important}
+html .stats .stat span{color:#0f2434!important;opacity:1}
 .hero p.lead,.hero .en,.hero .sub{color:#0f2434!important;opacity:1!important}
 @media (min-width:1024px){
   html .hdr .row>.brand{flex:0 0 auto}
