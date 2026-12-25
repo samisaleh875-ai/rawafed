@@ -59,7 +59,7 @@
     } catch (e) {}
   }
   var FS = [1, 1.15, 1.3], fsi = 0;
-  try { var f0 = parseInt(localStorage.getItem('sami.font'), 10); if (f0 >= 0 && f0 < 3) fsi = f0; } catch (e) {}
+  try { var f0 = parseInt(localStorage.getItem('sami.font'), 10); if (f0 >= 0 && f0 < 3) fsi = f0; else if (localStorage.getItem('sami.font') !== null) localStorage.removeItem('sami.font'); } catch (e) {}
   function applyFont() {
     var z = FS[fsi];
     if (z === 1) document.body.style.zoom = ''; else document.body.style.zoom = String(z);
@@ -70,6 +70,9 @@
   try { saved = localStorage.getItem(KEY); } catch (e) {}
   var st = document.createElement('style'); st.textContent = PALETTE + CSS;
   (document.head || document.documentElement).appendChild(st);
+  /* ٢٥ ديسمبر ٢٠٢٦ — تحقق: أي لون محفوظ مش من باليتات الموقع يتمسح (كان بيقلب الصفحة لمتغيّرات مش موجودة) */
+  var VALID = {}; try { THEMES.forEach(function(t){ VALID[t.id] = 1; }); VALID['night'] = 1; } catch (e) {}
+  if (saved && !VALID[saved]) { try { localStorage.removeItem(KEY); } catch (e) {} saved = null; }
   if (saved) apply(saved);
 
   var panelEl = null;
