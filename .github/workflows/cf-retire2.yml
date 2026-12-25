@@ -1,0 +1,66 @@
+name: cf-retire-to-canonical
+# يحوّل عنوان *.pages.dev قديم إلى العنوان الحيّ (تشغيل يدوي فقط)
+on:
+  workflow_dispatch:
+    inputs:
+      subdomain:
+        description: 'pages.dev subdomain (e.g. miraj-7ng)'
+        required: true
+      target:
+        description: 'canonical URL'
+        required: true
+permissions:
+  contents: read
+jobs:
+  retire:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve Cloudflare Pages project
+        id: proj
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SUB: ${{ inputs.subdomain }}
+        run: |
+          set -uo pipefail
+          code=$(curl -sS -o /tmp/projects.json -w '%{http_code}' -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects?per_page=100" || true)
+          echo "HTTP=$code"
+          head -c 800 /tmp/projects.json; echo
+          if ! jq -e '.success == true' /tmp/projects.json >/dev/null 2>&1; then
+            echo "::error::Cloudflare API رفض الطلب (HTTP $code)"
+            exit 1
+          fi
+          echo "--- كل مشاريع Pages ---"
+          jq -r '.result[] | "\(.name)\t\(.subdomain)\t\(.production_branch // "-")"' /tmp/projects.json
+          NAME=$(jq -r --arg s "$SUB" '.result[] | select((.subdomain // "")==$s or .name==$s) | .name' /tmp/projects.json | head -1)
+          BR=$(jq -r --arg s "$SUB" '.result[] | select((.subdomain // "")==$s or .name==$s) | (.production_branch // "main")' /tmp/projects.json | head -1)
+          test -n "$NAME" || { echo "::error::مفيش مشروع بالاسم أو النطاق $SUB"; exit 1; }
+          echo "المشروع: $NAME | فرع الإنتاج: $BR"
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+          echo "branch=$BR" >> "$GITHUB_OUTPUT"
+      - name: Build redirect stub
+        env:
+          TARGET: ${{ inputs.target }}
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          printf '%s' 'PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9ImFyIiBkaXI9InJ0bCI+CjxoZWFkPgo8bWV0YSBjaGFyc2V0PSJ1dGYtOCI+CjxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsaW5pdGlhbC1zY2FsZT0xIj4KPHRpdGxlPtin2YTZhdmI2YLYuSDYp9mG2KrZgtmEINil2YTZiSDYudmG2YjYp9mGINis2K/ZitivPC90aXRsZT4KPGxpbmsgcmVsPSJjYW5vbmljYWwiIGhyZWY9Il9fVEFSR0VUX18iPgo8bWV0YSBuYW1lPSJyb2JvdHMiIGNvbnRlbnQ9Im5vaW5kZXgsZm9sbG93Ij4KPG1ldGEgaHR0cC1lcXVpdj0icmVmcmVzaCIgY29udGVudD0iMDsgdXJsPV9fVEFSR0VUX18iPgo8c2NyaXB0PgooZnVuY3Rpb24oKXsKICB2YXIgVE89Il9fVEFSR0VUX18iOwogIHRyeXtpZihuYXZpZ2F0b3Iuc2VydmljZVdvcmtlcil7bmF2aWdhdG9yLnNlcnZpY2VXb3JrZXIuZ2V0UmVnaXN0cmF0aW9ucygpLnRoZW4oZnVuY3Rpb24ocnMpe3JzLmZvckVhY2goZnVuY3Rpb24ocil7ci51bnJlZ2lzdGVyKCk7fSk7fSk7fX1jYXRjaChlKXt9CiAgdHJ5e2lmKHdpbmRvdy5jYWNoZXMpe2NhY2hlcy5rZXlzKCkudGhlbihmdW5jdGlvbihrcyl7a3MuZm9yRWFjaChmdW5jdGlvbihrKXtjYWNoZXMuZGVsZXRlKGspO30pO30pO319Y2F0Y2goZSl7fQogIHRyeXtsb2NhdGlvbi5yZXBsYWNlKFRPKTt9Y2F0Y2goZSl7fQp9KSgpOwo8L3NjcmlwdD4KPC9oZWFkPgo8Ym9keSBzdHlsZT0iZm9udC1mYW1pbHk6c3lzdGVtLXVpLFRhaG9tYSxzYW5zLXNlcmlmO3BhZGRpbmc6NDhweCAyMHB4O3RleHQtYWxpZ246Y2VudGVyO2xpbmUtaGVpZ2h0OjIiPgo8cCBzdHlsZT0iZm9udC1zaXplOjIwcHg7bWFyZ2luOjAgMCAxMnB4Ij7Yp9mE2YXZiNmC2Lkg2KfZhtiq2YLZhCDYpdmE2Ykg2LnZhtmI2KfZhiDYrNiv2YrYrzwvcD4KPHAgc3R5bGU9Im1hcmdpbjowIj48YSBocmVmPSJfX1RBUkdFVF9fIiBzdHlsZT0iZm9udC1zaXplOjE4cHgiPl9fVEFSR0VUX188L2E+PC9wPgo8L2JvZHk+CjwvaHRtbD4K' | base64 -d > out/index.html
+          printf '%s' 'c2VsZi5hZGRFdmVudExpc3RlbmVyKCdpbnN0YWxsJywgZnVuY3Rpb24gKCkgeyBzZWxmLnNraXBXYWl0aW5nKCk7IH0pOwpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoJ2FjdGl2YXRlJywgZnVuY3Rpb24gKGUpIHsKICBlLndhaXRVbnRpbCgoYXN5bmMgZnVuY3Rpb24gKCkgewogICAgdHJ5IHsgdmFyIGtzID0gYXdhaXQgY2FjaGVzLmtleXMoKTsgYXdhaXQgUHJvbWlzZS5hbGwoa3MubWFwKGZ1bmN0aW9uIChrKSB7IHJldHVybiBjYWNoZXMuZGVsZXRlKGspOyB9KSk7IH0gY2F0Y2ggKGVycikge30KICAgIHRyeSB7IGF3YWl0IHNlbGYucmVnaXN0cmF0aW9uLnVucmVnaXN0ZXIoKTsgfSBjYXRjaCAoZXJyKSB7fQogIH0pKCkpOwp9KTsK' | base64 -d > out/sw.js
+          printf '%s' 'L3N3LmpzCiAgQ2FjaGUtQ29udHJvbDogbm8tc3RvcmUsIG1heC1hZ2U9MAovCiAgQ2FjaGUtQ29udHJvbDogbm8tY2FjaGUKLyouaHRtbAogIENhY2hlLUNvbnRyb2w6IG5vLWNhY2hlCg==' | base64 -d > out/_headers
+          sed -i "s|__TARGET__|$TARGET|g" out/index.html
+          cp out/index.html out/404.html
+          echo "TARGET=$TARGET"
+          ls -l out
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy out --project-name ${{ steps.proj.outputs.name }} --branch ${{ steps.proj.outputs.branch }}
+      - name: Verify
+        run: |
+          set -uo pipefail
+          sleep 20
+          curl -sS -o /dev/null -w 'root: %{http_code}\n' "https://${{ inputs.subdomain }}.pages.dev/"
+          curl -sSL "https://${{ inputs.subdomain }}.pages.dev/counts.json" | head -c 220; echo
+          curl -sSL -o /dev/null -w 'withaq: %{http_code}\n' "https://${{ inputs.subdomain }}.pages.dev/withaq/"
