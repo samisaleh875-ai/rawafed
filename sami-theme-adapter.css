@@ -51,3 +51,14 @@ html[data-jqt="night"] body .go .ar,html[data-jqt="night"] body .go .en{
 /* نص البراند جوه الهيدر يتبع لون نص الهيدر (كان بياخد --si-ink فيبان غامق على التيل) */
 html[data-jqt] body header .brand b,html[data-jqt] body header .brand,html[data-jqt] body .brand b{
   color:var(--sc-header-ink)!important}
+
+/* روافد · night: أسطح الصفحة (هيرو · كارت آخر تحقق · أزرار) من اللوحة الغامقة */
+html[data-jqt="night"] body .hero,html[data-jqt="night"] body .hero-wrap{
+  background:#101a2b!important;background-image:none!important;color:#e9f0ea!important}
+html[data-jqt="night"] body .hero h1,html[data-jqt="night"] body .hero h2,html[data-jqt="night"] body .hero p,
+html[data-jqt="night"] body .hero span,html[data-jqt="night"] body .hero small{color:#e9f0ea!important}
+html[data-jqt="night"] body .notice{background:var(--si-card,#16202c)!important;color:var(--si-ink,#e8eef4)!important;border-color:var(--si-line,#26333f)!important}
+html[data-jqt="night"] body .notice *,html[data-jqt="night"] body .notice strong{color:var(--si-ink,#e8eef4)!important}
+html[data-jqt="night"] body .btn,html[data-jqt="night"] body .chip{
+  background:#1b2a3f!important;color:#e9f0ea!important;border-color:#2c3a52!important}
+html[data-jqt="night"] body .btn *,html[data-jqt="night"] body .chip *{color:#e9f0ea!important}
