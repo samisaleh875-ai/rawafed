@@ -62,3 +62,7 @@ html[data-jqt="night"] body .notice *,html[data-jqt="night"] body .notice strong
 html[data-jqt="night"] body .btn,html[data-jqt="night"] body .chip{
   background:#1b2a3f!important;color:#e9f0ea!important;border-color:#2c3a52!important}
 html[data-jqt="night"] body .btn *,html[data-jqt="night"] body .chip *{color:#e9f0ea!important}
+
+html[data-jqt="night"] body button.btn,html[data-jqt="night"] body .btn.btn,html[data-jqt="night"] body form .btn,
+html[data-jqt="night"] body .search .btn,html[data-jqt="night"] body input[type="submit"]{
+  background:#1b2a3f!important;background-image:none!important;color:#e9f0ea!important;border-color:#2c3a52!important}
