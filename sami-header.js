@@ -88,6 +88,7 @@
     if (old && old !== host) {
       if (old.classList && old.classList.contains('brand')) {
         old.insertBefore(b, old.firstChild);
+        (function () { var kids = old.childNodes; for (var i = kids.length - 1; i >= 0; i--) { var n = kids[i]; if (n.nodeType === 3 && n.textContent.trim()) old.removeChild(n); } })();
         var inner = old.querySelector('img');
         if (inner) inner.style.display = 'none';
         return b;
@@ -223,16 +224,14 @@
     // ٢) زر الألوان: أيقونة لوحة ألوان SVG حقيقية (كان بيحط أيقونة الموقع فبتطلع مربع غامق برمز غريب)
     var cb = h.querySelector('[data-sami-colors], #stdColors, #colorBtn');
     if (cb) {
-      if (!cb.querySelector('svg.sami-cb-svg')) {
+      if (!cb.querySelector('img.sami-cb-img')) {
         cb.innerHTML = '';
-        cb.insertAdjacentHTML('beforeend',
-          '<svg class="sami-cb-svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" ' +
-          'fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' +
-          '<path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.9 0-1.1-.8-1.7-.8-2.6 0-.8.6-1.5 1.5-1.5H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/>' +
-          '<circle cx="8.2" cy="10.2" r="1.15" fill="currentColor" stroke="none"/>' +
-          '<circle cx="12" cy="7.6" r="1.15" fill="currentColor" stroke="none"/>' +
-          '<circle cx="15.8" cy="10.2" r="1.15" fill="currentColor" stroke="none"/></svg>');
-        cb.setAttribute('aria-label', 'لون الموقع والوضع الليلي');
+        var cimg2 = document.createElement('img');
+        cimg2.className = 'sami-cb-img';
+        cimg2.src = ICON; cimg2.alt = '';
+        cimg2.setAttribute('style', 'display:block;width:24px;height:24px;border-radius:50%;object-fit:cover');
+        cb.appendChild(cimg2);
+        cb.setAttribute('aria-label', 'لون الموقع');
         cb.setAttribute('title', 'الألوان');
       }
     }
