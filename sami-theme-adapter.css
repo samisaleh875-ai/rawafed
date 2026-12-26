@@ -49,3 +49,9 @@ html[data-jqt="navy"] body .go .ar,html[data-jqt="navy"] body .go .en,
 html[data-jqt="charcoal"] body .go .ar,html[data-jqt="charcoal"] body .go .en,
 html[data-jqt="night"] body .go .ar,html[data-jqt="night"] body .go .en{
   color:var(--sc-ink)!important;background:transparent!important}
+
+/* روافد · night: هيدر الموقع تدرّج ذهبي فاتح، فكل نص جواه لازم يكون غامق */
+html[data-jqt="night"] header a,html[data-jqt="night"] header span,html[data-jqt="night"] header h1,
+html[data-jqt="night"] header p,html[data-jqt="night"] header .brand,html[data-jqt="night"] header .brand *{
+  color:#1b1a14!important}
+html[data-jqt="night"] header svg,html[data-jqt="night"] header svg *{stroke:#1b1a14!important}
