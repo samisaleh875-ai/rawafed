@@ -49,6 +49,9 @@
     + 'html[data-mode="dark"] header.site b,html[data-mode="dark"] header.site .brand{color:#fff!important}'
     + 'html[data-jqt] body a.skip{color:#fff!important;background:#000!important}'
     + 'html[data-jqt] body a.skip:focus{color:#000!important;background:#ffd54a!important}'
+    + 'header.site .main-nav{display:flex!important;flex-wrap:wrap!important;gap:6px 12px!important;font-size:14px!important;overflow:visible!important;max-width:calc(100% - 150px)!important;justify-content:flex-start!important}'
+    + 'header.site .main-nav a{white-space:nowrap!important;line-height:1.5!important}'
+    + 'header.site .brand{white-space:nowrap!important}'
     + 'html[data-mode="dark"]{color-scheme:dark;--si-bg:#0f1216;--si-bg2:#12161c;--si-card:#171d25;--si-line:#2b333e;--si-ink:#e9eef5;--si-muted:#a8b3c1;--si-soft:#1d242d;--t-bg1:#0f1216;--t-bg2:#12161c;--t-card:#171d25;--t-line:#2b333e;--t-ink:#e9eef5;--t-muted:#a8b3c1;--t-soft:#1d242d}'
     + 'html[data-mode="dark"] body{background:var(--si-bg)!important;color:var(--si-ink)!important}'
     + 'html[data-mode="dark"] .card,html[data-mode="dark"] .box,html[data-mode="dark"] article,html[data-mode="dark"] section{background-color:var(--si-card)!important;border-color:var(--si-line)!important;color:var(--si-ink)!important}'
@@ -93,6 +96,20 @@
   /* ٢٥ ديسمبر ٢٠٢٦ — تحقق: أي لون محفوظ مش من باليتات الموقع يتمسح (كان بيقلب الصفحة لمتغيّرات مش موجودة) */
   if (saved && !VALID[saved]) { try { localStorage.removeItem(KEY); } catch (e) {} saved = null; }
   apply(saved || DEF);
+
+  /* اسم الموقع: عنصر واحد ظاهر بس — الصفحات فيها أكتر من هيدر وبيطلع الاسم مرتين */
+  function oneBrand() {
+    var brands = [].slice.call(document.querySelectorAll('header .brand, header .sh-brand'));
+    if (!brands.length) return;
+    var shown = brands.filter(function (b) { return b.getBoundingClientRect().width > 0 && (b.textContent || '').trim(); });
+    var keep = shown[0] || brands[0];
+    brands.forEach(function (b) { if (b !== keep) b.style.display = 'none'; });
+    if (!(keep.textContent || '').trim()) {
+      var t = (me && me.getAttribute('data-name')) || 'روافد';
+      keep.textContent = t;
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', oneBrand); else oneBrand();
 
   var panelEl = null;
   function mount() {

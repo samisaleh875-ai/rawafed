@@ -239,30 +239,27 @@
   </div>
 </section>
 
-<section class="section" id="sites">
-  <h2>🌐 مواقع تانية تفيدك</h2>
-  <p class="lead">ثلاثة مواقع عربية بتكمّل اللي بتعمله هنا — كل واحد بيفتح لك خطوة بعد الخطوة اللي إنت فيها.</p>
-  <div class="grid">
-    <article class="card">
-      <span class="tag">شغل</span>
-      <h3>اشتغل من البيت</h3>
-      <p>محتاج مهارة تشتغل بيها؟ دليل مجاني من الصفر لحد أول عميل.</p>
-      <a class="src" href="/eshtaghal/" target="_blank" rel="noopener">افتح الموقع ←</a>
-    </article>
-    <article class="card">
-      <span class="tag">خدمة</span>
-      <h3>سند</h3>
-      <p>محتاج سيرة ذاتية أو بروفايل لينكدإن تقدم بيه؟ سند بيسلّم في ٢٤ ساعة بسعر معلن.</p>
-      <a class="src" href="https://samisaleh875-ai.github.io/sanad/" target="_blank" rel="noopener">افتح الموقع ←</a>
-    </article>
-    <article class="card">
-      <span class="tag">مشروع</span>
-      <h3>مشروعك</h3>
-      <p>مش عايز تشتغل عند حد؟ فكرة مشروع صغير بتكلفتها وأول خطواتها.</p>
-      <a class="src" href="/projects/" target="_blank" rel="noopener">افتح الموقع ←</a>
-    </article>
-  </div>
+<section class="section rf-open" id="sec-learn">
+  <h2>تعلّم — اشتغل من البيت</h2>
+  <iframe class="rf-frame" src="/eshtaghal/" loading="lazy" title="تعلّم — اشتغل من البيت" data-rf-frame></iframe>
+  <p class="rf-next"><a class="btn wide" href="#sec-serve">التالي ←</a></p>
 </section>
+<section class="section rf-open" id="sec-serve">
+  <h2>خدمة — سند للسيرة والبروفايل</h2>
+  <iframe class="rf-frame" src="/sanad/" loading="lazy" title="خدمة — سند للسيرة والبروفايل" data-rf-frame></iframe>
+  <p class="rf-next"><a class="btn wide" href="#sec-project">التالي ←</a></p>
+</section>
+<section class="section rf-open" id="sec-project">
+  <h2>مشروعك — أفكار جاهزة</h2>
+  <iframe class="rf-frame" src="/projects/" loading="lazy" title="مشروعك — أفكار جاهزة" data-rf-frame></iframe>
+  <p class="rf-next"><a class="btn wide" href="#sec-store">التالي ←</a></p>
+</section>
+<section class="section rf-open" id="sec-store">
+  <h2>المتجر الرقمي</h2>
+  <iframe class="rf-frame" src="/store/" loading="lazy" title="المتجر الرقمي" data-rf-frame></iframe>
+  <p class="rf-next"><a class="btn wide" href="#sec-contact">التالي ←</a></p>
+</section>
+
 
 <section class="section" id="store">
   <h2>🛍️ المتجر الرقمي</h2>
@@ -549,6 +546,18 @@ for(var i=0;i<e.length;i++){e[i].textContent=(e[i].getAttribute('data-lastcheck'
 <script src="/sami-colors.js?v=21ec8183" defer></script></script><div class="sami-cnt" id="samiCounts" dir="rtl" hidden style="text-align:center;margin:18px auto 24px;font:500 12.5px/1.7 system-ui,Tahoma,Arial;opacity:.8"></div>
 <script src="sami-counts.js?v=2" defer></script>
 <script src="/rawafed/fresh.js?v=20261225a" defer></script><script src="/sami-ui.js?v=20261223c" defer></script>
+<script>
+(function(){
+  var frames=[].slice.call(document.querySelectorAll('[data-rf-frame]'));
+  addEventListener('message',function(e){
+    var d=e.data||{}; if(d.rfHeight==null) return;
+    frames.forEach(function(f){ if(d.rfSrc && f.getAttribute('src')!==d.rfSrc) return; f.style.height=(+d.rfHeight+20)+'px'; });
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){ if(en.isIntersecting){ var f=en.target; if(!f.src) f.src=f.getAttribute('data-src')||f.src; io.unobserve(f);} });},{rootMargin:'600px'});
+  frames.forEach(function(f){ io.observe(f); });
+})();
+</script>
+<style>.rf-frame{width:100%;border:0;display:block;min-height:520px;background:transparent}</style>
 </body>
 </html> html>
 <html lang="ar" dir="rtl">
