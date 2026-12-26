@@ -72,3 +72,16 @@ html body .grid > .card:nth-child(4){animation-delay:.12s}
   html body .card{padding:15px;border-radius:14px}
   html body .grid{gap:12px}
 }
+
+/* الهيدر: صف واحد مرتّب — العناصر كلها على نفس خط الوسط (كانت كل أيقونة على ارتفاع مختلف) */
+html body header.site,html body header.top{
+  display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+  min-height:64px!important;padding-block:10px!important;gap:10px!important;
+}
+html body header.site > *,html body header.top > *{flex:0 0 auto;align-self:center!important}
+html body header.site .sh-tools{order:100!important}
+html body header.site .brand{order:2!important}
+html body header.site #menuBtn,html body header.site .menu-btn{order:3!important}
+@media(max-width:430px){
+  html body header.site,html body header.top{min-height:58px!important;padding-block:8px!important;gap:6px!important}
+}
