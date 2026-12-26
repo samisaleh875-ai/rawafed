@@ -71,3 +71,7 @@ html[data-jqt="night"] body .search .btn,html[data-jqt="night"] body input[type=
 html[data-jqt="night"] body button.btn.btn,html[data-jqt="night"] body button.btn{
   color:#1b1408!important}
 html[data-jqt="night"] body button.btn.btn *,html[data-jqt="night"] body button.btn *{color:#1b1408!important}
+
+/* زرار البحث عنده #id — قاعدة ID بتغلب أي كلاس، فالسلكتور لازم يشيل id */
+html[data-jqt="night"] body #searchBtn,html[data-jqt="night"] body #searchBtn *{
+  background:#1b2a3f!important;background-image:none!important;color:#e9f0ea!important;border-color:#2c3a52!important}
