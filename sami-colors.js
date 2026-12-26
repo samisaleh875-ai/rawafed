@@ -127,7 +127,7 @@
   function mount() {
     var panel = document.createElement('div');
     panel.className = 'sc-panel'; panel.hidden = true;
-    panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'لون الموقع');
+    panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'لوحة الألوان');
     var head = '<div class="sc-head"><img class="sc-face" alt="" style="display:block;width:72px;height:72px;border-radius:16px;flex:0 0 auto;object-fit:cover;border:1px solid #e2dccb"><div><b>' + name + '</b><small>اللون والوضع الليلي</small></div><button type="button" class="sc-x" aria-label="إغلاق" title="إغلاق">✕</button></div>';
     var dn = '<div class="sc-dn"><button type="button" data-dn="light">نهاري</button><button type="button" data-dn="night">ليلي</button></div>';
     var fs = '<div class="sc-fs"><button type="button" data-fs="0">حجم عادي</button><button type="button" data-fs="1">أكبر</button><button type="button" data-fs="2">الأكبر</button></div>';
