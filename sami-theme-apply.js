@@ -53,7 +53,7 @@
       slot.id = 'accessibility-slot';
       slot.className = 'a11y-slot';
     }
-    if (slot.parentElement !== host) host.appendChild(slot);
+    if (slot.parentElement !== host && !host.contains(slot) && !slot.contains(host)) host.appendChild(slot);
     if (!done) setTimeout(ensureScript, 400);
     return true;
   }
