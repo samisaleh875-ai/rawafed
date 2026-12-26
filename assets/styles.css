@@ -427,3 +427,5 @@ header.site .brand{margin-inline-end:auto}
 header.site .menu-btn{order:99!important;font-size:0!important;gap:0!important;min-width:44px!important;min-height:44px!important;width:44px!important;padding:0!important;order:99!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
 header.site .menu-btn .bars{width:22px!important;height:16px!important;display:block!important}
 header.site .menu-btn .bars span{position:absolute!important;inset-inline:0!important;height:3px!important}
+/* a11y: skip link must stay readable when focused (was 1.17:1) */
+a.skip:focus,a.skip:focus-visible{background:#fdf9ee!important;color:#2a2118!important}
