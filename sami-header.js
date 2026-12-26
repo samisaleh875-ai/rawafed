@@ -24,7 +24,11 @@
       var parts = ls.split(',');
       for (var i = 0; i < parts.length; i++) {
         var f = parts[i].split(':');
-        if (f.length >= 3 && f[0].trim() !== 'ar') { LANG = f[2].trim(); break; }
+        if (f.length >= 3 && f[0].trim() !== 'ar') {
+          var u = f[2].trim();
+          try { u = new URL(u.replace(/^\/+/, ''), document.baseURI).href; } catch (e) {}
+          LANG = u; break;
+        }
       }
     }
   })();
