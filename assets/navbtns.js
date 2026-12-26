@@ -37,6 +37,8 @@
       '<button type="button" class="nb nb-up" aria-label="' + t[2] + '" title="' + t[2] + '">' + I.up + '</button>' +
       '<button type="button" class="nb nb-down" aria-label="' + t[3] + '" title="' + t[3] + '">' + I.down + '</button>';
     function place() {
+      /* منظومة روافد: على الموبايل تنتقل الأزرار إلى قائمة التنقل */
+      if (window.__rfPlaceNav && window.innerWidth <= 900 && document.querySelector('.rf-nav')) { window.__rfPlaceNav(); return; }
       var bar = document.querySelector('.mbar');
       var barShown = bar && getComputedStyle(bar).display !== 'none';
       if (barShown) {
