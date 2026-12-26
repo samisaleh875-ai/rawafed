@@ -50,9 +50,8 @@ html[data-jqt="charcoal"] body .go .ar,html[data-jqt="charcoal"] body .go .en,
 html[data-jqt="night"] body .go .ar,html[data-jqt="night"] body .go .en{
   color:var(--sc-ink)!important;background:transparent!important}
 
-/* روافد · night: هيدر الموقع تدرّج ذهبي فاتح، فكل نص جواه لازم يكون غامق.
-   body في السلكتور عشان تغلب قواعد sami-colors المضمّنة (نفس الأولوية لكن متأخرة في الترتيب). */
-html[data-jqt="night"] body header a,html[data-jqt="night"] body header span,html[data-jqt="night"] body header h1,
-html[data-jqt="night"] body header p,html[data-jqt="night"] body header .brand,html[data-jqt="night"] body header .brand *{
-  color:#1b1a14!important}
-html[data-jqt="night"] body header svg,html[data-jqt="night"] body header svg *{stroke:#1b1a14!important}
+/* روافد · night: هيدر الموقع والهيرو بقوا غامقين (زي باقي السمة) — بدل التدرّج
+   الذهبي الفاتح اللي كان بيخلي النص الكريمي مش مقروء. النص الكريمي بيفضل زي ما هو. */
+html[data-jqt="night"] body header,html[data-jqt="night"] body header .barwrap,
+html[data-jqt="night"] body .hero,html[data-jqt="night"] body .hero-wrap{
+  background:linear-gradient(165deg,#0c1611,#16211c)!important;color:#e9f0ea!important}
