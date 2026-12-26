@@ -19,6 +19,8 @@ html[data-jqt="navy"],html[data-jqt="charcoal"],html[data-jqt="night"]{
   --sc-header:#0c1611; --sc-header-ink:#e9f0ea;
 }
 
+/* night: هيدر الموقع تدرّج ذهبي فاتح (--si-hd1 #D8C39A) → النص لازم يكون غامق */
+html[data-jqt="night"]{--sc-header:#D8C39A;--sc-header-ink:#1b1a14}
 html[data-jqt] body{background:var(--sc-bg)!important;color:var(--sc-ink)!important}
 
 /* الهيدر */
