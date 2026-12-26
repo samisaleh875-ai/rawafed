@@ -338,8 +338,10 @@
   try { swapColorBtn(); } catch (e) {}
   /* زر الألوان بيتزرع بعد تحميل الهيدر — نراقب لحد ما يظهر ونسيب المراقبة بعده */
   try {
+    var palT = null;
     var mo = new MutationObserver(function () {
-      try { if (swapColorBtn() > 0 && mo) mo.disconnect(); } catch (e) {}
+      if (palT) return;
+      palT = setTimeout(function () { palT = null; try { swapColorBtn(); } catch (e) {} }, 120);
     });
     if (document.body) mo.observe(document.body, { childList: true, subtree: true });
     else document.addEventListener('DOMContentLoaded', function () {
@@ -349,7 +351,7 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { run(); try { mountInline(); } catch (e) {} });
   else run();
   /* بعض المواقع بتبني شريط أدواتها بالجافاسكربت بعدنا — بنعيد المحاولة ونشيل شريطنا لو ظهر شريط الموقع */
-  [300, 900, 1800, 3000, 5000, 8000].forEach(function (t) {
+  [300, 900, 1800, 3000, 5000, 8000, 12000].forEach(function (t) {
     setTimeout(function () {
       try { upgrade(); } catch (e) {}
       try { a11yTrigger(); } catch (e) {}
