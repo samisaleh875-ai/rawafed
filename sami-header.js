@@ -18,17 +18,6 @@
   var NAME = at('data-name') || '';
   var LANG = at('data-lang');
   var INSTALL = at('data-install');
-  /* data-langs="ar:العربية:/,en:English:/en/" — بناخد أول لغة غير العربية */
-  (function () {
-    var ls = at('data-langs');
-    if (!LANG && ls) {
-      var parts = ls.split(',');
-      for (var i = 0; i < parts.length; i++) {
-        var f = parts[i].split(':');
-        if (f.length >= 3 && f[0].trim() !== 'ar') { LANG = f[2].trim(); break; }
-      }
-    }
-  })();
   var HIDE = at('data-hide');
   var MOUNT = at('data-mount');
   var INFO = { install: '', lang: '', colors: '', header: '' };
@@ -71,9 +60,7 @@
   var IC = {
     colors: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="9.6" r="1.25"/><circle cx="15" cy="9.6" r="1.25"/><circle cx="9.6" cy="15" r="1.25"/><circle cx="14.6" cy="15" r="1.25"/></svg>',
     lang: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg>',
-    install: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8 11l4 4 4-4"/><path d="M4.5 18.5h15"/></svg>',
-    sun: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>',
-    moon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2z"/></svg>'
+    install: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8 11l4 4 4-4"/><path d="M4.5 18.5h15"/></svg>'
   };
 
   function pickHeader() {
@@ -101,8 +88,6 @@
     if (old && old !== host) {
       if (old.classList && old.classList.contains('brand')) {
         old.insertBefore(b, old.firstChild);
-        /* الاسم ما يتكررش: نشيل أي نص سايب جوه .brand غير .sh-brand */
-        (function(){ var kids = old.childNodes; for (var i = kids.length - 1; i >= 0; i--) { var n = kids[i]; if (n.nodeType === 3 && n.textContent.trim()) old.removeChild(n); } })();
         var inner = old.querySelector('img');
         if (inner) inner.style.display = 'none';
         return b;
@@ -187,31 +172,6 @@
       INFO.install = deferredPrompt ? 'prompt-ready' : (INSTALL ? 'link' : 'manifest');
     } else { INFO.install = INSTALL === 'existing' ? 'existing' : 'no-manifest'; }
 
-    // ٤) الوضع الليلي/النهاري — زرار مستقل (مش جوه زرار الألوان)
-    (function () {
-      var modeBtn = document.createElement('button');
-      modeBtn.type = 'button'; modeBtn.id = 'shModeBtn';
-      function cur() { try { return localStorage.getItem('sami.mode') === 'dark' ? 'dark' : 'light'; } catch (e) { return 'light'; } }
-      function paintMode() {
-        var d = cur() === 'dark';
-        modeBtn.innerHTML = d ? IC.sun : IC.moon;
-        modeBtn.setAttribute('aria-label', d ? 'الوضع النهاري' : 'الوضع الليلي');
-        modeBtn.title = d ? 'نهاري' : 'ليلي';
-        modeBtn.setAttribute('aria-pressed', d ? 'true' : 'false');
-      }
-      modeBtn.addEventListener('click', function (e) {
-        e.stopPropagation();
-        var nv = cur() === 'dark' ? 'light' : 'dark';
-        try { localStorage.setItem('sami.mode', nv); } catch (err) {}
-        document.documentElement.setAttribute('data-mode', nv);
-        try { document.dispatchEvent(new CustomEvent('sami:mode')); } catch (err) {}
-        paintMode();
-      });
-      paintMode();
-      tools.appendChild(modeBtn);
-      INFO.mode = 'ok';
-    })();
-
     // ترتيب RTL: الألوان أقصى الشمال = آخر عنصر
     var order = [];
     for (var ci = tools.children.length - 1; ci >= 0; ci--) order.push(tools.children[ci]);
@@ -265,11 +225,14 @@
     if (cb) {
       if (!cb.querySelector('svg.sami-cb-svg')) {
         cb.innerHTML = '';
-        var cimg2 = document.createElement('img');
-        cimg2.src = ICON; cimg2.alt = '';
-        cimg2.setAttribute('style', 'display:block;width:24px;height:24px;border-radius:50%;object-fit:cover');
-        cb.appendChild(cimg2);
-        cb.setAttribute('aria-label', 'لون الموقع'); cb.title = 'الألوان';
+        cb.insertAdjacentHTML('beforeend',
+          '<svg class="sami-cb-svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" ' +
+          'fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' +
+          '<path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.9 0-1.1-.8-1.7-.8-2.6 0-.8.6-1.5 1.5-1.5H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/>' +
+          '<circle cx="8.2" cy="10.2" r="1.15" fill="currentColor" stroke="none"/>' +
+          '<circle cx="12" cy="7.6" r="1.15" fill="currentColor" stroke="none"/>' +
+          '<circle cx="15.8" cy="10.2" r="1.15" fill="currentColor" stroke="none"/></svg>');
+        cb.setAttribute('aria-label', 'لون الموقع والوضع الليلي');
         cb.setAttribute('title', 'الألوان');
       }
     }
