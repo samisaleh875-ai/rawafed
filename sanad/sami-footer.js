@@ -3,7 +3,7 @@
   var CFG = {
     site: (me && me.getAttribute('data-site')) || '',
     apk: (me && me.getAttribute('data-apk')) || '',
-    apkLabel: (me && me.getAttribute('data-apk-label')) || '⬇️ حمّل التطبيق (APK)',
+    apkLabel: (me && me.getAttribute('data-apk-label')) || ' حمّل التطبيق (APK)',
     counter: (me && me.getAttribute('data-counter')) || '',
     rawabeti: 'https://samisaleh875-ai.github.io/rawabti/'
   };

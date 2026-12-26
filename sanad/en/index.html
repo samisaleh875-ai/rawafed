@@ -313,7 +313,7 @@ function hero(){
 function why(){
   return '<section><div class="shead"><h2>'+esc(t('whyTitle'))+'</h2><p>'+esc(t('whySub'))+'</p></div>'+
    '<div class="sgrid" style="margin-top:12px">'+
-   [['✦','why1t','why1d'],['⚡','why2t','why2d'],['💎','why3t','why3d'],['✉','why4t','why4d']].map(function(w){
+   [['✦','why1t','why1d'],['⚡','why2t','why2d'],['','why3t','why3d'],['✉','why4t','why4d']].map(function(w){
      return '<div class="svc"><div class="top"><h3>'+esc(t(w[1]))+'</h3><span style="color:var(--gold2);font-size:18px">'+w[0]+'</span></div><p>'+esc(t(w[2]))+'</p></div>';}).join('')+
    '</div></section>';
 }

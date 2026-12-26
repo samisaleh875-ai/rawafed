@@ -206,11 +206,11 @@ function initShare(){
     sheet.innerHTML='<div class="sheetbox" role="dialog" aria-modal="true" aria-label="'+L.title+'">'+
       '<h3>'+L.title+'</h3><p class="shurl">'+cleanURL()+'</p>'+
       '<div class="shrow">'+
-      '<button type="button" class="shcopy">🔗 '+L.copy+'</button>'+
-      '<a class="wa" href="https://wa.me/?text='+ut+'" target="_blank" rel="noopener">💬 '+L.wa+'</a>'+
-      '<a class="tg" href="https://t.me/share/url?url='+u+'&text='+t+'" target="_blank" rel="noopener">✈️ '+L.tg+'</a>'+
-      '<a class="fb" href="https://www.facebook.com/sharer/sharer.php?u='+u+'" target="_blank" rel="noopener">📘 '+L.fb+'</a>'+
-      '<a class="xx" href="https://twitter.com/intent/tweet?url='+u+'&text='+t+'" target="_blank" rel="noopener">✖️ '+L.x+'</a>'+
+      '<button type="button" class="shcopy">'+L.copy+'</button>'+
+      '<a class="wa" href="https://wa.me/?text='+ut+'" target="_blank" rel="noopener">'+L.wa+'</a>'+
+      '<a class="tg" href="https://t.me/share/url?url='+u+'&text='+t+'" target="_blank" rel="noopener">✈ '+L.tg+'</a>'+
+      '<a class="fb" href="https://www.facebook.com/sharer/sharer.php?u='+u+'" target="_blank" rel="noopener">'+L.fb+'</a>'+
+      '<a class="xx" href="https://twitter.com/intent/tweet?url='+u+'&text='+t+'" target="_blank" rel="noopener">'+L.x+'</a>'+
       '</div><button type="button" class="shclose">'+L.close+'</button></div>';
     document.body.appendChild(sheet);
     sheet.addEventListener('click',function(e){if(e.target===sheet){sheet.classList.remove('on');}});
