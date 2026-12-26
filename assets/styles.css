@@ -484,3 +484,8 @@ header.site .menu-btn .bars{width:22px!important;height:16px!important;display:b
  linear-gradient(#fdf9ee,#fdf9ee) 0 0/22px 3px no-repeat,
  linear-gradient(#fdf9ee,#fdf9ee) 0 50%/22px 3px no-repeat,
  linear-gradient(#fdf9ee,#fdf9ee) 0 100%/22px 3px no-repeat!important}
+/* ٢٦ ديسمبر ٢٠٢٦ — على ٣٩٠ الأيقونات كانت بتطلع بره الشاشة ١٨px؛ قلّل الفراغ بس (الأهداف تفضل ٤٤px) */
+@media (max-width:430px){
+ header.site{gap:4px!important}
+ header.site .sh-tools{gap:2px!important}
+}
