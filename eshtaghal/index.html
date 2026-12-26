@@ -909,5 +909,37 @@ html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!import
 <script src="/sami-header.js?v=rawafed-2" data-name="روافد" data-site="rawafed" data-icon="/icon-192.png" data-apk="/d/99a1cfee1d6d/app.apk" data-bar="8,8" data-langs="ar:العربية:/,en:English:/en/" defer data-space></script><script defer src="sami-a11y-3.js?v=3.9"></script><script src="/eshtaghal/counter.js?v=5" defer></script>
 <script src="/sami-icons.js" defer></script>
 <script src="/sami-actions.js" defer></script>
-<script src="/sami-ui.js?v=21ec8183" defer></script><script src="/sami-colors.js?v=21ec8183" defer></script></script><link rel="stylesheet" href="/sami-colors.css?v=r1"></body>
+<script src="/sami-ui.js?v=21ec8183" defer></script><script src="/sami-colors.js?v=21ec8183" defer></script></script><link rel="stylesheet" href="/sami-colors.css?v=r1"><script>/* أرقام عربية في النص الظاهر — من غير لمس أي كود أو أسماء إنجليزية */
+(function(){
+var AR='٠١٢٣٤٥٦٧٨٩',D=/[0-9]/,SKIP={SCRIPT:1,STYLE:1,TEXTAREA:1,INPUT:1,CODE:1,PRE:1,OPTION:1};
+function cv(t){
+  return t.replace(/[0-9][0-9,.]*[0-9]|[0-9]/g,function(m,i){
+    var a=t.charAt(i-1), b=t.charAt(i+m.length);
+    if(/[A-Za-z]/.test(a)||/[A-Za-z]/.test(b)) return m;      /* C1 · 1080p · 4K · Lumen5 */
+    return m.replace(/[0-9]/g,function(c){return AR[+c]}).replace(/,/g,'٬');
+  });
+}
+function node(n){
+  var p=n.parentElement; if(!p||SKIP[p.tagName]) return;
+  var t=n.nodeValue; if(!t||!D.test(t)) return;
+  if(!/[\u0600-\u06FF]/.test(t)&&!/[$%٪]/.test(t)) return;    /* أسماء إنجليزية بحتة تتسيب */
+  var v=cv(t); if(v!==t) n.nodeValue=v;
+}
+function scan(root){
+  var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null,false),n;
+  while((n=w.nextNode())) node(n);
+}
+function start(){
+  scan(document.body);
+  new MutationObserver(function(ms){
+    ms.forEach(function(m){
+      if(m.type==='childList'){ [].forEach.call(m.addedNodes,function(x){ if(x.nodeType===3) node(x); else if(x.nodeType===1) scan(x); }); }
+      else if(m.type==='characterData'){ node(m.target); }
+    });
+  }).observe(document.body,{childList:true,subtree:true,characterData:true});
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start); else start();
+})();
+</script>
+</body>
 </html>
