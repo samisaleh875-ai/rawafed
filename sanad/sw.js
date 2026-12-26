@@ -1,6 +1,6 @@
 /* خدمة العمل دون اتصال — متجر سند */
-var CACHE = 'sanad-v16';
-var SHELL = ['./', 'offline', 'manifest.webmanifest', 'brand/sanad-v1/favicon.ico', 'brand/sanad-v1/apple-touch-icon.png', 'brand/sanad-v1/icon-192.png', 'brand/sanad-v1/icon-512.png', 'brand/sanad-v1/header.webp', 'brand/sanad-v1/header.css', 'brand/sanad-v1/og.jpg'];
+var CACHE = 'sanad-v17';
+var SHELL = ['./', '../offline', 'manifest.webmanifest', 'brand/sanad-v1/favicon.ico', 'brand/sanad-v1/apple-touch-icon.png', 'brand/sanad-v1/icon-192.png', 'brand/sanad-v1/icon-512.png', 'brand/sanad-v1/header.webp', 'brand/sanad-v1/header.css', 'brand/sanad-v1/og.jpg'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL).catch(function () {}); }).then(function () { return self.skipWaiting(); }));
 });
