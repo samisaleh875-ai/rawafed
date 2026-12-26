@@ -39,7 +39,7 @@
 <style>.search .btn{background:#fffdf8;color:#1d2a24;border:2px solid #fffdf8}.search .btn:hover{background:#f6f0e4;color:#1d2a24}</style>
 <link rel="stylesheet" href="/sami-themes.css?v=20261226e1">
 <link rel="stylesheet" href="/sami-icons.css">
-<script src="/sami-theme-apply.js?v=mxxo0jgs"></script><link rel="stylesheet" href="/sami-theme-adapter.css?v=20261226f1"><link rel="stylesheet" href="/sami-ui.css?v=20261223c">
+<script src="/sami-theme-apply.js?v=mxxo0jgs"></script><link rel="stylesheet" href="/sami-theme-adapter.css?v=20261226g1"><link rel="stylesheet" href="/sami-ui.css?v=20261223c">
 <style>.mbar,.mbar.on{display:none!important}</style>
 </head>
 <body><div class="sc-wrap"><button class="sc-btn" type="button" aria-label="تغيير الألوان"></button></div>
@@ -64,6 +64,28 @@
     <a href="index.html#contact">تواصل</a>
   </nav>
 </header>
+
+<section class="rf-secgrid" aria-label="أقسام روافد">
+  <a class="rf-sec" href="/rawafed/sanad/"><b>سند</b><span>خدمات رقمية جاهزة</span></a>
+  <a class="rf-sec" href="/rawafed/projects/"><b>مشروعك</b><span>٣٠ فكرة + حاسبة ربح</span></a>
+  <a class="rf-sec" href="/rawafed/eshtaghal/"><b>اشتغل من البيت</b><span>فرص شغل حقيقية</span></a>
+  <a class="rf-sec" href="/rawafed/store/"><b>المتجر</b><span>منتجات وأدوات</span></a>
+  <a class="rf-sec" href="/rawafed/index.html#library"><b>المكتبة</b><span>كتب ومراجع</span></a>
+  <a class="rf-sec" href="/rawafed/tools/"><b>الأدوات</b><span>أدوات تنجّز أسرع</span></a>
+</section>
+<style>
+.rf-secgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:14px 12px 4px;max-width:900px;margin:0 auto}
+@media(min-width:760px){.rf-secgrid{grid-template-columns:repeat(3,1fr)}}
+.rf-sec{display:flex;flex-direction:column;gap:4px;padding:16px 14px;border-radius:14px;text-decoration:none;
+ background:var(--si-card,#fffdf8);border:1px solid var(--si-line,#e2dccb);color:var(--si-ink,#1d2a24);
+ box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.rf-sec b{font-size:17px;font-weight:800;line-height:1.3;color:var(--si-ink,#1d2a24)}
+.rf-sec span{font-size:12.5px;color:var(--si-muted,#5f6f67);line-height:1.5}
+.rf-sec:active{transform:scale(.99)}
+html[data-mode="dark"][data-jqt] .rf-sec{background:var(--si-card);border-color:var(--si-line)}
+html[data-mode="dark"][data-jqt] .rf-sec b{color:var(--si-ink)}
+html[data-mode="dark"][data-jqt] .rf-sec span{color:var(--si-muted)}
+</style>
 
 <main id="main">
 <div class="hero">
