@@ -16,7 +16,7 @@ html[data-jqt="navy"],html[data-jqt="charcoal"],html[data-jqt="night"]{
   --sc-bg:var(--si-bg); --sc-panel:var(--si-card); --sc-panel2:var(--si-bg2);
   --sc-line:var(--si-line); --sc-ink:var(--si-ink); --sc-muted:var(--si-muted);
   --sc-accent:var(--t-accent);
-  --sc-header:var(--si-hd1); --sc-header-ink:#1b1408;
+  --sc-header:var(--si-hd1); --sc-header-ink:#e9f0ea;
 }
 
 html[data-jqt] body{background:var(--sc-bg)!important;color:var(--sc-ink)!important}
@@ -48,15 +48,6 @@ html[data-jqt="charcoal"] body .go .ar,html[data-jqt="charcoal"] body .go .en,
 html[data-jqt="night"] body .go .ar,html[data-jqt="night"] body .go .en{
   color:var(--sc-ink)!important;background:transparent!important}
 
-/* كارت «آخر تحقق» (.notice): في السمات الغامقة خلفيته ونصه من لوحة السمة */
-html[data-jqt="navy"] body .notice,html[data-jqt="charcoal"] body .notice,html[data-jqt="night"] body .notice{
-  background:var(--si-card)!important;color:var(--si-ink)!important;border-color:var(--si-line)!important}
-html[data-jqt="navy"] body .notice *,html[data-jqt="charcoal"] body .notice *,html[data-jqt="night"] body .notice *{
-  color:var(--si-ink)!important}
-
-/* night: نص الشريط الذهبي غامق — بأعلى أولوية تغلب قواعد .brand b المضمّنة */
-html[data-jqt="night"] body header.site .brand,html[data-jqt="night"] body header.site .brand b,
-html[data-jqt="night"] body header.site .brand span,html[data-jqt="night"] body header.site a,
-html[data-jqt="night"] body header.site span,html[data-jqt="night"] body header .brand b{
-  color:#1b1408!important}
-html[data-jqt="night"] body header.site svg,html[data-jqt="night"] body header.site svg *{stroke:#1b1408!important}
+/* نص البراند جوه الهيدر يتبع لون نص الهيدر (كان بياخد --si-ink فيبان غامق على التيل) */
+html[data-jqt] body header .brand b,html[data-jqt] body header .brand,html[data-jqt] body .brand b{
+  color:var(--sc-header-ink)!important}

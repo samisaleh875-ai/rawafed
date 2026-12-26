@@ -33,7 +33,7 @@ html[data-jqt="turquoise"]{--t-accent:#0f6f6a;--t-accent2:#15938c;--t-bg1:#eefaf
 html[data-jqt="navy"]{--t-accent:#3a6ea5;--t-accent2:#4f86c0;--t-bg1:#101a2b;--t-bg2:#16223a;--t-card:#16223a;--t-ink:#e6edf7;--t-muted:#9fb0c9;--t-line:#24334f;--t-soft:#16223a;--si-bg:#101a2b;--si-bg2:#16223a;--si-hd1:#3a6ea5;--si-hd2:#4271a1;--si-card:#16223a;--si-line:#24334f;--si-ink:#e6edf7;--si-muted:#9fb0c9;--si-soft:#16223a}
 html[data-jqt="violet"]{--t-accent:#5b3f9e;--t-accent2:#7a5fc0;--t-bg1:#f4f1fb;--t-bg2:#e9e2f7;--t-card:#ffffff;--t-ink:#221b33;--t-muted:#5a4f74;--t-line:#ddd3f0;--t-soft:#e9e2f7;--si-bg:#f4f1fb;--si-bg2:#e9e2f7;--si-hd1:#5b3f9e;--si-hd2:#785dbc;--si-card:#ffffff;--si-line:#ddd3f0;--si-ink:#221b33;--si-muted:#5a4f74;--si-soft:#e9e2f7}
 html[data-jqt="charcoal"]{--t-accent:#6b7a86;--t-accent2:#8b9aa6;--t-bg1:#1b1d20;--t-bg2:#23262a;--t-card:#23262a;--t-ink:#e9ecef;--t-muted:#a3adb6;--t-line:#343a40;--t-soft:#23262a;--si-bg:#1b1d20;--si-bg2:#23262a;--si-hd1:#62707b;--si-hd2:#646f78;--si-card:#23262a;--si-line:#343a40;--si-ink:#e9ecef;--si-muted:#a3adb6;--si-soft:#23262a}
-html[data-jqt="night"]{--t-accent:#D8C39A;--t-accent2:#C4AE86;--t-bg1:#0f1620;--t-bg2:#16202c;--t-card:#16202c;--t-ink:#e8eef4;--t-muted:#9fb0bf;--t-line:#26333f;--t-soft:#16202c;--si-bg:#0f1620;--si-bg2:#16202c;--si-hd1:#D8C39A;--si-hd2:#C4AE86;--si-card:#16202c;--si-line:#26333f;--si-ink:#e8eef4;--si-muted:#9fb0bf;--si-soft:#16202c}
+html[data-jqt="night"]{--t-accent:#D8C39A;--t-accent2:#C4AE86;--t-bg1:#0f1620;--t-bg2:#16202c;--t-card:#16202c;--t-ink:#e8eef4;--t-muted:#9fb0bf;--t-line:#26333f;--t-soft:#16202c;--si-bg:#0f1620;--si-bg2:#16202c;--si-hd1:#101a2b;--si-hd2:#16223a;--si-card:#16202c;--si-line:#26333f;--si-ink:#e8eef4;--si-muted:#9fb0bf;--si-soft:#16202c}
 html[data-jqt]{background:var(--si-bg)!important}
 html[data-jqt] body{background-color:var(--si-bg)!important;color:var(--si-ink)!important}
 html[data-jqt] body *{border-color:var(--si-line)}
@@ -152,9 +152,9 @@ html[data-jqt] .hero-media img,html[data-jqt] .hero > img{filter:brightness(.48)
 html[data-jqt] .hero h1,html[data-jqt] .hero h2,html[data-jqt] .hero p,html[data-jqt] .hero small,
 html[data-jqt] .hero *{text-shadow:0 1px 6px rgba(0,0,0,.75)!important}
 /* 20 Dec: gold/night headers are light now - dark ink for contrast */
-html[data-jqt="gold"] header,html[data-jqt="gold"] .site-header,html[data-jqt="gold"] .topbar,html[data-jqt="gold"] .navbar,html[data-jqt="gold"] #accessibility-slot,html[data-jqt="night"] header,html[data-jqt="night"] .site-header,html[data-jqt="night"] .topbar,html[data-jqt="night"] .navbar,html[data-jqt="night"] #accessibility-slot{color:#1b1408!important}
-html[data-jqt="gold"] header *,html[data-jqt="gold"] .site-header *,html[data-jqt="gold"] .topbar *,html[data-jqt="gold"] .navbar *,html[data-jqt="night"] header *,html[data-jqt="night"] .site-header *,html[data-jqt="night"] .topbar *,html[data-jqt="night"] .navbar *{color:#1b1408!important}
-html[data-jqt="gold"] header a,html[data-jqt="gold"] header button,html[data-jqt="gold"] .site-header a,html[data-jqt="night"] header a,html[data-jqt="night"] header button,html[data-jqt="night"] .site-header a{color:#1b1408!important}
+html[data-jqt="gold"] header,html[data-jqt="gold"] .site-header,html[data-jqt="gold"] .topbar,html[data-jqt="gold"] .navbar,html[data-jqt="gold"] #accessibility-slot,,{color:#1b1408!important}
+html[data-jqt="gold"] header *,html[data-jqt="gold"] .site-header *,html[data-jqt="gold"] .topbar *,html[data-jqt="gold"] .navbar *,{color:#1b1408!important}
+html[data-jqt="gold"] header a,html[data-jqt="gold"] header button,html[data-jqt="gold"] .site-header a,{color:#1b1408!important}
 
 /* © سامي صالح — الوضع الليلي/النهاري منفصل تمامًا عن اللون (٢٦ ديسمبر ٢٠٢٦)
    اللون بيتحكم في --t-accent / --si-hd* فقط. الوضع بيتحكم في الخلفية والنص والخطوط.
