@@ -32,7 +32,20 @@
 <link rel="stylesheet" href="jq-brand.css">
 <link rel="stylesheet" href="/sami-themes.css">
 <link rel="stylesheet" href="/sami-icons.css">
-<link rel="icon" href="/eshtaghal/brand/eshtaghal-v1/favicon.ico" sizes="16x16 32x32 48x48 64x64"><link rel="apple-touch-icon" href="/eshtaghal/brand/eshtaghal-v1/apple-touch-icon.png"><link rel="stylesheet" href="/eshtaghal/brand/eshtaghal-v1/header.css"><link rel="stylesheet" href="/sami-ui.css?v=21ec8183"><script src="/sami-theme-apply.js?v=mxxo0ri4"></script><link rel="stylesheet" href="/sami-color-icon.css?v=mxxo0ri4"><link rel="stylesheet" href="/sami-theme-adapter.css?v=mxxo0ri4"><script src="/sami-color-icon.js?v=mxxo0ri4" defer></script></head>
+<link rel="icon" href="/eshtaghal/brand/eshtaghal-v1/favicon.ico" sizes="16x16 32x32 48x48 64x64"><link rel="apple-touch-icon" href="/eshtaghal/brand/eshtaghal-v1/apple-touch-icon.png"><link rel="stylesheet" href="/eshtaghal/brand/eshtaghal-v1/header.css"><link rel="stylesheet" href="/sami-ui.css?v=21ec8183"><script src="/sami-theme-apply.js?v=mxxo0ri4"></script><link rel="stylesheet" href="/sami-color-icon.css?v=mxxo0ri4"><link rel="stylesheet" href="/sami-theme-adapter.css?v=mxxo0ri4"><script src="/sami-color-icon.js?v=mxxo0ri4" defer></script><style id="rf-header-css">
+header.site{position:sticky;top:0;z-index:20;background:linear-gradient(165deg,var(--si-hd1,#0a4f5c),var(--si-hd2,#12697a));color:#fffdf8;
+ display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:3px solid var(--t-accent,#8a5a30)}
+header.site .brand{display:inline-flex;align-items:center;gap:8px;color:#fffdf8!important;text-decoration:none;font-weight:800;font-size:1.2rem}
+header.site .menu-btn{background:#fffdf8;color:var(--si-hd1,#0a4f5c);border:0;border-radius:10px;min-width:52px;min-height:46px;font-weight:800;display:inline-flex;align-items:center;gap:8px;padding:0 12px;cursor:pointer}
+header.site .menu-btn .bars{display:inline-block;width:22px;height:16px;position:relative}
+header.site .menu-btn .bars span{position:absolute;right:0;left:0;height:3px;background:var(--si-hd1,#0a4f5c);border-radius:2px}
+header.site .menu-btn .bars span:nth-child(1){top:0}header.site .menu-btn .bars span:nth-child(2){top:6.5px}header.site .menu-btn .bars span:nth-child(3){top:13px}
+header.site nav.main-nav{display:none;position:absolute;top:100%;right:0;left:0;background:linear-gradient(165deg,var(--si-hd1,#0a4f5c),var(--si-hd2,#12697a));border-bottom:4px solid var(--t-accent,#8a5a30);padding:6px 10px 14px;max-height:70vh;overflow:auto}
+header.site nav.main-nav.open{display:block}
+header.site nav.main-nav a{display:block;color:#fffdf8!important;text-decoration:none;font-weight:700;font-size:1.05rem;padding:12px 10px;border-radius:10px;border-bottom:1px solid rgba(255,255,255,.18)}
+@media(min-width:900px){header.site .menu-btn{display:none}header.site nav.main-nav{display:flex;position:static;background:transparent;border:0;padding:0;gap:2px;max-height:none;overflow:visible}header.site nav.main-nav a{border:0;padding:8px 10px;font-size:.95rem}}
+</style>
+</head>
 <body>
 <header class="site" id="accessibility-slot">
   <a class="brand" href="/">روافد</a>
