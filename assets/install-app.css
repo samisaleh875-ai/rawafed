@@ -31,7 +31,7 @@
 .si-bar i{width:7px;height:7px;border-radius:50%;background:#c3c9d8}
 .si-bar i.on{background:var(--si);box-shadow:0 0 0 4px #d9d0f2}
 .si-menu{background:#fff;border-radius:8px;border:1px solid #dfe3ee;overflow:hidden;direction:ltr;font-family:system-ui,Segoe UI,Tahoma,sans-serif;font-size:12px}
-.si-menu span{display:block;padding:5px 9px;color:#6b7280;border-bottom:1px solid #f0f2f7}
+.si-menu span{display:block;padding:5px 9px;color:#4b5563;border-bottom:1px solid #f0f2f7}
 .si-menu span:last-child{border-bottom:0}
 .si-menu span.on{background:#efe9fb;color:#3f2a86;font-weight:700}
 .si-foot{font-size:14px;color:#6b6280;margin:10px 0 0;line-height:1.7}
