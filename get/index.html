@@ -62,8 +62,8 @@
 <footer class="site">
   <div class="wrap">
     <div class="site-actions">
-      <a class="act" href="/d/99a1cfee1d6d/app.apk" download>⬇️ حمّل تطبيق روافد (APK)</a>
-      <button class="act" id="rfShare" type="button">🔗 شارك الصفحة</button>
+      <a class="act" href="/d/99a1cfee1d6d/app.apk" download>حمّل تطبيق روافد (APK)</a>
+      <button class="act" id="rfShare" type="button">شارك الصفحة</button>
       <a class="act" href="/en/">English</a>
     </div>
     <p class="mylinks"><a href="/about">عن روافد</a> · <a href="/privacy">سياسة الخصوصية</a> · <a href="/terms">شروط الاستخدام</a> · <a href="/contact">تواصل معنا</a> · <a href="https://samisaleh875-ai.github.io/rawabti/" target="_blank" rel="noopener">كل روابطي</a></p>
@@ -92,8 +92,8 @@
         var j=res.j||{};
         if(res.s===404 || j.ok===false){ msg("err","الرقمين دول مش متطابقين مع أي طلب عندنا. راجع رقم الطلب ورقم الموبايل اللي كتبتهم في الطلب — لازم يكونوا نفس اللي بعتّهم."); return; }
         if(j.ok && j.link && (j.status==="paid" || j.status==="delivered")){
-          out.innerHTML='<div class="get-msg ok">التحويل اتأكد ✔ حزمتك جاهزة للتحميل.</div>'+
-            '<a class="get-dl" href="'+String(j.link).replace(/"/g,"%22")+'" rel="noopener">⬇️ نزّل حزمتك دلوقتي</a>'+
+          out.innerHTML='<div class="get-msg ok">التحويل اتأكد  حزمتك جاهزة للتحميل.</div>'+
+            '<a class="get-dl" href="'+String(j.link).replace(/"/g,"%22")+'" rel="noopener">نزّل حزمتك دلوقتي</a>'+
             '<p class="get-help">اللينك خاص بطلبك، وشغال ٧ أيام أو ٥ تحميلات. حمّل الملفات واحتفظ بها.</p>';
           return;
         }
