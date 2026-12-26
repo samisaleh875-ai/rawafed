@@ -143,3 +143,11 @@ html[data-mode="dark"][data-jqt] body .pill *,html[data-mode="dark"][data-jqt] b
 
 /* الفوتر: نص .copy كان كريمي على كريمي */
 footer .copy,footer .copy b,footer .copy strong{color:var(--si-muted)!important;opacity:1!important}
+
+/* الهيرو: كان بياخد لون التمييز (بني) من styles.css — نثبته على تدرّج الهيدر */
+html[data-jqt] body .hero,html[data-jqt] body .hero-wrap{
+  background-image:linear-gradient(165deg,var(--si-hd1),var(--si-hd2))!important;
+  background-color:var(--si-hd1)!important;color:#fdf9ee!important}
+html[data-mode="dark"][data-jqt] body .hero,html[data-mode="dark"][data-jqt] body .hero-wrap{
+  background-image:linear-gradient(165deg,var(--si-hd1),var(--si-hd2))!important;
+  background-color:var(--si-hd1)!important}
