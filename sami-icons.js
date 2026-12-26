@@ -47,6 +47,36 @@
       el.setAttribute('data-si-done', '1');
     }
   }
+  /* زر الألوان: دايرة + أربع نقط بالألوان الفعلية (٢٦ ديسمبر ٢٠٢٦ — موافقة سامي) */
+  var PAL = ['#8a5a30', '#b3893f', '#0b5a46', '#17607e'];
+  var PAL_POS = [[8.6, 8.6], [15.4, 8.6], [8.6, 15.4], [15.4, 15.4]];
+  function paletteSVG(sz) {
+    var dots = '', i;
+    for (i = 0; i < 4; i++) {
+      dots += '<circle cx="' + PAL_POS[i][0] + '" cy="' + PAL_POS[i][1] + '" r="1.85" fill="' + PAL[i] + '" stroke="none"/>';
+    }
+    return '<svg viewBox="0 0 24 24" width="' + sz + '" height="' + sz + '" aria-hidden="true" focusable="false" ' +
+      'style="width:' + sz + 'px;height:' + sz + 'px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round">' +
+      '<circle cx="12" cy="12" r="8.4"/>' + dots + '</svg>';
+  }
+
+  /* استبدال صورة البراند جوّه زر «لون الموقع» بأيقونة البالِت (البراند نفسه مايتلمسش) */
+  function swapColorBtn() {
+    var imgs = document.querySelectorAll('.sami-cb-img, button[aria-label="لون الموقع"] img, .sc-btn img');
+    for (var i = 0; i < imgs.length; i++) {
+      var img = imgs[i];
+      if (img.getAttribute('data-pal-swapped')) continue;
+      var r = img.getBoundingClientRect();
+      var sz = Math.round(r.width) || 24;
+      var tmp = document.createElement('span');
+      tmp.innerHTML = paletteSVG(sz);
+      var sv = tmp.firstChild;
+      sv.setAttribute('data-pal-swapped', '1');
+      sv.className = img.className;
+      img.parentNode.replaceChild(sv, img);
+    }
+  }
+
   function svg(name, extra) {
     if (name === 'a11y') return '<svg class="' + CSS + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
       '<circle cx="12" cy="5.9" r="2.2" fill="currentColor" stroke="none"/>' +
@@ -303,6 +333,7 @@
     if (!ROOT.getAttribute('data-jqt') && store().palette) ROOT.setAttribute('data-jqt', store().palette);
   }
   try { mountInline(); } catch (e) {}
+  try { swapColorBtn(); } catch (e) {}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { run(); try { mountInline(); } catch (e) {} });
   else run();
   /* بعض المواقع بتبني شريط أدواتها بالجافاسكربت بعدنا — بنعيد المحاولة ونشيل شريطنا لو ظهر شريط الموقع */
@@ -310,6 +341,7 @@
     setTimeout(function () {
       try { upgrade(); } catch (e) {}
       try { a11yTrigger(); } catch (e) {}
+      try { swapColorBtn(); } catch (e) {}
       try {
         var nav = document.querySelector('.saminav'), pill = document.querySelector('.kitpill');
         var target = nav || (vis(pill) ? pill : null);
@@ -322,5 +354,5 @@
       } catch (e) {}
     }, t);
   });
-  window.SamiIcons = { svg: svg, themeIcon: themeIcon, palettes: palettes, mount: run, setPalette: setPalette, mountInline: mountInline };
+  window.SamiIcons = { svg: svg, themeIcon: themeIcon, palettes: palettes, mount: run, setPalette: setPalette, mountInline: mountInline, palette: paletteSVG, swapColorBtn: swapColorBtn };
 })();
