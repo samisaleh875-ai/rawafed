@@ -473,3 +473,6 @@ a.skip:focus,a.skip:focus-visible{background:#fdf9ee!important;color:#2a2118!imp
   header.site{justify-content:flex-start!important}
   header.site .sh-tools{margin-inline-start:auto!important;order:100!important}
 }
+@media (min-width:900px) and (max-width:1099px){
+  header.site #menuBtn{display:inline-flex!important;visibility:visible!important}
+}
