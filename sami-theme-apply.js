@@ -24,17 +24,18 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint);
 })();
 
-/* لوحة الأدوات: زرار في صف أدوات الهيدر، واللوحة بتتركّب على السلوت —
-   مش عايمة ومش جوه أي عنصر فيه backdrop-filter. */
+/* لوحة الأدوات: زرار في صف أدوات الهيدر (sh-tools اللي بيبنيه sami-header.js)،
+   واللوحة بتتركّب على السلوت — مش عايمة ومش جوه أي عنصر فيه backdrop-filter.
+   الهيدر بيتبني بعد السكربت ده، فبنستنى ظهور الصف بدل ما نركّب على header فاضي. */
 (function () {
-  function mountA11y() {
-    var host = document.querySelector('header .tools') || document.querySelector('header .top-in') ||
-               document.querySelector('header') || document.querySelector('.topbar');
-    if (!host || document.getElementById('accessibility-slot')) return;
-    var slot = document.createElement('span');
-    slot.id = 'accessibility-slot';
-    slot.className = 'a11y-slot';
-    host.appendChild(slot);
+  function slotIn(host) {
+    var slot = document.getElementById('accessibility-slot');
+    if (!slot) {
+      slot = document.createElement('span');
+      slot.id = 'accessibility-slot';
+      slot.className = 'a11y-slot';
+    }
+    if (slot.parentElement !== host) host.appendChild(slot);
     if (document.querySelector('script[data-a11y]')) return;
     var s = document.createElement('script');
     s.src = '/rawafed/sami-a11y.js?v=20261226a11y';
@@ -43,6 +44,18 @@
     s.setAttribute('data-a11y', '1');
     document.body.appendChild(s);
   }
-  if (document.readyState !== 'loading') mountA11y();
-  else document.addEventListener('DOMContentLoaded', mountA11y);
+  function tryMount() {
+    var host = document.querySelector('.sh-tools') || document.querySelector('header .tools') ||
+               document.querySelector('header .top-in') || document.querySelector('header.site') ||
+               document.querySelector('header');
+    if (host) { slotIn(host); return true; }
+    return false;
+  }
+  if (!tryMount()) {
+    var n = 0;
+    var t = setInterval(function () {
+      n++;
+      if (tryMount() || n > 40) clearInterval(t);
+    }, 150);
+  }
 })();
