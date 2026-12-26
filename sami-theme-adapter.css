@@ -50,6 +50,12 @@ html[data-jqt="night"] body .go .ar,html[data-jqt="night"] body .go .en{
 
 /* روافد · night: هيدر الموقع والهيرو بقوا غامقين (زي باقي السمة) — بدل التدرّج
    الذهبي الفاتح اللي كان بيخلي النص الكريمي مش مقروء. النص الكريمي بيفضل زي ما هو. */
-html[data-jqt="night"] body header,html[data-jqt="night"] body header .barwrap,
+html[data-jqt="night"] body header,html[data-jqt="night"] body header.site,html[data-jqt="night"] body header .barwrap,
 html[data-jqt="night"] body .hero,html[data-jqt="night"] body .hero-wrap{
   background:linear-gradient(165deg,#0c1611,#16211c)!important;color:#e9f0ea!important}
+
+/* نص الهيدر في night: أعلى أولوية (header.site + body) عشان يغلب القواعد المضمّنة */
+html[data-jqt="night"] body header.site a,html[data-jqt="night"] body header.site span,
+html[data-jqt="night"] body header.site .brand,html[data-jqt="night"] body header.site .brand *,
+html[data-jqt="night"] body header.site button,html[data-jqt="night"] body header.site h1{
+  color:#e9f0ea!important}
