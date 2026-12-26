@@ -140,3 +140,6 @@ html[data-mode="dark"][data-jqt] body .tag,html[data-mode="dark"][data-jqt] body
   color:var(--si-ink)!important;border-color:var(--si-line)!important}
 html[data-mode="dark"][data-jqt] body button:not(.btn):not(.chip):not(.cta) *,
 html[data-mode="dark"][data-jqt] body .pill *,html[data-mode="dark"][data-jqt] body .tag *{color:var(--si-ink)!important}
+
+/* الفوتر: نص .copy كان كريمي على كريمي */
+footer .copy,footer .copy b,footer .copy strong{color:var(--si-muted)!important;opacity:1!important}
