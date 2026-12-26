@@ -327,11 +327,23 @@
     if (!b.getAttribute('title')) b.setAttribute('title', lab);
   }
 
+  /* ٢٦ ديسمبر ٢٠٢٦: زرار الألوان بقى واحد في الهيدر (sami-header.js).
+     سامي-أيكونز بيعمل زراره قبل ما زرار الهيدر يتولد، فالنسخة القديمة كانت بتفضل
+     في الصفحة كزرار تاني بنفس الاسم. بنشيلها أول ما نلاقي زرار الهيدر. */
+  function dropDupTheme() {
+    try {
+      if (!document.querySelector('[data-sami-colors]')) return;
+      var els = document.querySelectorAll('.si-theme-btn');
+      for (var i = 0; i < els.length; i++) { if (els[i].parentNode) els[i].parentNode.removeChild(els[i]); }
+    } catch (e) {}
+  }
+
   function run() {
     if (!document.body) return;
     try { upgrade(); } catch (e) {}
     try { a11yTrigger(); } catch (e) {}
     try { bar(); } catch (e) {}
+    dropDupTheme();
     if (!ROOT.getAttribute('data-jqt') && store().palette) ROOT.setAttribute('data-jqt', store().palette);
   }
   try { mountInline(); } catch (e) {}
@@ -360,6 +372,7 @@
         var nav = document.querySelector('.saminav'), pill = document.querySelector('.kitpill');
         var target = nav || (vis(pill) ? pill : null);
         if (!target) return;
+        dropDupTheme();
         var th = document.querySelector('.si-theme-btn'), st = document.querySelector('.si-settings-btn');
         if (th && !target.contains(th)) target.appendChild(th);
         if (st && !target.contains(st)) target.appendChild(st);
