@@ -6,7 +6,14 @@
   var me = document.currentScript;
   var KEY = 'sami.color';
   var site = (me && me.getAttribute('data-site')) || (location.hostname.split('.')[0] || '');
-  var icon = (me && me.getAttribute('data-icon')) || ('/brand/' + site + '-v1/header.webp');
+  /* ٢٦ ديسمبر ٢٠٢٦: المسار الصح مش من الهوستنايم (samisaleh875-ai) — من أول جزء في المسار */
+  var SEG = (location.pathname.split('/')[1] || '');
+  var ICON_ATTR = (me && me.getAttribute('data-icon')) || '';
+  var CAND = [];
+  if (ICON_ATTR) CAND.push(ICON_ATTR);
+  if (SEG) CAND.push('/' + SEG + '/brand/' + site + '-v1/header.webp', '/' + SEG + '/icon-192.png');
+  CAND.push('/brand/' + site + '-v1/header.webp', '/brand/jannat-v1/header.webp');
+  var icon = CAND[0];
   var name = (me && me.getAttribute('data-name')) || document.title || site;
   var MOUNT = (me && me.getAttribute('data-mount')) || '';
   var THEMES = [
@@ -107,7 +114,7 @@
     var panel = document.createElement('div');
     panel.className = 'sc-panel'; panel.hidden = true;
     panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'لون الموقع');
-    var head = '<div class="sc-head"><span class="sc-face" style="display:block;width:72px;height:72px;border-radius:16px;flex:0 0 auto;background-image:url(\'' + icon + '\');background-size:cover;background-position:center;border:1px solid #e2dccb"></span><div><b>' + name + '</b><small>اللون والوضع الليلي</small></div><button type="button" class="sc-x" aria-label="إغلاق" title="إغلاق">✕</button></div>';
+    var head = '<div class="sc-head"><img class="sc-face" alt="" style="display:block;width:72px;height:72px;border-radius:16px;flex:0 0 auto;object-fit:cover;border:1px solid #e2dccb"><div><b>' + name + '</b><small>اللون والوضع الليلي</small></div><button type="button" class="sc-x" aria-label="إغلاق" title="إغلاق">✕</button></div>';
     var dn = '<div class="sc-dn"><button type="button" data-dn="light">نهاري</button><button type="button" data-dn="night">ليلي</button></div>';
     var fs = '<div class="sc-fs"><button type="button" data-fs="0">حجم عادي</button><button type="button" data-fs="1">أكبر</button><button type="button" data-fs="2">الأكبر</button></div>';
     var grid = '<div class="sc-grid">';
@@ -116,6 +123,18 @@
     });
     grid += '</div>';
     panel.innerHTML = head + dn + fs + grid + '<button type="button" class="sc-reset">رجوع للأصل</button>';
+    /* الصورة: نجرب المسارات بالترتيب، ولو كلها فشلت المربع يتشال خالص (مش يبان فاضي) */
+    (function () {
+      var face = panel.querySelector('img.sc-face');
+      if (!face) return;
+      var ci = 0;
+      function next() {
+        if (ci >= CAND.length) { if (face.parentNode) face.parentNode.removeChild(face); return; }
+        face.src = CAND[ci++];
+      }
+      face.addEventListener('error', next);
+      next();
+    })();
 
     function cur() { return document.documentElement.getAttribute('data-jqt') || ''; }
     function sync() {
