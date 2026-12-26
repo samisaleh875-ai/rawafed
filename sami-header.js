@@ -257,7 +257,15 @@
         var img = document.createElement('img');
         img.src = ICON; img.className = 'sami-brand-ico'; img.width = 40; img.height = 40; img.alt = '';
         img.style.cssText = 'width:40px;height:40px;border-radius:10px;object-fit:cover;margin-inline-end:8px;display:inline-block;vertical-align:middle';
-        if (brand.parentNode) brand.parentNode.insertBefore(img, brand);
+        if (brand.parentNode) {
+          /* ٢٦ ديسمبر ٢٠٢٦: صورة البراند كانت شكلها زرار ومش بتعمل حاجة — بقت لينك للرئيسية */
+          var bl = document.createElement('a');
+          bl.href = '/';
+          bl.setAttribute('aria-label', 'الرئيسية');
+          bl.style.cssText = 'display:inline-flex;align-items:center;text-decoration:none;flex:0 0 auto';
+          bl.appendChild(img);
+          brand.parentNode.insertBefore(bl, brand);
+        }
       }
     }
     // ٢) زر الألوان: أيقونة لوحة ألوان SVG حقيقية (كان بيحط أيقونة الموقع فبتطلع مربع غامق برمز غريب)
