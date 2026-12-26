@@ -22,23 +22,6 @@
   }
   checkVersion();
 
-  /* ٣) الأرقام كلها من مصدر واحد */
-  function ar(n) { try { return Number(n || 0).toLocaleString('ar-EG'); } catch (e) { return String(n); } }
-  fetch(base + 'counts.json?v=' + Date.now(), { cache: 'no-store' })
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (c) {
-      if (!c) return;
-      var num = document.querySelector('.bc-num');
-      if (num && typeof c.visible === 'number') num.textContent = ar(c.visible);
-      var cells = document.querySelectorAll('.bc-grid b');
-      var vals = [c.arabic_visible, c.other_language_visible, c.works, c.categories];
-      for (var i = 0; i < cells.length && i < vals.length; i++) {
-        if (typeof vals[i] === 'number') cells[i].textContent = ar(vals[i]);
-      }
-      var w = document.querySelectorAll('[data-count="works"]');
-      for (var a = 0; a < w.length; a++) if (typeof c.works === 'number') w[a].textContent = ar(c.works);
-      var g = document.querySelectorAll('[data-count="categories"]');
-      for (var b2 = 0; b2 < g.length; b2++) if (typeof c.categories === 'number') g[b2].textContent = ar(c.categories);
-    })
-    .catch(function () {});
+  /* ٣) الأرقام اتشالت من روافد (٢٦ ديسمبر ٢٠٢٦): مفيش counts.json في المستودع،
+     والطلب كان بيرجّع ٤٠٤. ممنوع نعمل ملف بأرقام مخترعة — لو احتجنا أرقام، تتولد من مصدرها. */
 })();
