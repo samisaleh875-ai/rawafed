@@ -152,9 +152,9 @@ html[data-jqt] .hero-media img,html[data-jqt] .hero > img{filter:brightness(.48)
 html[data-jqt] .hero h1,html[data-jqt] .hero h2,html[data-jqt] .hero p,html[data-jqt] .hero small,
 html[data-jqt] .hero *{text-shadow:0 1px 6px rgba(0,0,0,.75)!important}
 /* 20 Dec: gold/night headers are light now - dark ink for contrast */
-html[data-jqt="gold"] header,html[data-jqt="gold"] .site-header,html[data-jqt="gold"] .topbar,html[data-jqt="gold"] .navbar,html[data-jqt="gold"] #accessibility-slot,{color:#1b1408!important}
-html[data-jqt="gold"] header *,html[data-jqt="gold"] .site-header *,html[data-jqt="gold"] .topbar *,html[data-jqt="gold"] .navbar *{color:#1b1408!important}
-html[data-jqt="gold"] header a,html[data-jqt="gold"] header button,html[data-jqt="gold"] .site-header a{color:#1b1408!important}
+html[data-jqt="gold"] header,html[data-jqt="gold"] .site-header,html[data-jqt="gold"] .topbar,html[data-jqt="gold"] .navbar,html[data-jqt="gold"] #accessibility-slot,html[data-jqt="night"] header,html[data-jqt="night"] .site-header,html[data-jqt="night"] .topbar,html[data-jqt="night"] .navbar,html[data-jqt="night"] #accessibility-slot{color:#1b1408!important}
+html[data-jqt="gold"] header *,html[data-jqt="gold"] .site-header *,html[data-jqt="gold"] .topbar *,html[data-jqt="gold"] .navbar *,html[data-jqt="night"] header *,html[data-jqt="night"] .site-header *,html[data-jqt="night"] .topbar *,html[data-jqt="night"] .navbar *{color:#1b1408!important}
+html[data-jqt="gold"] header a,html[data-jqt="gold"] header button,html[data-jqt="gold"] .site-header a,html[data-jqt="night"] header a,html[data-jqt="night"] header button,html[data-jqt="night"] .site-header a{color:#1b1408!important}
 
 /* © سامي صالح — الوضع الليلي/النهاري منفصل تمامًا عن اللون (٢٦ ديسمبر ٢٠٢٦)
    اللون بيتحكم في --t-accent / --si-hd* فقط. الوضع بيتحكم في الخلفية والنص والخطوط.
