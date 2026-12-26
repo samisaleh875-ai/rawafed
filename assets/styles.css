@@ -466,7 +466,7 @@ a.skip:focus,a.skip:focus-visible{background:#fdf9ee!important;color:#2a2118!imp
 
 /* ٢٦ ديسمبر ٢٠٢٦ — في الشريط المضغوط (٩٠٠–١٠٩٩) الأيقونات تروح الطرف الشمال، والاسم لوحده على اليمين */
 @media (min-width:900px) and (max-width:1099px){
-  header.site .sh-tools{margin-inline-start:auto!important;order:0!important}
+  header.site .sh-tools{margin-inline-start:auto!important;order:100!important}
   header.site .brand{margin-inline-end:0!important}
   header.site #menuBtn{margin-inline-start:auto!important}
 }
