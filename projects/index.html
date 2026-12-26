@@ -51,13 +51,27 @@ details.faq p{margin:0;padding:0 16px 16px;color:var(--ink-soft);line-height:1.9
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <header class="site" id="accessibility-slot">
-  <a class="brand" href="/"> روافد</a>
-  <a class="menu-btn" href="/store/" style="text-decoration:none">المتجر</a>
-  <a class="menu-btn" href="/#library" style="text-decoration:none">رجوع</a>
+  <a class="brand" href="/">روافد</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">
+    <span class="bars" aria-hidden="true"></span>
+    القائمة
+  </button>
+  <nav class="main-nav" id="mainNav" aria-label="أقسام الموقع">
+    <a href="/sanad/">سند</a>
+    <a href="/projects/" aria-current="page">مشروعك</a>
+    <a href="/eshtaghal/">اشتغل من البيت</a>
+    <a href="/tools/">الأدوات</a>
+    <a href="/store/">المتجر</a>
+    <a href="/#foras">فرص</a>
+    <a href="/#library">المكتبة</a>
+    <a href="/#services">خدمات</a>
+    <a href="/#soon">خططنا</a>
+    <a href="/#contact">تواصل</a>
+  </nav>
 </header>
 <main id="main">
 <div class="wrap">
-  <p class="crumbs"><a href="/">الرئيسية</a> ← ابدأ مشروعك</p>
+  <p class="crumbs"><a href="/">روافد</a> ← مشروعك</p>
   <h1>ابدأ مشروعك</h1>
   <p class="lead">٣٠ فكرة مشروع صغيرة بتكلفتها التقديرية، وحاسبة تعرف بيها ربحك قبل ما تصرف جنيه، وخطة أول ٣٠ يوم.</p>
 </div>
