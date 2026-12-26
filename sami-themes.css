@@ -171,3 +171,6 @@ html[data-mode="dark"] a{color:var(--t-accent2)}
 html[data-mode="dark"] header.site,html[data-mode="dark"] .site{background:linear-gradient(180deg,var(--si-hd1),var(--si-hd2))!important}
 html[data-mode="dark"] input,html[data-mode="dark"] select,html[data-mode="dark"] textarea{background:#12161c!important;color:var(--si-ink)!important;border-color:var(--si-line)!important}
 html[data-mode="dark"] .hero,html[data-mode="dark"] .sami-net,html[data-mode="dark"] footer{color:var(--si-ink)}
+/* لوحة الأدوات: العنصر بيتركّب في صف الهيدر — نرجّعه للمسار الطبيعي بلون يناسب هيدر روافد. */
+#accessibility-slot{display:inline-flex!important;align-items:center}
+#accessibility-slot sami-a11y{display:inline-flex!important;position:static!important;inset:auto!important;z-index:auto!important;color:#f3e3bb!important}

@@ -23,3 +23,26 @@
   document.addEventListener('sami:mode', paint);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint);
 })();
+
+/* لوحة الأدوات: زرار في صف أدوات الهيدر، واللوحة بتتركّب على السلوت —
+   مش عايمة ومش جوه أي عنصر فيه backdrop-filter. */
+(function () {
+  function mountA11y() {
+    var host = document.querySelector('header .tools') || document.querySelector('header .top-in') ||
+               document.querySelector('header') || document.querySelector('.topbar');
+    if (!host || document.getElementById('accessibility-slot')) return;
+    var slot = document.createElement('span');
+    slot.id = 'accessibility-slot';
+    slot.className = 'a11y-slot';
+    host.appendChild(slot);
+    if (document.querySelector('script[data-a11y]')) return;
+    var s = document.createElement('script');
+    s.src = '/rawafed/sami-a11y.js?v=20261226a11y';
+    s.defer = true;
+    s.setAttribute('data-mount', 'accessibility-slot');
+    s.setAttribute('data-a11y', '1');
+    document.body.appendChild(s);
+  }
+  if (document.readyState !== 'loading') mountA11y();
+  else document.addEventListener('DOMContentLoaded', mountA11y);
+})();
