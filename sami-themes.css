@@ -159,6 +159,10 @@ html[data-jqt="gold"] header a,html[data-jqt="gold"] header button,html[data-jqt
 /* © سامي صالح — الوضع الليلي/النهاري منفصل تمامًا عن اللون (٢٦ ديسمبر ٢٠٢٦)
    اللون بيتحكم في --t-accent / --si-hd* فقط. الوضع بيتحكم في الخلفية والنص والخطوط.
    مفتاح مستقل: sami.mode — وسمة مستقلة: html[data-mode]. */
+/* تباين النص في الوضع الغامق (مقيس ٢٦ ديسمبر ٢٠٢٦): #8a5a30 على #16202c = 2.81:1، و#5f6f67 = 3.42:1.
+   --t-accent-ink للروابط وحدها، لأن --t-accent/--t-accent2 بيستخدموا كخلفية تدرّج لأزرار .btn فمايتغيّروش.
+   --ink-soft للنص الثانوي (hint/verify/srcnote). :root هنا عشان تغلب :root:root في jq-brand.css. */
+html[data-mode="dark"]:root{--t-accent-ink:#e3b478;--ink-soft:#a9b7c4}
 html[data-mode="dark"]{color-scheme:dark;--si-bg:#0f1216;--si-bg2:#12161c;--si-card:#171d25;--si-line:#2b333e;--si-ink:#e9eef5;--si-muted:#a8b3c1;--si-soft:#1d242d;
   --t-bg1:#0f1216;--t-bg2:#12161c;--t-card:#171d25;--t-line:#2b333e;--t-ink:#e9eef5;--t-muted:#a8b3c1;--t-soft:#1d242d}
 html[data-mode="dark"] body{background:var(--si-bg)!important;color:var(--si-ink)!important}
