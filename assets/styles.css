@@ -429,3 +429,23 @@ header.site .menu-btn .bars{width:22px!important;height:16px!important;display:b
 header.site .menu-btn .bars span{position:absolute!important;inset-inline:0!important;height:3px!important}
 /* a11y: skip link must stay readable when focused (was 1.17:1) */
 a.skip:focus,a.skip:focus-visible{background:#fdf9ee!important;color:#2a2118!important}
+
+/* ===== ٢٦ ديسمبر ٢٠٢٦ — تنظيم واجهة الرئيسية (ترتيب وشكل، مش إعادة تصميم) ===== */
+/* ١) على الكمبيوتر الشريط بيبان كامل، فزر الهامبرجر كان زيادة على الطرف */
+@media (min-width:900px){
+  header.site .menu-btn{display:none!important}
+}
+/* ٢) الكارت عمود مرن: الوسم من فوق على الشمال، وزر الطلب بيتثبت على خط واحد من تحت */
+.card{display:flex;flex-direction:column}
+.card>.tag,.card .tag{align-self:flex-start}
+.card>.btn,.card .btn{margin-top:auto;align-self:flex-start}
+/* ٣) الأدوات: عمودين على الكمبيوتر بدل كارت بعرض الصفحة لكل أداة، وارتفاع موحّد في الصف */
+@media (min-width:980px){
+  #tools{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:stretch}
+  #tools>h2,#tools>.lead{grid-column:1/-1}
+  #tools .tool{margin:0}
+}
+/* ٤) خدمات روافد الأربعة: صفّين اتنين بدل ٣ + كارت لوحده في صف فاضي */
+@media (min-width:980px){
+  #services-main{grid-template-columns:repeat(2,1fr)}
+}

@@ -85,6 +85,7 @@
 .rf-sec b{font-size:14px;font-weight:700;line-height:1.35;color:var(--si-ink,#1d2a24)}
 .rf-sec span:not(.rf-ic){display:none}
 .rf-sec:active{transform:scale(.99)}
+@media (min-width:980px){.rf-secgrid{grid-template-columns:repeat(6,1fr);max-width:1080px}.rf-sec{min-height:76px}}
 html[data-mode="dark"][data-jqt] .rf-sec{background:var(--si-card);border-color:var(--si-line)}
 html[data-mode="dark"][data-jqt] .rf-sec b{color:var(--si-ink)}
 html[data-mode="dark"][data-jqt] .rf-sec span{color:var(--si-muted)}
@@ -299,14 +300,15 @@ html[data-mode="dark"][data-jqt] .rf-sec span{color:var(--si-muted)}
 <section class="section" id="services">
   <h2>خدمات روافد</h2>
   <p class="lead">السعر يتفق عليه قبل البدء، ومفيش أي دفع قبل ما تشوف الشغل.</p>
-  <div class="grid">
+  <div class="grid" id="services-main">
     <article class="card"><h3>كتابة المحتوى</h3><p>مقالات، وصف منتجات، نبذات تعريفية. Word + PDF + تعديل واحد. المدة: ٢-٤ أيام عمل.</p><button class="btn" type="button" data-order="كتابة المحتوى">اطلب الآن</button></article>
     <article class="card"><h3>إعداد السيرة الذاتية</h3><p>سيرة واضحة ومنظمة بالعربي أو الإنجليزي. المدة: ٢-٣ أيام.</p><button class="btn" type="button" data-order="إعداد السيرة الذاتية">اطلب الآن</button></article>
     <article class="card"><h3>مراجعة وتحرير النصوص</h3><p>تحسين الوضوح والتدقيق اللغوي. المدة: ١-٣ أيام.</p><button class="btn" type="button" data-order="مراجعة وتحرير">اطلب الآن</button></article>
     <article class="card"><h3>تصميم صفحة هبوط — جديد</h3><p>صفحة واحدة سريعة لعرض خدمتك أو منتجك.</p><button class="btn" type="button" data-order="تصميم صفحة هبوط">اطلب الآن</button></article>
-  
-<p class="lead" id="sanad-services" style="margin-top:26px"><b>خدمات سند</b> — ٢٤ خدمة بأسعار ثابتة، تسليم في المواعيد المكتوبة، والطلب يوصل على نفس البريد.</p>
-<article class="card"><h3>سيرة ذاتية احترافية CV</h3><p>ملف PDF + Word — سيرة ذاتية مرتبة وواضحة تعرض خبرتك ومهاراتك بشكل احترافي. <b>١٠٠ جنيه / $٥</b> · المدة: ٢٤ ساعة</p><button class="btn" type="button" data-order="سيرة ذاتية احترافية CV">اطلب الآن</button></article>
+  </div>
+  <p class="lead" id="sanad-services" style="margin-top:26px"><b>خدمات سند</b> — ٢٤ خدمة بأسعار ثابتة، تسليم في المواعيد المكتوبة، والطلب يوصل على نفس البريد.</p>
+  <div class="grid">
+    <article class="card"><h3>سيرة ذاتية احترافية CV</h3><p>ملف PDF + Word — سيرة ذاتية مرتبة وواضحة تعرض خبرتك ومهاراتك بشكل احترافي. <b>١٠٠ جنيه / $٥</b> · المدة: ٢٤ ساعة</p><button class="btn" type="button" data-order="سيرة ذاتية احترافية CV">اطلب الآن</button></article>
 <article class="card"><h3>سيرة ذاتية للخريجين الجدد</h3><p>سيرة ذاتية تبرز مشروعاتك وتدريبك ومهاراتك حتى بدون خبرة طويلة. <b>٨٠ جنيه / $٤</b> · المدة: ٢٤ ساعة</p><button class="btn" type="button" data-order="سيرة ذاتية للخريجين الجدد">اطلب الآن</button></article>
 <article class="card"><h3>بروفايل لينكدإن متكامل</h3><p>تحسين كامل لبروفايلك على لينكدإن بصياغة احترافية تبرز نقاط قوتك وتجذب الفرص. <b>٨٠ جنيه / $٤</b> · المدة: ٤٨ ساعة</p><button class="btn" type="button" data-order="بروفايل لينكدإن متكامل">اطلب الآن</button></article>
 <article class="card"><h3>خطاب تغطية Cover Letter</h3><p>خطاب تغطية مخصص للوظيفة التي تتقدّم عليها، بأسلوب مقنع وواضح. <b>٦٠ جنيه / $٣</b> · المدة: ٢٤ ساعة</p><button class="btn" type="button" data-order="خطاب تغطية Cover Letter">اطلب الآن</button></article>
@@ -540,7 +542,6 @@ html[data-mode="dark"][data-jqt] .rf-sec span{color:var(--si-muted)}
 
 <script src="assets/site-tools.js?v=13" defer></script>
 <script src="/sami-header.js?v=rawafed-8" data-name="روافد" data-site="rawafed" data-icon="/icon-192.png" data-apk="/d/99a1cfee1d6d/app.apk" data-bar="8,8" data-langs="ar:العربية:/,en:English:/en/" defer data-space></script>
-<script defer src="sami-a11y.js?v=4.0" data-mount="a11y-slot"></script>
 <script src="/sami-icons.js" defer></script>
 <script>(function(){var e=document.querySelectorAll('[data-lastcheck]');if(!e.length)return;
 fetch('/last-check.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
