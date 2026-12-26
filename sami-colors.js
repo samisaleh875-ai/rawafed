@@ -113,13 +113,16 @@
   /* ٢٦ ديسمبر ٢٠٢٦ — اللوحة تتوسّط الشاشة دايمًا، مكانها مش بيتحسب من الزرار */
   function centerPanel() {
     var p = panelEl; if (!p) return;
-    p.style.setProperty('left', '50%', 'important');
-    p.style.setProperty('right', 'auto', 'important');
-    p.style.setProperty('inset-inline-end', 'auto', 'important');
-    p.style.setProperty('top', '50%', 'important');
-    p.style.setProperty('transform', 'translate(-50%,-50%)', 'important');
+    /* ٢٦ ديسمبر ٢٠٢٦ — توسيط حقيقي: inset:0 + margin:auto، فمفيش تعارض بين left وright في RTL */
+    if (p.parentNode !== document.body) { try { document.body.appendChild(p); } catch (e) {} }
+    p.style.setProperty('position', 'fixed', 'important');
+    p.style.setProperty('inset', '0', 'important');
+    p.style.setProperty('margin', 'auto', 'important');
+    p.style.setProperty('width', 'min(340px,calc(100vw - 24px))', 'important');
+    p.style.setProperty('height', 'fit-content', 'important');
     p.style.setProperty('max-height', '76vh', 'important');
     p.style.setProperty('overflow', 'auto', 'important');
+    p.style.setProperty('transform', 'none', 'important');
   }
   function mount() {
     var panel = document.createElement('div');
