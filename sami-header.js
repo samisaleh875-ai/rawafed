@@ -20,15 +20,18 @@
   var INSTALL = at('data-install');
   (function () {
     var ls = at('data-langs');
+    /* ٢٦ ديسمبر ٢٠٢٦: لينك اللغة بيتحسب من المسار الحالي — ممنوع /en/ مرتين */
+    window.__samiLangTarget = function () {
+      var p = location.pathname;
+      if (/\/en(\/index\.html)?\/?$/.test(p)) return p.replace(/\/en(\/index\.html)?\/?$/, '/') || '/';
+      if (/\/index\.html$/.test(p)) p = p.replace(/\/index\.html$/, '/');
+      return p.replace(/\/*$/, '/') + 'en/';
+    };
     if (!LANG && ls) {
       var parts = ls.split(',');
       for (var i = 0; i < parts.length; i++) {
         var f = parts[i].split(':');
-        if (f.length >= 3 && f[0].trim() !== 'ar') {
-          var u = f[2].trim();
-          try { u = new URL(u.replace(/^\/+/, ''), document.baseURI).href; } catch (e) {}
-          LANG = u; break;
-        }
+        if (f.length >= 3 && f[0].trim() !== 'ar') { LANG = window.__samiLangTarget(); break; }
       }
     }
   })();
@@ -170,7 +173,13 @@
     // ٢) اللغات
     if (LANG && LANG !== 'existing') {
       var l = document.createElement('a');
-      l.href = LANG; l.setAttribute('aria-label', 'اللغات'); l.title = 'اللغات'; l.innerHTML = IC.lang;
+      l.href = (window.__samiLangTarget && LANG !== 'existing') ? window.__samiLangTarget() : LANG;
+      l.addEventListener('click', function (ev) {
+        if (!window.__samiLangTarget) return;
+        var t = window.__samiLangTarget();
+        if (t && t !== l.getAttribute('href')) { ev.preventDefault(); location.href = t; }
+      });
+      l.setAttribute('aria-label', 'اللغات'); l.title = 'اللغات'; l.innerHTML = IC.lang;
       tools.appendChild(l); INFO.lang = LANG;
     } else { INFO.lang = 'none'; }
 
