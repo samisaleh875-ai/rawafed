@@ -260,7 +260,9 @@
         if (brand.parentNode) {
           /* ٢٦ ديسمبر ٢٠٢٦: صورة البراند كانت شكلها زرار ومش بتعمل حاجة — بقت لينك للرئيسية */
           var bl = document.createElement('a');
-          bl.href = '/';
+          /* جذر الموقع الحقيقي = أول جزء من المسار (روافد على /rawafed/، مِعراج على /miraj/) */
+          var SEG0 = (location.pathname.split('/')[1] || '');
+          bl.href = SEG0 ? '/' + SEG0 + '/' : '/';
           bl.setAttribute('aria-label', 'الرئيسية');
           bl.style.cssText = 'display:inline-flex;align-items:center;text-decoration:none;flex:0 0 auto';
           bl.appendChild(img);
