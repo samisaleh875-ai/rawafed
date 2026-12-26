@@ -18,6 +18,16 @@
   var NAME = at('data-name') || '';
   var LANG = at('data-lang');
   var INSTALL = at('data-install');
+  (function () {
+    var ls = at('data-langs');
+    if (!LANG && ls) {
+      var parts = ls.split(',');
+      for (var i = 0; i < parts.length; i++) {
+        var f = parts[i].split(':');
+        if (f.length >= 3 && f[0].trim() !== 'ar') { LANG = f[2].trim(); break; }
+      }
+    }
+  })();
   var HIDE = at('data-hide');
   var MOUNT = at('data-mount');
   var INFO = { install: '', lang: '', colors: '', header: '' };
@@ -60,7 +70,9 @@
   var IC = {
     colors: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="9.6" r="1.25"/><circle cx="15" cy="9.6" r="1.25"/><circle cx="9.6" cy="15" r="1.25"/><circle cx="14.6" cy="15" r="1.25"/></svg>',
     lang: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg>',
-    install: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8 11l4 4 4-4"/><path d="M4.5 18.5h15"/></svg>'
+    install: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M8 11l4 4 4-4"/><path d="M4.5 18.5h15"/></svg>',
+    sun: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>',
+    moon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2z"/></svg>'
   };
 
   function pickHeader() {
@@ -172,6 +184,29 @@
       tools.appendChild(ib);
       INFO.install = deferredPrompt ? 'prompt-ready' : (INSTALL ? 'link' : 'manifest');
     } else { INFO.install = INSTALL === 'existing' ? 'existing' : 'no-manifest'; }
+
+    (function () {
+      if (document.getElementById('shModeBtn')) return;
+      var modeBtn = document.createElement('button');
+      modeBtn.type = 'button'; modeBtn.id = 'shModeBtn';
+      function cur() { try { return localStorage.getItem('sami.mode') === 'dark' ? 'dark' : 'light'; } catch (e) { return 'light'; } }
+      function paintMode() {
+        var d = cur() === 'dark';
+        modeBtn.innerHTML = d ? IC.sun : IC.moon;
+        modeBtn.setAttribute('aria-label', d ? 'الوضع النهاري' : 'الوضع الليلي');
+        modeBtn.title = d ? 'نهاري' : 'ليلي';
+      }
+      modeBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var nv = cur() === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('sami.mode', nv); } catch (err) {}
+        document.documentElement.setAttribute('data-mode', nv);
+        try { document.dispatchEvent(new CustomEvent('sami:mode')); } catch (err) {}
+        paintMode();
+      });
+      paintMode();
+      tools.appendChild(modeBtn);
+    })();
 
     // ترتيب RTL: الألوان أقصى الشمال = آخر عنصر
     var order = [];
