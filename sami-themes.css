@@ -174,3 +174,6 @@ html[data-mode="dark"] .hero,html[data-mode="dark"] .sami-net,html[data-mode="da
 /* لوحة الأدوات: العنصر بيتركّب في صف الهيدر — نرجّعه للمسار الطبيعي بلون يناسب هيدر روافد. */
 #accessibility-slot{display:inline-flex!important;align-items:center}
 #accessibility-slot sami-a11y{display:inline-flex!important;position:static!important;inset:auto!important;z-index:auto!important;color:#f3e3bb!important}
+/* سلوت لوحة الأدوات جوه الهيدر (عنصر فاضي، مش الهيدر نفسه) */
+#a11y-slot{display:inline-flex!important;align-items:center;justify-content:center}
+#a11y-slot sami-a11y{display:inline-flex!important;position:static!important;inset:auto!important;z-index:auto!important;color:inherit!important}
