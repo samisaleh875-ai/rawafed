@@ -9,10 +9,10 @@
   /* ٢٦ ديسمبر ٢٠٢٦: المسار الصح مش من الهوستنايم (samisaleh875-ai) — من أول جزء في المسار */
   var SEG = (location.pathname.split('/')[1] || '');
   var ICON_ATTR = (me && me.getAttribute('data-icon')) || '';
+  /* مسارات جذرية بس — البناء بيضيف بادئة الموقع لوحده */
   var CAND = [];
   if (ICON_ATTR) CAND.push(ICON_ATTR);
-  if (SEG) CAND.push('/' + SEG + '/brand/' + site + '-v1/header.webp', '/' + SEG + '/icon-192.png');
-  CAND.push('/brand/' + site + '-v1/header.webp', '/brand/jannat-v1/header.webp');
+  CAND.push('/icon-192.png');
   var icon = CAND[0];
   var name = (me && me.getAttribute('data-name')) || document.title || site;
   var MOUNT = (me && me.getAttribute('data-mount')) || '';
