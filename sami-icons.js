@@ -72,7 +72,7 @@
       tmp.innerHTML = paletteSVG(sz);
       var sv = tmp.firstChild;
       sv.setAttribute('data-pal-swapped', '1');
-      sv.className = img.className;
+      sv.setAttribute('class', img.className || '');
       img.parentNode.replaceChild(sv, img);
     }
   }
