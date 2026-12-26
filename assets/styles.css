@@ -449,3 +449,9 @@ a.skip:focus,a.skip:focus-visible{background:#fdf9ee!important;color:#2a2118!imp
 @media (min-width:980px){
   #services-main{grid-template-columns:repeat(2,1fr)}
 }
+
+/* ٢٦ ديسمبر ٢٠٢٦ — مساحة لمس ٤٤px: روابط الفوتر وزر الرئيسية على الفون كانت ٢٦px و٤٠px */
+@media (max-width:640px){
+  .mylinks a{display:inline-block;padding:9px 2px;min-height:44px;line-height:26px}
+  header.site a[aria-label]{min-height:44px;display:inline-flex;align-items:center}
+}
