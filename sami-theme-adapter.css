@@ -1,27 +1,49 @@
-/* ===== طبقة السمات فوق تصميم المواقع (٢١ ديسمبر ٢٠٢٦) =====
-   بتربط متغيرات المواقع (--si-* · --t-*) بمتغيرات حزمة الألوان (--sc-*)،
-   وبتضمن إن نص الهيدر يقرا في كل سمة. مفيش أي تغيير في التخطيط. */
-html[data-theme]{
-  --si-bg:var(--sc-bg); --si-bg2:var(--sc-panel2); --si-card:var(--sc-panel); --si-soft:var(--sc-panel2);
-  --si-line:var(--sc-line); --si-ink:var(--sc-ink); --si-muted:var(--sc-muted);
-  --si-hd1:var(--sc-panel2); --si-hd2:var(--sc-bg);
-  --t-bg1:var(--sc-bg); --t-bg2:var(--sc-panel2); --t-card:var(--sc-panel); --t-soft:var(--sc-panel2);
-  --t-ink:var(--sc-ink); --t-muted:var(--sc-muted); --t-line:var(--sc-line);
-  --t-accent:var(--sc-accent); --t-accent2:var(--sc-accent);
-  --bg:var(--sc-bg); --card:var(--sc-panel); --ink:var(--sc-ink); --muted:var(--sc-muted); --line:var(--sc-line);
+/* ===== طبقة السمات فوق تصميم المواقع (٢٦ ديسمبر ٢٠٢٦) =====
+   نظام واحد بس: html[data-jqt] — اللي بيحطه sami-colors.js.
+   اللوحة --sc-* معرّفة هنا، وكل قاعدة في الملف على html[data-jqt].
+   مفيش أي قاعدة على سمة data-theme المتخلّفة (دايمًا sky).
+   مفيش تغيير في التخطيط. */
+
+/* احتياطي لو JS مقفول (مفيش data-jqt) */
+:root{
+  --sc-bg:#f6f2e8; --sc-panel:#fffdf8; --sc-panel2:#efe9dc; --sc-line:#e2dccb;
+  --sc-ink:#1d2a24; --sc-muted:#5f6f67; --sc-accent:#14532d;
+  --sc-header:#14532d; --sc-header-ink:#fdf9ee;
 }
-html[data-theme] body{background:var(--sc-bg)!important;color:var(--sc-ink)!important}
-/* الهيدر: خلفية من السمات ونص بلون الحبر — بدل النص الكريمي اللي كان بيختفي على الفاتح */
-html[data-theme] header,html[data-theme] .site-header,html[data-theme] .topbar,
-html[data-theme] .navbar,html[data-theme] .top,html[data-theme] .sami-headbar{
-  background:var(--sc-panel2)!important;color:var(--sc-ink)!important;border-color:var(--sc-line)!important}
-html[data-theme] header a,html[data-theme] header button,html[data-theme] header span,html[data-theme] header h1,
-html[data-theme] header h2,html[data-theme] header p,html[data-theme] .site-header a,
-html[data-theme] .top a,html[data-theme] .top span,html[data-theme] .top button{color:var(--sc-ink)!important}
-html[data-theme] .card,html[data-theme] .box,html[data-theme] .panel,html[data-theme] article{
+
+/* السمات الغامقة */
+html[data-jqt="navy"],html[data-jqt="charcoal"],html[data-jqt="night"]{
+  --sc-bg:var(--si-bg); --sc-panel:var(--si-card); --sc-panel2:var(--si-bg2);
+  --sc-line:var(--si-line); --sc-ink:var(--si-ink); --sc-muted:var(--si-muted);
+  --sc-accent:var(--t-accent);
+  --sc-header:#0c1611; --sc-header-ink:#e9f0ea;
+}
+
+html[data-jqt] body{background:var(--sc-bg)!important;color:var(--sc-ink)!important}
+
+/* الهيدر */
+html[data-jqt] header,html[data-jqt] .site-header,html[data-jqt] .topbar,
+html[data-jqt] .navbar,html[data-jqt] .top,html[data-jqt] .sami-headbar{
+  background:var(--sc-header)!important;color:var(--sc-header-ink)!important;border-color:var(--sc-line)!important}
+html[data-jqt] header a,html[data-jqt] header button,html[data-jqt] header span,html[data-jqt] header h1,
+html[data-jqt] header h2,html[data-jqt] header p,html[data-jqt] .site-header a,
+html[data-jqt] .top a,html[data-jqt] .top span,html[data-jqt] .top button{color:var(--sc-header-ink)!important}
+
+/* الكروت والفوتر */
+html[data-jqt] .card,html[data-jqt] .box,html[data-jqt] .panel,html[data-jqt] article{
   background:var(--sc-panel)!important;border-color:var(--sc-line)!important;color:var(--sc-ink)!important}
-html[data-theme] footer{background:var(--sc-panel2)!important;color:var(--sc-ink)!important;border-color:var(--sc-line)!important}
-/* ٢٢ ديسمبر: نص الفوتر كان كريمي على لوح فاتح (١٫٠٢:١) — اللون بقى لون الثيم الغامق */
-html[data-theme] footer,html[data-theme] footer p,html[data-theme] footer .copy,html[data-theme] footer h2,html[data-theme] footer b,html[data-theme] footer .visits,html[data-theme] footer .flinks a,html[data-theme] footer .mylinks a{color:var(--sc-ink)!important}
+html[data-jqt] footer{background:var(--sc-panel2)!important;color:var(--sc-muted)!important;border-color:var(--sc-line)!important}
+
 /* زرار الألوان: مكانه في الهيدر، في نفس المكان في كل موقع */
-html[data-theme] .sc-wrap, .sc-wrap{margin-inline-start:8px;display:inline-flex;align-items:center;position:relative}
+html[data-jqt] .sc-wrap, .sc-wrap{margin-inline-start:8px;display:inline-flex;align-items:center;position:relative}
+
+/* زرار «افتح»: خلفية اللون الأساسي، والنص من عائلة الخلفية */
+.go{background:var(--sc-accent)!important;color:#fdf9ee!important}
+.go .ar,.go .en,.go span{color:inherit!important;background:transparent!important}
+/* في السمات الغامقة اللون الأساسي فاتح → النص غامق */
+html[data-jqt="navy"] .go,html[data-jqt="charcoal"] .go,html[data-jqt="night"] .go{
+  color:var(--sc-ink)!important}
+html[data-jqt="navy"] body .go .ar,html[data-jqt="navy"] body .go .en,
+html[data-jqt="charcoal"] body .go .ar,html[data-jqt="charcoal"] body .go .en,
+html[data-jqt="night"] body .go .ar,html[data-jqt="night"] body .go .en{
+  color:var(--sc-ink)!important;background:transparent!important}
