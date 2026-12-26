@@ -93,3 +93,20 @@ html body .compare-table{display:block!important;max-width:100%!important;overfl
   html body .compare-table{font-size:14.5px}
   html body .compare-table th,html body .compare-table td{padding:8px 10px!important}
 }
+
+/* قالب rf-chrome: مجموعة أيقونات زي الهيدر الكامل، في أقصى الشمال */
+html body header.rf-chrome{display:flex!important;align-items:center!important;gap:10px!important;flex-wrap:nowrap!important;min-height:64px!important}
+html body header.rf-chrome .rf-tools{order:100!important;margin-inline-end:auto!important;display:flex!important;align-items:center!important;gap:8px!important}
+html body header.rf-chrome .rf-ico{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:42px!important;height:42px!important;border-radius:12px!important;
+  border:1px solid rgba(255,255,255,.45)!important;background:rgba(255,255,255,.10)!important;
+  color:#fdf9ee!important;text-decoration:none!important;cursor:pointer!important;padding:0!important;
+}
+html body header.rf-chrome .rf-ico:hover{background:rgba(255,255,255,.20)!important}
+html body header.rf-chrome .brand{order:2!important;margin-inline-start:auto!important}
+html body header.rf-chrome .menu-btn{order:3!important}
+@media(max-width:430px){html body header.rf-chrome .rf-ico{width:38px!important;height:38px!important}}
+html body header.rf-chrome{width:100%!important;max-width:100%!important;box-sizing:border-box!important;padding-inline:14px!important}
+html body header.rf-chrome .brand{margin-inline-start:auto!important;margin-inline-end:0!important}
+html body header.rf-chrome .menu-btn{margin-inline-start:8px!important}
