@@ -479,3 +479,8 @@ a.skip:focus,a.skip:focus-visible{background:#fdf9ee!important;color:#2a2118!imp
 /* ٢٦ ديسمبر ٢٠٢٦ — شرطات زر القائمة كانت أخضر غامق على هيدر غامق (مش باينة خالص) */
 header.site .menu-btn .bars span{background:#fdf9ee!important}
 header.site .menu-btn{border:1px solid rgba(255,255,255,.45)!important;border-radius:12px!important}
+/* ٢٦ ديسمبر ٢٠٢٦ — شرطات زر القائمة: العنصر .bars فاضي (مفيش span جواه) فكان زرار فاضي */
+header.site .menu-btn .bars{width:22px!important;height:16px!important;display:block!important;background:
+ linear-gradient(#fdf9ee,#fdf9ee) 0 0/22px 3px no-repeat,
+ linear-gradient(#fdf9ee,#fdf9ee) 0 50%/22px 3px no-repeat,
+ linear-gradient(#fdf9ee,#fdf9ee) 0 100%/22px 3px no-repeat!important}
