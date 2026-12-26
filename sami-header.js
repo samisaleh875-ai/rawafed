@@ -41,8 +41,9 @@
 
   var CSS = ''
     + '.sh-tools{display:inline-flex;flex-direction:row;align-items:center;gap:8px;direction:rtl;flex:0 0 auto;margin:0 0 0 6px;padding:0;list-style:none}'
-    + '.sh-tools{margin-inline-start:auto!important;margin-inline-end:0!important}'
+    + '.sh-tools{margin-inline-start:auto!important;margin-inline-end:0!important;order:100!important}'
     + 'header.site .brand{margin-inline-end:0!important}'
+    + 'header.site{display:flex!important;width:100%!important;max-width:100%!important}'
     + '.sh-tools>*{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;'
     + 'border-radius:12px!important;border:1px solid rgba(255,255,255,.42)!important;background:rgba(255,255,255,.16)!important;color:#fff!important;padding:0!important;margin:0!important;cursor:pointer!important;'
     + 'box-shadow:none!important;text-decoration:none!important;line-height:1!important}'
