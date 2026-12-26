@@ -42,15 +42,10 @@
     document.body.appendChild(s);
     done = true;
   }
-  function pickHost(allowFallback) {
-    var tools = document.querySelector('.sh-tools') || document.querySelector('header .tools') ||
-                document.querySelector('header .top-in');
-    if (tools) return tools;
-    if (!allowFallback) return null;
-    return document.querySelector('header.site') || document.querySelector('header') || null;
-  }
-  function tryMount(allowFallback) {
-    var host = pickHost(allowFallback);
+  function tryMount() {
+    var host = document.querySelector('.sh-tools') || document.querySelector('header .tools') ||
+               document.querySelector('header .top-in') || document.querySelector('header.site') ||
+               document.querySelector('header');
     if (!host) return false;
     var slot = document.getElementById('accessibility-slot');
     if (!slot) {
@@ -59,21 +54,14 @@
       slot.className = 'a11y-slot';
     }
     if (slot.parentElement !== host && !host.contains(slot) && !slot.contains(host)) host.appendChild(slot);
-    return slot.parentElement === host;
+    if (!done) setTimeout(ensureScript, 400);
+    return true;
   }
-  function loadA11y() {
-    if (document.querySelector('sami-a11y') || document.querySelector('script[data-a11y]')) return;
-    var s = document.createElement('script');
-    s.src = '/rawafed/sami-a11y.js?v=20261226a11y5';
-    s.defer = true;
-    s.setAttribute('data-mount', 'accessibility-slot');
-    s.setAttribute('data-a11y', '1');
-    (document.body || document.head).appendChild(s);
+  if (!tryMount()) {
+    var n = 0;
+    var t = setInterval(function () {
+      n++;
+      if (tryMount() || n > 40) clearInterval(t);
+    }, 150);
   }
-  var n = 0;
-  var t = setInterval(function () {
-    n++;
-    if (tryMount(false) || (n > 14 && tryMount(true))) { clearInterval(t); loadA11y(); }
-    else if (n > 40) clearInterval(t);
-  }, 150);
 })();
