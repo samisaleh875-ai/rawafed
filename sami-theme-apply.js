@@ -26,9 +26,27 @@
 
 /* لوحة الأدوات: زرار في صف أدوات الهيدر (sh-tools اللي بيبنيه sami-header.js)،
    واللوحة بتتركّب على السلوت — مش عايمة ومش جوه أي عنصر فيه backdrop-filter.
-   الهيدر بيتبني بعد السكربت ده، فبنستنى ظهور الصف بدل ما نركّب على header فاضي. */
+   sami-a11y.js بيتحمّل من الـHTML قبل ما الهيدر يتبني، فبيوصل قبل السلوت؛
+   بنعيد تحميله مرة واحدة بعد ما السلوت يبقى في مكانه. */
 (function () {
-  function slotIn(host) {
+  var done = false;
+  function ensureScript() {
+    if (document.querySelector('sami-a11y')) { done = true; return; }
+    var old = document.querySelectorAll('script[data-a11y-retry]');
+    for (var i = 0; i < old.length; i++) old[i].parentNode.removeChild(old[i]);
+    var s = document.createElement('script');
+    s.src = '/rawafed/sami-a11y.js?v=20261226a11y2';
+    s.defer = true;
+    s.setAttribute('data-mount', 'accessibility-slot');
+    s.setAttribute('data-a11y-retry', '1');
+    document.body.appendChild(s);
+    done = true;
+  }
+  function tryMount() {
+    var host = document.querySelector('.sh-tools') || document.querySelector('header .tools') ||
+               document.querySelector('header .top-in') || document.querySelector('header.site') ||
+               document.querySelector('header');
+    if (!host) return false;
     var slot = document.getElementById('accessibility-slot');
     if (!slot) {
       slot = document.createElement('span');
@@ -36,20 +54,8 @@
       slot.className = 'a11y-slot';
     }
     if (slot.parentElement !== host) host.appendChild(slot);
-    if (document.querySelector('script[data-a11y]')) return;
-    var s = document.createElement('script');
-    s.src = '/rawafed/sami-a11y.js?v=20261226a11y';
-    s.defer = true;
-    s.setAttribute('data-mount', 'accessibility-slot');
-    s.setAttribute('data-a11y', '1');
-    document.body.appendChild(s);
-  }
-  function tryMount() {
-    var host = document.querySelector('.sh-tools') || document.querySelector('header .tools') ||
-               document.querySelector('header .top-in') || document.querySelector('header.site') ||
-               document.querySelector('header');
-    if (host) { slotIn(host); return true; }
-    return false;
+    if (!done) setTimeout(ensureScript, 400);
+    return true;
   }
   if (!tryMount()) {
     var n = 0;
