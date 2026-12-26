@@ -3,9 +3,10 @@
 (function () {
   "use strict";
   var BASE = "https://sami-counters.samisaleh875.workers.dev/api/count";
-  var V = BASE + "?site=rawafed";
-  var D = BASE + "?site=rawafed-dl";
-  var LS = "rawafed.counters.v2";
+  var SITE = (document.currentScript && document.currentScript.getAttribute("data-site")) || "rawafed";
+  var V = BASE + "?site=" + SITE;
+  var D = BASE + "?site=" + SITE + "-dl";
+  var LS = "counters.v2." + SITE;
   var APK = "";
   function day(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();}
   function ar(n){return String(n).replace(/[0-9]/g,function(c){return "٠١٢٣٤٥٦٧٨٩"[+c];});}
@@ -22,7 +23,7 @@
   }
   function cached(){try{var o=JSON.parse(localStorage.getItem(LS)||"null");if(o&&o.day===day())return o;}catch(e){}return null;}
   function save(v,d){try{localStorage.setItem(LS,JSON.stringify({day:day(),v:v,d:d}));}catch(e){}}
-  function vid(){var K="rawafed.vid",v="";try{v=localStorage.getItem(K)||"";}catch(e){}
+  function vid(){var K="vid."+SITE,v="";try{v=localStorage.getItem(K)||"";}catch(e){}
     if(!v){v="v"+Date.now().toString(36)+Math.random().toString(36).slice(2,8);try{localStorage.setItem(K,v);}catch(e){}}
     return v;}
   function get(u){return fetch(u,{mode:"cors",cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});}
@@ -47,7 +48,7 @@
   function countApk(a){
     var u; try { u=new URL(a.getAttribute("href"),location.href); } catch(e){ return; }
     if(!APK||u.pathname!==APK) return;
-    var K="rawafed.dl.counted";
+    var K="dl.counted."+SITE;
     try{ if(sessionStorage.getItem(K)==="1") return; sessionStorage.setItem(K,"1"); }catch(e){}
     var box=el("samiCounts");
     if(box){ var t=box.textContent||""; var m=t.match(/تنزيلات التطبيق: ([٠-٩]+)/); if(m){ var cur=Number(m[1].replace(/[٠-٩]/g,function(c){return "٠١٢٣٤٥٦٧٨٩".indexOf(c);}))||0; box.textContent=t.replace(m[0],"تنزيلات التطبيق: "+ar(cur+1)); } }
