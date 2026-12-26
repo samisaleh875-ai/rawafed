@@ -2379,4 +2379,6 @@
 <script src="/assets/home-ui.js?v=2" defer></script>
 <script>/* price-pill selected state */ (function(){function wire(){var ls=document.querySelectorAll('.hbar .chips label.hbar-pr');for(var i=0;i<ls.length;i++){(function(l){var inp=l.querySelector('input');if(!inp||l.getAttribute('data-wired'))return;l.setAttribute('data-wired','1');function sync(){if(inp.checked){l.classList.add('on');}else{l.classList.remove('on');}}inp.addEventListener('change',sync);l.addEventListener('click',function(){setTimeout(sync,0);});sync();})(ls[i]);}}if(document.readyState!=='loading'){wire();}else{document.addEventListener('DOMContentLoaded',wire);}setTimeout(wire,500);setTimeout(wire,1500);})();</script>
 <script src="/sami-actions.js" defer></script>
+<div class="sami-cnt" id="samiCounts" dir="rtl" hidden style="text-align:center;margin:18px auto 24px;font:500 12.5px/1.7 system-ui,Tahoma,Arial;opacity:.8"></div>
+<script src="/sami-counts.js?v=2" defer></script>
 </body></html>
