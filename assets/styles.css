@@ -476,3 +476,6 @@ a.skip:focus,a.skip:focus-visible{background:#fdf9ee!important;color:#2a2118!imp
 @media (min-width:900px) and (max-width:1099px){
   header.site #menuBtn{display:inline-flex!important;visibility:visible!important}
 }
+/* ٢٦ ديسمبر ٢٠٢٦ — شرطات زر القائمة كانت أخضر غامق على هيدر غامق (مش باينة خالص) */
+header.site .menu-btn .bars span{background:#fdf9ee!important}
+header.site .menu-btn{border:1px solid rgba(255,255,255,.45)!important;border-radius:12px!important}
