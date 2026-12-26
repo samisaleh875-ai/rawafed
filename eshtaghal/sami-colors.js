@@ -8,7 +8,7 @@
   var site = (me && me.getAttribute('data-site')) || (location.hostname.split('.')[0] || '');
   var icon = (me && me.getAttribute('data-icon')) || ('/brand/' + site + '-v1/header.webp');
   var name = (me && me.getAttribute('data-name')) || document.title || site;
-  var MOUNT = (me && me.getAttribute('data-mount')) || '';
+  var MOUNT = (me && me.getAttribute('data-mount')) || '[data-sami-colors]';
   var THEMES = [
     {id:'bronze',name:'برونزي',dot:'#a8763f'},{id:'gold',name:'ذهبي',dot:'#b3893f'},
     {id:'emerald',name:'زمردي',dot:'#0d6b52'},{id:'sky',name:'سماوي',dot:'#1b6d8c'},
@@ -107,11 +107,12 @@
     });
     document.body.appendChild(panel);
     panelEl = panel;
-    var mountEl = null;
-    try { if (MOUNT) mountEl = document.querySelector(MOUNT); } catch (e) { mountEl = null; }
+    function mountNode() { try { return MOUNT ? document.querySelector(MOUNT) : null; } catch (e) { return null; } }
+    var mountEl = mountNode();
     function placePanel() {
-      if (!mountEl) return;
-      var r = mountEl.getBoundingClientRect();
+      var mEl = mountNode();
+      if (!mEl) return;
+      var r = mEl.getBoundingClientRect();
       var pw = panel.offsetWidth || 340;
       var vw = window.innerWidth || document.documentElement.clientWidth;
       var vh = window.innerHeight || document.documentElement.clientHeight;
@@ -125,11 +126,12 @@
       panel.style.maxHeight = Math.max(180, vh - r.bottom - 24) + 'px';
     }
     function setAria(on) {
-      if (!mountEl) return;
-      mountEl.setAttribute('aria-expanded', on ? 'true' : 'false');
-      if (!mountEl.id) mountEl.id = 'sami-color-mount';
+      var mEl = mountNode();
+      if (!mEl) return;
+      mEl.setAttribute('aria-expanded', on ? 'true' : 'false');
+      if (!mEl.id) mEl.id = 'sami-color-mount';
       panel.id = panel.id || 'sami-color-panel';
-      mountEl.setAttribute('aria-controls', panel.id);
+      mEl.setAttribute('aria-controls', panel.id);
     }
     setAria(false);
     document.addEventListener('click', function (e) {
@@ -146,9 +148,17 @@
       toggle: function () { if (panel.hidden) { panel.hidden = false; sync(); placePanel(); setAria(true); } else { panel.hidden = true; setAria(false); } },
       isOpen: function () { return !panel.hidden; }
     };
-    if (mountEl) {
-      mountEl.addEventListener('click', function (e) { e.stopPropagation(); window.SamiColors.toggle(); });
-    }
+    /* ٢٦ ديسمبر ٢٠٢٦: الزرار بيتم إنشاؤه بواسطة sami-header.js بعد السكربت ده — تفويض بدل ربط مباشر */
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      if (!t || !t.closest) return;
+      var hit = null;
+      try { hit = t.closest(MOUNT); } catch (err) { hit = null; }
+      if (!hit) return;
+      e.preventDefault();
+      e.stopPropagation();
+      window.SamiColors.toggle();
+    }, true);
     window.addEventListener('resize', function () { if (!panel.hidden) placePanel(); });
     window.addEventListener('scroll', function () { if (!panel.hidden) placePanel(); }, true);
   }
