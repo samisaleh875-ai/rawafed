@@ -53,3 +53,10 @@ html[data-jqt="navy"] body .notice,html[data-jqt="charcoal"] body .notice,html[d
   background:var(--si-card)!important;color:var(--si-ink)!important;border-color:var(--si-line)!important}
 html[data-jqt="navy"] body .notice *,html[data-jqt="charcoal"] body .notice *,html[data-jqt="night"] body .notice *{
   color:var(--si-ink)!important}
+
+/* night: نص الشريط الذهبي غامق — بأعلى أولوية تغلب قواعد .brand b المضمّنة */
+html[data-jqt="night"] body header.site .brand,html[data-jqt="night"] body header.site .brand b,
+html[data-jqt="night"] body header.site .brand span,html[data-jqt="night"] body header.site a,
+html[data-jqt="night"] body header.site span,html[data-jqt="night"] body header .brand b{
+  color:#1b1408!important}
+html[data-jqt="night"] body header.site svg,html[data-jqt="night"] body header.site svg *{stroke:#1b1408!important}
