@@ -75,3 +75,68 @@ html[data-jqt="night"] body button.btn.btn *,html[data-jqt="night"] body button.
 /* زرار البحث عنده #id — قاعدة ID بتغلب أي كلاس، فالسلكتور لازم يشيل id */
 html[data-jqt="night"] body #searchBtn,html[data-jqt="night"] body #searchBtn *{
   background:#1b2a3f!important;background-image:none!important;color:#e9f0ea!important;border-color:#2c3a52!important}
+
+/* ===== ٢٦ ديسمبر — الوضع الليلي: الأسطح الكبيرة غامقة دايمًا، ولون الزائر للّمسات بس ===== */
+html[data-mode="dark"][data-jqt]{
+  --si-bg:#0f1620;--si-bg2:#16202c;--si-card:#16202c;--si-line:#26333f;
+  --si-ink:#e8eef4;--si-muted:#9fb0bf;--si-hd1:#101a2b;--si-hd2:#16223a;--si-soft:#16202c;
+  --t-bg1:var(--si-bg);--t-bg2:var(--si-bg2);--t-card:var(--si-card);
+  --t-ink:var(--si-ink);--t-muted:var(--si-muted);--t-line:var(--si-line);--t-soft:var(--si-soft);
+  --paper:var(--si-card);--card:var(--si-card);--surface:var(--si-card);
+  --cream:var(--si-bg);--bg:var(--si-bg);--background:var(--si-bg);
+  --ink:var(--si-ink);--text:var(--si-ink);--foreground:var(--si-ink);
+  --line:var(--si-line);--border:var(--si-line);--muted:var(--si-muted)
+}
+html[data-mode="dark"][data-jqt] body,html[data-mode="dark"][data-jqt] main,
+html[data-mode="dark"][data-jqt] section,html[data-mode="dark"][data-jqt] .sec,
+html[data-mode="dark"][data-jqt] .wrap,html[data-mode="dark"][data-jqt] .container{
+  background-color:var(--si-bg)!important;color:var(--si-ink)!important}
+html[data-mode="dark"][data-jqt] header,html[data-mode="dark"][data-jqt] .site-header,
+html[data-mode="dark"][data-jqt] .topbar,html[data-mode="dark"][data-jqt] .navbar,
+html[data-mode="dark"][data-jqt] #accessibility-slot,html[data-mode="dark"][data-jqt] .si-bar,
+html[data-mode="dark"][data-jqt] .hero,html[data-mode="dark"][data-jqt] .hero-wrap,
+html[data-mode="dark"][data-jqt] .jnd-hero{
+  background:linear-gradient(165deg,var(--si-hd1),var(--si-hd2))!important;color:#fdf9ee!important}
+html[data-mode="dark"][data-jqt] header *,html[data-mode="dark"][data-jqt] .hero *,
+html[data-mode="dark"][data-jqt] .jnd-hero *{color:#fdf9ee!important}
+html[data-mode="dark"][data-jqt] .card,html[data-mode="dark"][data-jqt] .box,
+html[data-mode="dark"][data-jqt] .panel,html[data-mode="dark"][data-jqt] article,
+html[data-mode="dark"][data-jqt] .notice,html[data-mode="dark"][data-jqt] .note,
+html[data-mode="dark"][data-jqt] .warn,html[data-mode="dark"][data-jqt] .callout,
+html[data-mode="dark"][data-jqt] .mk-card,html[data-mode="dark"][data-jqt] footer,
+html[data-mode="dark"][data-jqt] [style*="background:#fff"],html[data-mode="dark"][data-jqt] [style*="background: #fff"],
+html[data-mode="dark"][data-jqt] [style*="background-color:#fff"],html[data-mode="dark"][data-jqt] [style*="#fffdf8"],
+html[data-mode="dark"][data-jqt] [style*="#f6f0e4"],html[data-mode="dark"][data-jqt] [style*="#f6f2e8"]{
+  background-color:var(--si-card)!important;background-image:none!important;
+  color:var(--si-ink)!important;border-color:var(--si-line)!important}
+html[data-mode="dark"][data-jqt] .card *,html[data-mode="dark"][data-jqt] .box *,
+html[data-mode="dark"][data-jqt] .panel *,html[data-mode="dark"][data-jqt] article *,
+html[data-mode="dark"][data-jqt] .notice *,html[data-mode="dark"][data-jqt] .note *,
+html[data-mode="dark"][data-jqt] footer *{color:var(--si-ink)!important}
+html[data-mode="dark"][data-jqt] h1,html[data-mode="dark"][data-jqt] h2,
+html[data-mode="dark"][data-jqt] h3,html[data-mode="dark"][data-jqt] h4{
+  color:var(--si-ink)!important}
+html[data-mode="dark"][data-jqt] .btn,html[data-mode="dark"][data-jqt] .button,
+html[data-mode="dark"][data-jqt] button.btn,html[data-mode="dark"][data-jqt] #searchBtn,
+html[data-mode="dark"][data-jqt] .chip,html[data-mode="dark"][data-jqt] .cta{
+  background:linear-gradient(180deg,var(--si-hd2),var(--si-hd1))!important;
+  background-color:var(--si-hd2)!important;color:#fdf9ee!important;border-color:var(--si-line)!important}
+html[data-mode="dark"][data-jqt] .btn *,html[data-mode="dark"][data-jqt] #searchBtn *,
+html[data-mode="dark"][data-jqt] .chip *,html[data-mode="dark"][data-jqt] .cta *{color:#fdf9ee!important}
+html[data-mode="dark"][data-jqt] a:not(header a):not(.btn):not(.cta){color:var(--t-accent)!important}
+/* نصوص الهيدر والهيرو: body في السلكتور عشان تغلب قواعد sami-colors.js المحقونة بعد الملف */
+html[data-mode="dark"][data-jqt] body header a,html[data-mode="dark"][data-jqt] body header button,
+html[data-mode="dark"][data-jqt] body header span,html[data-mode="dark"][data-jqt] body header li,
+html[data-mode="dark"][data-jqt] body header nav a,html[data-mode="dark"][data-jqt] body .si-bar a,
+html[data-mode="dark"][data-jqt] body .hero a,html[data-mode="dark"][data-jqt] body .hero span,
+html[data-mode="dark"][data-jqt] body .hero h1,html[data-mode="dark"][data-jqt] body .hero h2,
+html[data-mode="dark"][data-jqt] body .hero p,html[data-mode="dark"][data-jqt] body .hero small,
+html[data-mode="dark"][data-jqt] body .jnd-hero *{color:#fdf9ee!important}
+/* أي زرار/حبة من غير كلاس معروف: سطح الكارت وحبر الباليتة */
+html[data-mode="dark"][data-jqt] body button:not(.btn):not(.chip):not(.cta),
+html[data-mode="dark"][data-jqt] body .pill,html[data-mode="dark"][data-jqt] body [class*="pill"],
+html[data-mode="dark"][data-jqt] body .tag,html[data-mode="dark"][data-jqt] body .filter{
+  background-color:var(--si-card)!important;background-image:none!important;
+  color:var(--si-ink)!important;border-color:var(--si-line)!important}
+html[data-mode="dark"][data-jqt] body button:not(.btn):not(.chip):not(.cta) *,
+html[data-mode="dark"][data-jqt] body .pill *,html[data-mode="dark"][data-jqt] body .tag *{color:var(--si-ink)!important}
