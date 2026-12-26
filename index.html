@@ -66,21 +66,23 @@
 </header>
 
 <section class="rf-secgrid" aria-label="أقسام روافد">
-  <a class="rf-sec" href="/rawafed/sanad/"><b>سند</b></a>
-  <a class="rf-sec" href="/rawafed/projects/"><b>مشروعك</b></a>
-  <a class="rf-sec" href="/rawafed/eshtaghal/"><b>اشتغل من البيت</b></a>
-  <a class="rf-sec" href="/rawafed/store/"><b>المتجر</b></a>
-  <a class="rf-sec" href="/rawafed/index.html#library"><b>المكتبة</b></a>
-  <a class="rf-sec" href="/rawafed/tools/"><b>الأدوات</b></a>
+  <a class="rf-sec" href="/rawafed/sanad/"><span class="rf-ic" data-si="sanad" data-si-size="26"></span><b>سند</b></a>
+  <a class="rf-sec" href="/rawafed/projects/"><span class="rf-ic" data-si="project" data-si-size="26"></span><b>مشروعك</b></a>
+  <a class="rf-sec" href="/rawafed/eshtaghal/"><span class="rf-ic" data-si="workhome" data-si-size="26"></span><b>اشتغل من البيت</b></a>
+  <a class="rf-sec" href="/rawafed/store/"><span class="rf-ic" data-si="store" data-si-size="26"></span><b>المتجر</b></a>
+  <a class="rf-sec" href="/rawafed/index.html#library"><span class="rf-ic" data-si="library" data-si-size="26"></span><b>المكتبة</b></a>
+  <a class="rf-sec" href="/rawafed/tools/"><span class="rf-ic" data-si="tools" data-si-size="26"></span><b>الأدوات</b></a>
 </section>
 <style>
 .rf-secgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 10px 4px;max-width:900px;margin:0 auto}
 
-.rf-sec{display:flex;align-items:center;justify-content:center;min-height:64px;padding:14px 8px;border-radius:12px;text-align:center;text-decoration:none;
+.rf-sec{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;min-height:82px;padding:12px 8px;border-radius:12px;text-align:center;text-decoration:none;
  background:var(--si-card,#fffdf8);border:1px solid var(--si-line,#e2dccb);color:var(--si-ink,#1d2a24);
  box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.rf-ic{display:inline-flex;align-items:center;justify-content:center;color:var(--si-ink,#1d2a24)}
+.rf-ic svg{stroke:currentColor}
 .rf-sec b{font-size:14px;font-weight:700;line-height:1.35;color:var(--si-ink,#1d2a24)}
-.rf-sec span{display:none}
+.rf-sec span:not(.rf-ic){display:none}
 .rf-sec:active{transform:scale(.99)}
 html[data-mode="dark"][data-jqt] .rf-sec{background:var(--si-card);border-color:var(--si-line)}
 html[data-mode="dark"][data-jqt] .rf-sec b{color:var(--si-ink)}

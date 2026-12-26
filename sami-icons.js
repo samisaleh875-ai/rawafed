@@ -17,10 +17,36 @@
     menu:     'M4 7h16M4 12h16M4 17h16',
     search:   'M10.6 4.2a6.4 6.4 0 1 0 0 12.8 6.4 6.4 0 0 0 0-12.8ZM15.4 15.4 20.6 20.6',
     settings: 'M4 7h6M14 7h6M4 12h11M19 12h1M4 17h3M11 17h9',
-    dots:     'M7.2 12h.01M12 12h.01M16.8 12h.01'
+    dots:     'M7.2 12h.01M12 12h.01M16.8 12h.01',
+    /* أقسام روافد الستة — نفس لغة الطقم (٢٦ ديسمبر ٢٠٢٦، بموافقة سامي) */
+    sanad:    'M12 3.4 19.2 6.1v6.3c0 3.7-3 6.6-7.2 8.2-4.2-1.6-7.2-4.5-7.2-8.2V6.1ZM8.9 11.9l2.3 2.3 4-4.4',
+    project:  'M3.6 8.6a2 2 0 0 1 2-2h3.1l1.9 2.3h7.8a2 2 0 0 1 2 2v7.5a2 2 0 0 1-2 2H5.6a2 2 0 0 1-2-2Z',
+    workhome: 'M3.9 10.9 12 4.2l8.1 6.7M5.9 10.6v9.2h12.2v-9.2M10.3 19.8v-4.5h3.4v4.5',
+    store:    'M3.6 9.4 5.9 4.6h12.2l2.3 4.8ZM5.6 9.4v10h12.8v-10M9.8 19.4v-4.6h4.4v4.6',
+    library:  'M12 7.4c-1.9-1.5-4.3-1.9-7.2-1.6v11.4c2.9-.3 5.3.1 7.2 1.6 1.9-1.5 4.3-1.9 7.2-1.6V5.8c-2.9-.3-5.3.1-7.2 1.6ZM12 7.4v11.4',
+    tools:    'M4.2 9.6h15.6v9.4a1.4 1.4 0 0 1-1.4 1.4H5.6a1.4 1.4 0 0 1-1.4-1.4ZM9.2 9.6V7.4a1.8 1.8 0 0 1 1.8-1.8h2a1.8 1.8 0 0 1 1.8 1.8v2.2M4.2 13.6h15.6'
   };
   var KNOBS = { settings: [[13,7],[17,12],[8,17]] };
 
+
+  /* أيقونات مضمّنة في الصفحة: <span data-si="sanad" data-si-size="26"></span> */
+  function mountInline() {
+    var els = document.querySelectorAll('[data-si]'), i;
+    for (i = 0; i < els.length; i++) {
+      var el = els[i], n = el.getAttribute('data-si');
+      if (!P[n] || el.getAttribute('data-si-done')) continue;
+      var sz = parseInt(el.getAttribute('data-si-size') || '24', 10) || 24;
+      el.innerHTML = svg(n);
+      var v = el.querySelector('svg');
+      if (v) {
+        v.setAttribute('width', sz); v.setAttribute('height', sz);
+        v.style.width = sz + 'px'; v.style.height = sz + 'px';
+        v.style.fill = 'none'; v.style.stroke = 'currentColor';
+        v.style.strokeWidth = '1.75'; v.style.strokeLinecap = 'round'; v.style.strokeLinejoin = 'round';
+      }
+      el.setAttribute('data-si-done', '1');
+    }
+  }
   function svg(name, extra) {
     if (name === 'a11y') return '<svg class="' + CSS + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
       '<circle cx="12" cy="5.9" r="2.2" fill="currentColor" stroke="none"/>' +
@@ -276,7 +302,8 @@
     try { bar(); } catch (e) {}
     if (!ROOT.getAttribute('data-jqt') && store().palette) ROOT.setAttribute('data-jqt', store().palette);
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  try { mountInline(); } catch (e) {}
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { run(); try { mountInline(); } catch (e) {} });
   else run();
   /* بعض المواقع بتبني شريط أدواتها بالجافاسكربت بعدنا — بنعيد المحاولة ونشيل شريطنا لو ظهر شريط الموقع */
   [300, 900, 1800, 3000].forEach(function (t) {
@@ -295,5 +322,5 @@
       } catch (e) {}
     }, t);
   });
-  window.SamiIcons = { svg: svg, themeIcon: themeIcon, palettes: palettes, mount: run, setPalette: setPalette };
+  window.SamiIcons = { svg: svg, themeIcon: themeIcon, palettes: palettes, mount: run, setPalette: setPalette, mountInline: mountInline };
 })();
