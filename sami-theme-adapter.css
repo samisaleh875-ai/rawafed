@@ -123,7 +123,7 @@ html[data-mode="dark"][data-jqt] .chip,html[data-mode="dark"][data-jqt] .cta{
   background-color:var(--si-hd2)!important;color:#fdf9ee!important;border-color:var(--si-line)!important}
 html[data-mode="dark"][data-jqt] .btn *,html[data-mode="dark"][data-jqt] #searchBtn *,
 html[data-mode="dark"][data-jqt] .chip *,html[data-mode="dark"][data-jqt] .cta *{color:#fdf9ee!important}
-html[data-mode="dark"][data-jqt] a:not(header a):not(.btn):not(.cta){color:var(--t-accent)!important}
+html[data-mode="dark"][data-jqt] a:not(header a):not(.btn):not(.cta){color:var(--t-accent-ink,#e3b478)!important}
 /* نصوص الهيدر والهيرو: body في السلكتور عشان تغلب قواعد sami-colors.js المحقونة بعد الملف */
 html[data-mode="dark"][data-jqt] body header a,html[data-mode="dark"][data-jqt] body header button,
 html[data-mode="dark"][data-jqt] body header span,html[data-mode="dark"][data-jqt] body header li,
@@ -151,3 +151,7 @@ html[data-jqt] body .hero,html[data-jqt] body .hero-wrap{
 html[data-mode="dark"][data-jqt] body .hero,html[data-mode="dark"][data-jqt] body .hero-wrap{
   background-image:linear-gradient(165deg,var(--si-hd1),var(--si-hd2))!important;
   background-color:var(--si-hd1)!important}
+
+/* روابط الوضع الغامق: القواعد القديمة في sami-themes.css بتلوّن a بـ var(--t-accent) = #8a5a30 على #16202c = 2.81:1.
+   السلكتور ده بغلبها بالتخصيص (body + :not) وبالترتيب، وبيخلّي --t-accent نفسه زي ما هو للأزرار. */
+html[data-mode="dark"][data-jqt] body a:not(header a):not(.btn):not(.button):not(.cta):not(.dl){color:var(--t-accent-ink,#e3b478)!important}
