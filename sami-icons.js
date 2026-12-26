@@ -62,7 +62,7 @@
 
   /* استبدال صورة البراند جوّه زر «لون الموقع» بأيقونة البالِت (البراند نفسه مايتلمسش) */
   function swapColorBtn() {
-    var imgs = document.querySelectorAll('.sami-cb-img, button[aria-label="لون الموقع"] img, .sc-btn img'), n = 0;
+    var imgs = document.querySelectorAll('.sami-cb-img, button[aria-label="لون الموقع"] img'), n = 0;
     for (var i = 0; i < imgs.length; i++) {
       var img = imgs[i];
       if (img.getAttribute('data-pal-swapped')) continue;

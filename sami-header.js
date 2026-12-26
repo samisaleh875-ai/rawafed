@@ -263,13 +263,28 @@
     // ٢) زر الألوان: أيقونة لوحة ألوان SVG حقيقية (كان بيحط أيقونة الموقع فبتطلع مربع غامق برمز غريب)
     var cb = h.querySelector('[data-sami-colors], #stdColors, #colorBtn');
     if (cb) {
-      if (!cb.querySelector('img.sami-cb-img')) {
+      if (!cb.querySelector('svg.sami-pal-ico')) {
         cb.innerHTML = '';
-        var cimg2 = document.createElement('img');
-        cimg2.className = 'sami-cb-img';
-        cimg2.src = ICON; cimg2.alt = '';
-        cimg2.setAttribute('style', 'display:block;width:24px;height:24px;border-radius:50%;object-fit:cover');
-        cb.appendChild(cimg2);
+        /* أيقونة البالِت بالأربع ألوان الفعلية للثيم (٢٦ ديسمبر ٢٠٢٦ — موافقة سامي) */
+        var NS = 'http://www.w3.org/2000/svg';
+        var pal = document.createElementNS(NS, 'svg');
+        pal.setAttribute('class', 'sami-pal-ico');
+        pal.setAttribute('viewBox', '0 0 24 24');
+        pal.setAttribute('width', '24'); pal.setAttribute('height', '24');
+        pal.setAttribute('aria-hidden', 'true'); pal.setAttribute('focusable', 'false');
+        pal.setAttribute('style', 'display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round');
+        var ring = document.createElementNS(NS, 'circle');
+        ring.setAttribute('cx', '12'); ring.setAttribute('cy', '12'); ring.setAttribute('r', '8.4');
+        pal.appendChild(ring);
+        var PALC = ['#8a5a30', '#b3893f', '#0b5a46', '#17607e'];
+        var PALP = [[8.6, 8.6], [15.4, 8.6], [8.6, 15.4], [15.4, 15.4]];
+        for (var pi = 0; pi < 4; pi++) {
+          var d = document.createElementNS(NS, 'circle');
+          d.setAttribute('cx', PALP[pi][0]); d.setAttribute('cy', PALP[pi][1]); d.setAttribute('r', '1.85');
+          d.setAttribute('fill', PALC[pi]); d.setAttribute('stroke', 'none');
+          pal.appendChild(d);
+        }
+        cb.appendChild(pal);
         cb.setAttribute('aria-label', 'لون الموقع');
         cb.setAttribute('title', 'الألوان');
       }
