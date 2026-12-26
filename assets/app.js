@@ -208,7 +208,7 @@ function initShare(){
       '<div class="shrow">'+
       '<button type="button" class="shcopy">'+L.copy+'</button>'+
       '<a class="wa" href="https://wa.me/?text='+ut+'" target="_blank" rel="noopener">'+L.wa+'</a>'+
-      '<a class="tg" href="https://t.me/share/url?url='+u+'&text='+t+'" target="_blank" rel="noopener">✈ '+L.tg+'</a>'+
+      '<a class="tg" href="https://t.me/share/url?url='+u+'&text='+t+'" target="_blank" rel="noopener">'+L.tg+'</a>'+
       '<a class="fb" href="https://www.facebook.com/sharer/sharer.php?u='+u+'" target="_blank" rel="noopener">'+L.fb+'</a>'+
       '<a class="xx" href="https://twitter.com/intent/tweet?url='+u+'&text='+t+'" target="_blank" rel="noopener">'+L.x+'</a>'+
       '</div><button type="button" class="shclose">'+L.close+'</button></div>';
