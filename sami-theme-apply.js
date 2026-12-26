@@ -44,8 +44,7 @@
   }
   function tryMount() {
     var host = document.querySelector('.sh-tools') || document.querySelector('header .tools') ||
-               document.querySelector('header .top-in') || document.querySelector('header.site') ||
-               document.querySelector('header');
+               document.querySelector('header .top-in') || document.querySelector('header.site');
     if (!host) return false;
     var slot = document.getElementById('accessibility-slot');
     if (!slot) {
@@ -54,14 +53,23 @@
       slot.className = 'a11y-slot';
     }
     if (slot.parentElement !== host && !host.contains(slot) && !slot.contains(host)) host.appendChild(slot);
-    if (!done) setTimeout(ensureScript, 400);
-    return true;
+    return slot.parentElement === host;
   }
-  if (!tryMount()) {
-    var n = 0;
-    var t = setInterval(function () {
-      n++;
-      if (tryMount() || n > 40) clearInterval(t);
-    }, 150);
+  function loadA11y() {
+    if (document.querySelector('sami-a11y') || document.querySelector('script[data-a11y]')) return;
+    var s = document.createElement('script');
+    s.src = '/rawafed/sami-a11y.js?v=20261226a11y4';
+    s.defer = true;
+    s.setAttribute('data-mount', 'accessibility-slot');
+    s.setAttribute('data-a11y', '1');
+    (document.body || document.head).appendChild(s);
   }
+  /* بنفضل نحاول لحد ما السلوت تبقى جوه صف الأدوات فعلًا — مش أول ما نلاقي أي هيدر،
+     لأن sami-header.js بيعيد بناء الهيدر بعدنا وبيضيّع السلوت. */
+  var n = 0;
+  var t = setInterval(function () {
+    n++;
+    if (tryMount()) { clearInterval(t); loadA11y(); }
+    else if (n > 40) clearInterval(t);
+  }, 150);
 })();
