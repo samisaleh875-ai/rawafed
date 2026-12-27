@@ -23,6 +23,8 @@ class PathAudit(HTMLParser):
             # Ignore protocol-relative URLs, fragments, and non-root-relative values.
             if value.startswith("/") and not value.startswith("//") and not value.startswith(BASE):
                 self.errors.append((tag, name, value[:180]))
+            if tag == "meta" and name == "http-equiv" and value.lower() == "content-security-policy-report-only":
+                self.errors.append((tag, name, "Report-Only لا يعمل داخل meta؛ يلزم ترويسة HTTP"))
 
 def main():
     root = Path(sys.argv[1] if len(sys.argv) > 1 else "out")
