@@ -74,7 +74,7 @@
     for (var i = 0; i < PALETTES.length; i++) {
       var p = PALETTES[i];
       html += '<button type="button" class="rf-swatch" data-rf-set="' + p.id + '" aria-pressed="false" title="' + (EN ? p.en : p.ar) + '">' +
-        '<span class="rf-dot" style="--rf-swatch-color:' + p.b + ';background:' + p.b + '" aria-hidden="true"></span>' +
+        '<span class="rf-dot" style="--rf-swatch-color:' + p.b + ';--rf-swatch-accent:' + p.c + ';background:' + p.b + '" aria-hidden="true"></span>' +
         '<span>' + (EN ? p.en : p.ar) + '</span></button>';
     }
     html += '</div><div class="rf-panel__row">' +
