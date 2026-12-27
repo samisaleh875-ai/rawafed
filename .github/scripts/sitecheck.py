@@ -67,7 +67,7 @@ def check_site(name, path):
         if hosts:
             res["warnings"].append("لينكات كلاود فلير: " + ", ".join(hosts[:5]))
     # آلية الثيم: يا data-jn-* (جَنَّة) يا sami-colors (باقي المواقع)
-    has_theme = bool(re.search(r'data-jn-(dark|theme)|sami-colors\.(js|css)|data-site=', html))
+    has_theme = bool(re.search(r'data-jn-(dark|theme)|sami-colors\.(js|css)|data-site=|data-rf=|rf-system\.(js|css)', html))
     if not has_theme:
         _, css = get(BASE + path + "sami-colors.css")
         has_theme = "data-jn-dark" in (css or "") or "data-jn-theme" in (css or "")
