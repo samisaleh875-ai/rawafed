@@ -85,3 +85,70 @@ html[dir="ltr"] .logo{direction:rtl;unicode-bidi:isolate}
 
 .chip.c-lic{background:#eef2ff;color:#3730a3;border:1px solid #c7d2fe}
 .p-byok{color:var(--ok);background:var(--okbg)}
+
+
+/* ==========================================================
+   Bawsala modern interface layer — responsive, RF-token aware
+   Applied to every AI category without changing catalog data.
+   ========================================================== */
+html[data-rf] .ahero{padding:34px 0 22px;text-align:start;isolation:isolate}
+html[data-rf] .ahero:before{width:620px;height:420px;filter:blur(55px);opacity:.55;background:radial-gradient(ellipse,#1d75b5 0%,rgba(29,117,181,.18) 42%,transparent 70%);top:-240px;inset-inline-start:-180px}
+html[data-rf] .ahero.small{margin:20px auto 16px;width:min(1180px,100% - 2.2rem);padding:clamp(24px,4vw,42px);border:1px solid color-mix(in srgb,var(--rf-accent) 40%,var(--rf-line));border-radius:26px;background:radial-gradient(ellipse at 88% 0,rgba(41,145,215,.25),transparent 48%),linear-gradient(125deg,#071b34 0%,#0c3155 58%,#0a203a 100%);box-shadow:0 22px 54px rgba(3,15,31,.24),inset 0 1px rgba(255,255,255,.12);overflow:hidden}
+html[data-rf] .ahero.small:before{inset-inline-start:auto;inset-inline-end:-130px;top:-280px;background:radial-gradient(circle,rgba(74,176,255,.34),transparent 68%);opacity:1}
+html[data-rf] .ahero.small .wrap{width:100%;max-width:none}
+html[data-rf] .ahero.small .acrumbs{color:#b6cce1;font-size:.9rem;margin-bottom:12px}
+html[data-rf] .ahero.small .acrumbs a{color:#91d4ff}
+html[data-rf] .ahero.small h1{color:#fff!important;font-size:clamp(2rem,4.5vw,3.25rem);line-height:1.25;margin:0 0 12px;max-width:900px}
+html[data-rf] .ahero.small h1 em{font-style:normal;color:#8bd1ff;background:none;-webkit-text-fill-color:currentColor;text-shadow:0 0 26px rgba(75,173,255,.22)}
+html[data-rf] .ahero.small .asub{color:#d1e1f2;font-size:clamp(1rem,1.8vw,1.14rem);max-width:850px;line-height:1.95;margin:0}
+html[data-rf] .ahero.small .atrust{justify-content:flex-start;gap:9px;margin-top:20px}
+html[data-rf] .ahero.small .atrust span{background:rgba(3,19,38,.48);border:1px solid rgba(144,199,244,.27);color:#e4f2ff;border-radius:999px;padding:7px 13px;font-size:.84rem}
+html[data-rf] .wrap{width:min(1180px,100% - 2.2rem)}
+html[data-rf] .atoolbar{border:1px solid var(--rf-line);border-radius:20px;padding:16px;margin:18px 0 20px;background:var(--rf-surface);box-shadow:var(--rf-shadow)}
+html[data-rf] .asearch input{min-height:54px;background:var(--rf-bg-2);color:var(--rf-ink);border:1.5px solid var(--rf-line-2);border-radius:15px;box-shadow:none;font-size:1rem}
+html[data-rf] .asearch input:focus{border-color:#258acb;box-shadow:0 0 0 4px rgba(37,138,203,.14)}
+html[data-rf] .fchip{background:var(--rf-surface-2);color:var(--rf-ink-2);border:1px solid var(--rf-line);border-radius:999px;padding:8px 14px;font-size:.88rem}
+html[data-rf] .fchip.on{background:#0d5d91;border-color:#0d5d91;color:#fff}
+html[data-rf] .agrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+html[data-rf] .atool{position:relative;isolation:isolate;overflow:hidden;min-width:0;padding:19px;border-radius:20px;background:linear-gradient(155deg,var(--rf-surface),var(--rf-surface-2));border:1px solid var(--rf-line);box-shadow:var(--rf-shadow);gap:12px;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+html[data-rf] .atool:before{content:"";position:absolute;z-index:-1;inset-inline-end:-60px;top:-80px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(44,151,220,.12),transparent 70%);pointer-events:none}
+html[data-rf] .atool:hover{transform:translateY(-4px);border-color:color-mix(in srgb,#258acb 45%,var(--rf-line));box-shadow:var(--rf-shadow-lg)}
+html[data-rf] .ahead{align-items:center;gap:8px}
+html[data-rf] .ahead h3{font-size:1.2rem;line-height:1.4;margin:0;min-width:0}
+html[data-rf] .ahead h3 a{color:var(--rf-ink);overflow-wrap:anywhere}
+html[data-rf] .aprice{font-size:.78rem;padding:5px 10px;border:1px solid transparent}
+html[data-rf] .ablurb{font-size:.96rem;line-height:1.9;color:var(--rf-ink-2)}
+html[data-rf] .achips{gap:7px}
+html[data-rf] .chip{font-size:.78rem;padding:5px 10px;border-radius:999px}
+html[data-rf] .alinks{margin-top:auto;padding-top:5px}
+html[data-rf] .abtn{border-radius:12px;padding:9px 14px;font-size:.86rem}
+html[data-rf] .abtn.primary{background:linear-gradient(135deg,#126ba4,#0c4d7d);box-shadow:0 7px 18px rgba(12,77,125,.18)}
+html[data-rf] .abtn.ghost{border-color:var(--rf-line-2);background:var(--rf-surface);color:var(--rf-ink-2)}
+html[data-rf] .acat{margin:28px 0 8px}
+html[data-rf] .acathead{align-items:center;margin-bottom:14px}
+html[data-rf] .acathead h2{font-size:clamp(1.3rem,2.5vw,1.7rem);margin:0}
+html[data-rf] .acathead h2 a{color:var(--rf-ink)}
+html[data-rf] .acathead p{font-size:.95rem;color:var(--rf-muted)}
+html[data-rf] .acount{background:rgba(28,128,190,.11);color:#1476ad;border:1px solid rgba(28,128,190,.18);padding:5px 12px}
+html[data-rf] .anote{border-radius:20px;padding:22px;margin:30px 0 12px;background:var(--rf-surface-2);border:1px solid var(--rf-line);box-shadow:var(--rf-shadow)}
+html[data-rf] .anote h2{font-size:1.25rem}
+html[data-rf] .anote li,html[data-rf] .anote p{font-size:.95rem;line-height:1.95;color:var(--rf-ink-2)}
+html[data-rf] .aothers{padding:18px;border-radius:18px;background:var(--rf-surface-2);border:1px solid var(--rf-line)}
+html[data-rf] .aothers h2{font-size:1.2rem}
+html[data-rf] .aothers a{display:inline-flex;margin:4px 6px 4px 0;padding:7px 11px;border:1px solid var(--rf-line);border-radius:999px;background:var(--rf-surface);font-size:.86rem}
+html[data-rf] .aempty{border:1px solid var(--rf-line);border-radius:16px;padding:18px}
+html[data-rf] footer.site{border-top:1px solid rgba(255,255,255,.1)}
+@media(max-width:720px){
+ html[data-rf] .ahero.small{width:calc(100% - 22px);margin:12px auto;padding:23px 18px;border-radius:20px}
+ html[data-rf] .ahero.small h1{font-size:clamp(1.75rem,7vw,2.35rem)}
+ html[data-rf] .ahero.small .asub{font-size:.98rem}
+ html[data-rf] .agrid{grid-template-columns:1fr;gap:11px}
+ html[data-rf] .atool{padding:16px;border-radius:17px}
+ html[data-rf] .ahead h3{font-size:1.08rem}
+ html[data-rf] .ablurb{font-size:.94rem}
+ html[data-rf] .atoolbar{padding:12px;border-radius:16px}
+ html[data-rf] .asearch{flex-direction:column;align-items:stretch}
+ html[data-rf] .acountlive{margin-inline-start:0}
+ html[data-rf] .alinks .abtn{flex:1;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){html[data-rf] .atool{transition:none}}
