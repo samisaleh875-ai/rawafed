@@ -17,3 +17,8 @@ npx wrangler pages deploy . --project-name rawafed-dio --branch main
 ```
 
 مشروع `rawafed` على نفس الحساب موقع تاني خالص. متستخدمهوش.
+
+## أمان
+
+- صفحات `sanad/` و`projects/` فيها ميتا Content-Security-Policy وreferrer (أُضيفت 2026-12-27).
+- أي صفحة جديدة تتنشر من غير الميتا دي لازم تتضاف قبل النشر.
