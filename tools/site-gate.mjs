@@ -281,7 +281,8 @@ for (const site of targets) {
 /* ---------- فحص sw.js لكل موقع مرة واحدة ---------- */
 const swFiles = [];
 for (const site of targets) {
-  const u = new URL('/sw.js', site.url).href;
+  const base = site.url.endsWith('/') ? site.url : site.url + '/';
+  const u = new URL('sw.js', base).href;
   try {
     const res = await fetch(u, { redirect: 'follow' });
     if (res.ok) {
