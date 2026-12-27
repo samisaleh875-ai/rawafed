@@ -56,6 +56,8 @@ jobs:
           if [ -f out/index.html ]; then :; fi
           touch out/.nojekyll
           echo "ملفات: $(find out -type f | wc -l)"
+      - name: تدقيق مسارات جميع صفحات HTML بعد تهيئة GitHub Pages
+        run: python3 tools/check-project-base.py out
       - name: فحص صياغة كل JS قبل النشر
         run: |
           set -euo pipefail
