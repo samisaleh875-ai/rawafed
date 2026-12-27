@@ -152,3 +152,60 @@ html[data-rf] footer.site{border-top:1px solid rgba(255,255,255,.1)}
  html[data-rf] .alinks .abtn{flex:1;text-align:center}
 }
 @media(prefers-reduced-motion:reduce){html[data-rf] .atool{transition:none}}
+
+
+/* Main 242-tool directory: premium discovery layout */
+html[data-rf] .hero{position:relative;isolation:isolate;overflow:hidden;margin:20px auto 18px;width:min(1180px,100% - 2.2rem);padding:clamp(28px,5vw,54px);border:1px solid rgba(123,191,240,.32);border-radius:26px;background:radial-gradient(ellipse at 12% 0,rgba(36,146,220,.3),transparent 48%),linear-gradient(120deg,#071a32,#0b3153 58%,#081e38);box-shadow:0 22px 54px rgba(3,15,31,.24)}
+html[data-rf] .hero .wrap{width:100%;max-width:none}
+html[data-rf] .hero .acrumbs{color:#b6cce1}
+html[data-rf] .hero .acrumbs a{color:#91d4ff}
+html[data-rf] .hero h1{color:#fff!important;font-size:clamp(2rem,5vw,3.4rem);margin:10px 0}
+html[data-rf] .hero h1 em{font-style:normal;color:#8bd1ff;background:none;-webkit-text-fill-color:currentColor}
+html[data-rf] .hero p{color:#d1e1f2;font-size:1.08rem;max-width:800px}
+html[data-rf] .atrust.plain{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+html[data-rf] .atrust.plain span{background:rgba(3,19,38,.48);border:1px solid rgba(144,199,244,.27);color:#e4f2ff;border-radius:999px;padding:7px 13px;font-size:.85rem}
+html[data-rf] .guidebar{position:relative;margin:16px 0 20px;padding:14px;border:1px solid var(--rf-line);border-radius:19px;background:var(--rf-surface);box-shadow:var(--rf-shadow)}
+html[data-rf] .fbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+html[data-rf] .fbtn{border:0;border-radius:12px;padding:11px 20px;background:linear-gradient(135deg,#126ba4,#0c4d7d);color:white;font:inherit;font-weight:800;cursor:pointer}
+html[data-rf] .fbadge{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-inline-start:8px;border-radius:50%;background:#e8bd6d;color:#17283a;font-size:.75rem}
+html[data-rf] .gactive{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+html[data-rf] .gsum{color:var(--rf-muted);font-size:.9rem}
+html[data-rf] .gclear{border:1px solid var(--rf-line);background:var(--rf-surface-2);color:var(--rf-ink);border-radius:9px;padding:5px 10px;font:inherit;font-size:.82rem;cursor:pointer}
+html[data-rf] .gcount{margin:12px 0 0;color:var(--rf-muted);font-weight:700;font-size:.9rem}
+html[data-rf] .fbg{display:none;position:fixed;inset:0;z-index:940;background:rgba(3,12,25,.58);backdrop-filter:blur(4px)}
+html[data-rf] .fbg.on{display:block}
+html[data-rf] .fpanel{position:fixed;z-index:950;inset:50% auto auto 50%;transform:translate(-50%,-46%) scale(.98);opacity:0;pointer-events:none;width:min(760px,calc(100vw - 24px));max-height:min(82vh,760px);overflow:auto;padding:18px;border-radius:22px;border:1px solid var(--rf-line);background:var(--rf-surface);box-shadow:0 30px 90px rgba(0,0,0,.38);transition:opacity .18s,transform .18s}
+html[data-rf] .fpanel.open{opacity:1;pointer-events:auto;transform:translate(-50%,-50%) scale(1)}
+html[data-rf] .fphead{display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:1.2rem;margin-bottom:14px}
+html[data-rf] .fpclose{border:0;border-radius:10px;background:#0d5d91;color:#fff;padding:8px 16px;font:inherit;font-weight:800;cursor:pointer}
+html[data-rf] .fgroup{padding:12px 0;border-top:1px solid var(--rf-line)}
+html[data-rf] .fghead{display:flex;align-items:center;justify-content:space-between;font-weight:800;cursor:pointer}
+html[data-rf] .frow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+html[data-rf] .fchip,html[data-rf] .ftog{border:1px solid var(--rf-line);border-radius:999px;padding:8px 12px;background:var(--rf-surface-2);color:var(--rf-ink-2);font:inherit;font-size:.85rem;cursor:pointer}
+html[data-rf] .fchip b{font-size:.76rem;opacity:.75;margin-inline-start:4px}
+html[data-rf] .fchip.on,html[data-rf] .ftog.on{background:#0d5d91;border-color:#0d5d91;color:#fff}
+html[data-rf] .ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+html[data-rf] .gcard{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;gap:11px;min-width:0;min-height:220px;padding:18px;border-radius:19px;border:1px solid var(--rf-line);background:linear-gradient(155deg,var(--rf-surface),var(--rf-surface-2));box-shadow:var(--rf-shadow);transition:transform .2s,border-color .2s,box-shadow .2s}
+html[data-rf] .gcard:before{content:"";position:absolute;z-index:-1;inset-inline-end:-55px;top:-75px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(35,145,220,.14),transparent 70%)}
+html[data-rf] .gcard:hover{transform:translateY(-4px);border-color:rgba(35,145,220,.5);box-shadow:var(--rf-shadow-lg)}
+html[data-rf] .gcard h3{margin:0;font-size:1.12rem}
+html[data-rf] .gcard h3 a{color:var(--rf-ink)}
+html[data-rf] .gblurb{margin:0;color:var(--rf-muted);font-size:.91rem;line-height:1.8;flex:1}
+html[data-rf] .gchips{display:flex;flex-wrap:wrap;gap:6px}
+html[data-rf] .gp,html[data-rf] .gc{border-radius:999px;padding:4px 9px;font-size:.73rem;font-weight:800;background:var(--rf-bg-2);color:var(--rf-ink-2);border:1px solid var(--rf-line)}
+html[data-rf] .gp.p-free,html[data-rf] .gc.ok{background:rgba(45,137,94,.12);color:#25815a;border-color:rgba(45,137,94,.2)}
+html[data-rf] .gp.p-paid,html[data-rf] .gc.no{background:rgba(181,83,66,.1);color:#b25342;border-color:rgba(181,83,66,.2)}
+html[data-rf] .glinks{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}
+html[data-rf] .gbtn{display:inline-flex;align-items:center;justify-content:center;border-radius:10px;padding:8px 11px;background:#0d5d91;color:#fff!important;font-size:.8rem;font-weight:800;text-decoration:none}
+html[data-rf] .gbtn.ghost{background:transparent;border:1px solid var(--rf-line-2);color:var(--rf-ink)!important}
+html[data-rf] .earnlink a{color:#1476ad}
+@media(max-width:640px){
+ html[data-rf] .hero{width:calc(100% - 22px);margin:12px auto;padding:24px 18px;border-radius:20px}
+ html[data-rf] .hero h1{font-size:2rem}
+ html[data-rf] .hero p{font-size:.97rem}
+ html[data-rf] .guidebar{padding:11px;border-radius:15px}
+ html[data-rf] .ggrid{grid-template-columns:1fr;gap:10px}
+ html[data-rf] .gcard{min-height:0;padding:16px;border-radius:16px}
+ html[data-rf] .glinks .gbtn{flex:1;text-align:center}
+ html[data-rf] .fpanel{padding:14px;border-radius:18px}
+}
