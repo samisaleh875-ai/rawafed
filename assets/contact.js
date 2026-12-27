@@ -5,10 +5,9 @@
   var serviceField = document.getElementById('cService');
   var status = document.getElementById('sent');
   var sendButton = document.getElementById('sendBtn');
-  if (!form) return;
   var params = new URLSearchParams(window.location.search);
   var requestedService = params.get('service');
-  if (requestedService && serviceField) serviceField.value = requestedService.slice(0, 160);
+  if (form && requestedService && serviceField) serviceField.value = requestedService.slice(0, 160);
 
   document.addEventListener('click', function (event) {
     var button = event.target && event.target.closest ? event.target.closest('[data-order]') : null;
@@ -16,11 +15,17 @@
     var service = (button.getAttribute('data-order') || button.textContent || '').trim().slice(0, 160);
     if (!service) return;
     event.preventDefault();
+    if (!form) {
+      window.location.href = '/index.html?service=' + encodeURIComponent(service) + '#contact';
+      return;
+    }
     if (serviceField) serviceField.value = service;
     form.scrollIntoView({ behavior: 'smooth', block: 'start' });
     var nameField = document.getElementById('cName');
     if (nameField) window.setTimeout(function () { nameField.focus({ preventScroll: true }); }, 350);
   }, true);
+
+  if (!form) return;
 
   function setStatus(message) { if (status) status.textContent = message; }
   function post(url, payload) {
