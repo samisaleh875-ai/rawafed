@@ -58,6 +58,14 @@ jobs:
           echo "ملفات: $(find out -type f | wc -l)"
       - name: تدقيق مسارات جميع صفحات HTML بعد تهيئة GitHub Pages
         run: python3 tools/check-project-base.py out
+      - name: تدقيق الروابط والموارد المحلية في جميع الصفحات
+        run: python3 tools/check-local-links.py out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: local-link-report
+          path: local-link-report.json
+          if-no-files-found: ignore
       - name: فحص صياغة كل JS قبل النشر
         run: |
           set -euo pipefail
