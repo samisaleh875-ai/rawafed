@@ -4,7 +4,7 @@ try { if (navigator.serviceWorker) { navigator.serviceWorker.register = function
 var IDX=null, IDXQ={};
 function norm(s){return (s||'').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[ًٌٍَُِّْ]/g,'');}
 function loadIdx(cb,lang){if(IDX)return cb(IDX);if(IDXQ[lang]){IDXQ[lang].push(cb);return;}
-  IDXQ[lang]=[cb];fetch('/data/tools-'+lang+'.json').then(function(r){return r.json();}).then(function(d){IDX=d;IDXQ[lang].forEach(function(f){f(d);});IDXQ[lang]=[];});}
+  IDXQ[lang]=[cb];fetch('/rawafed/data/tools-'+lang+'.json').then(function(r){return r.json();}).then(function(d){IDX=d;IDXQ[lang].forEach(function(f){f(d);});IDXQ[lang]=[];});}
 
 /* ---------- theme ---------- */
 function themeSet(t){
@@ -280,7 +280,7 @@ document.addEventListener('DOMContentLoaded',function(){initMBar();initSearchHin
     try{
       var lang=(document.documentElement.lang||'ar').slice(0,2);
       if(!lang) return;
-      fetch('/data/tools-'+lang+'.json',{cache:'force-cache'}).catch(function(){});
+      fetch('/rawafed/data/tools-'+lang+'.json',{cache:'force-cache'}).catch(function(){});
     }catch(e){}
   }
   function arm(){
