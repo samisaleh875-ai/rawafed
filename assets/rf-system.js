@@ -16,7 +16,7 @@
     { id: 'sand',      ar: 'رملي',       en: 'Sand',      a: '#f7f0e0', b: '#4a3a26', c: '#b07a2e' },
     { id: 'olive',     ar: 'زيتوني',     en: 'Olive',     a: '#f4f6ec', b: '#3f5233', c: '#6d8a3a' },
     { id: 'plum',      ar: 'برقوقي',     en: 'Plum',      a: '#f8f1f7', b: '#4a2b46', c: '#8e4b7a' },
-    { id: 'night',     ar: 'ليلي',       en: 'Night',     a: '#0d1b1f', b: '#0a2f38', c: '#d9b978' }
+    { id: 'royal', ar: 'أزرق ملكي', en: 'Royal Blue', a: '#eef3fb', b: '#163f72', c: '#c49a4a' }
   ];
   var PAL_IDS = PALETTES.map(function (p) { return p.id; });
   var DEFAULT_PAL = 'rawafed';
