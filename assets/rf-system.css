@@ -960,3 +960,14 @@ html[data-rf] .rf-pillbtn{min-height:46px;font-size:.9rem}
 html[data-rf] [data-rf-colors-btn] svg{width:22px;height:22px}
 html[data-rf] [data-rf-colors-btn] img{display:none}
 @media(max-width:480px){html[data-rf] .rf-panel{top:70px;inset-inline-start:12px;width:calc(100vw - 24px)}html[data-rf] .rf-swatch{min-height:72px}}
+
+
+/* Palette panel: clear two-tone previews and keyboard accessibility */
+html[data-rf] .rf-dot{position:relative;isolation:isolate;overflow:hidden;background:var(--rf-swatch-color,var(--rf-brand));}
+html[data-rf] .rf-dot::after{content:"";position:absolute;inset:auto 3px 3px auto;width:11px;height:11px;border-radius:50%;background:var(--rf-swatch-accent,var(--rf-accent));border:2px solid rgba(255,255,255,.9);box-shadow:0 1px 3px rgba(0,0,0,.22)}
+html[data-rf] .rf-swatch:focus-visible,
+html[data-rf] .rf-panel__close:focus-visible,
+html[data-rf] .rf-pillbtn:focus-visible,
+html[data-rf] [data-rf-colors-btn]:focus-visible{outline:3px solid var(--rf-accent);outline-offset:3px}
+html[data-rf] .rf-panel{max-height:min(82vh,560px);overflow-y:auto;overscroll-behavior:contain}
+@media(prefers-reduced-motion:reduce){html[data-rf] .rf-panel,html[data-rf] .rf-swatch{transition:none!important}html[data-rf] .rf-swatch:hover{transform:none}}
