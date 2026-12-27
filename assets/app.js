@@ -49,7 +49,7 @@ function searchUI(inpId,resId,lang){
     res.style.width=w+'px';res.style.left=l+'px';res.style.top=(r.bottom+8)+'px';
   }
   function paint(){
-    var foot='<a class="seeall" href="/search/?q='+encodeURIComponent(inp.value.trim())+'">شوف كل النتائج ←</a>';
+    var foot='<a class="seeall" href="/rawafed/search/?q='+encodeURIComponent(inp.value.trim())+'">شوف كل النتائج ←</a>';
     if(!hits.length){res.innerHTML='<div class="none">—</div>'+foot;return;}
     res.innerHTML=hits.map(function(t,i){
       var cat=esc(t.c||''),pr=esc(t.p||'');
@@ -247,7 +247,7 @@ function initInstall(){
   b.hidden=false;
   b.addEventListener('click',function(){
     if(_deferred){_deferred.prompt();_deferred.userChoice.then(function(){_deferred=null;b.hidden=true;});}
-    else{location.href='/download/';}
+    else{location.href='/rawafed/download/';}
   });
 }
 document.addEventListener('DOMContentLoaded',initInstall);
