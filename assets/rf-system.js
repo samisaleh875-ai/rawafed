@@ -46,6 +46,8 @@
       b.setAttribute('aria-pressed', m === 'dark' ? 'true' : 'false');
       b.setAttribute('aria-label', m === 'dark' ? T.light : T.dark);
       b.setAttribute('title', m === 'dark' ? T.light : T.dark);
+      var label = b.querySelector('[data-rf-mode-label]');
+      if (label) label.textContent = m === 'dark' ? T.light : T.dark;
       var sun = b.querySelector('[data-ic-sun]'), moon = b.querySelector('[data-ic-moon]');
       if (sun && moon) { sun.style.display = m === 'dark' ? 'block' : 'none'; moon.style.display = m === 'dark' ? 'none' : 'block'; }
     }
@@ -325,7 +327,7 @@
     setPalette(savedP); setMode(savedM);
 
     var panel = buildPanel();
-    if (panel) setPalette(savedP);
+    if (panel) { setPalette(savedP); setMode(savedM); }
 
     document.addEventListener('click', function (e) {
       var t = e.target;
