@@ -212,7 +212,7 @@ details.faq p{margin:0;padding:0 16px 16px;color:var(--ink-soft);line-height:1.9
   if (plan) {
     var today = new Date(); var start = today.getDate();
     var h = '';
-    for (var i = 0; i < 7; i++) {
+    for (var i = 0; i < 30; i++) {
       var it = IDEAS[(start + i) % IDEAS.length];
       h += '<div class="card mk-day"><span class="n">' + ard(i + 1) + '</span><span><b>' + it.t + '</b><br><span class="mk-cost">' + it.c + '</span></span></div>';
     }
