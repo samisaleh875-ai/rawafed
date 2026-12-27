@@ -11,14 +11,15 @@
   var HTML = document.documentElement;
   var LS_P = 'rf.palette', LS_M = 'rf.mode';
   var PALETTES = [
-    { id: 'sky',     ar: 'سماوي',   en: 'Sky',     a: '#eaf5fc', b: '#1b6d8c', c: '#0f4a63' },
-    { id: 'blue',    ar: 'أزرق',    en: 'Blue',    a: '#eef3fb', b: '#2b5fa8', c: '#163a6b' },
-    { id: 'gold',    ar: 'ذهبي',    en: 'Gold',    a: '#fbf5e6', b: '#b3893f', c: '#6b4a12' },
-    { id: 'emerald', ar: 'زمردي',  en: 'Emerald', a: '#f0f7f2', b: '#0d6b52', c: '#073f32' },
-    { id: 'bronze',  ar: 'برونزي',  en: 'Bronze',  a: '#f7f1e6', b: '#8a5a30', c: '#5b3d1f' }
+    { id: 'rawafed',   ar: 'هوية روافد', en: 'Rawafed',   a: '#faf6ec', b: '#0e4b57', c: '#a9824c' },
+    { id: 'turquoise', ar: 'تركوازي',    en: 'Turquoise', a: '#eef8f7', b: '#0b5563', c: '#0f8b8d' },
+    { id: 'sand',      ar: 'رملي',       en: 'Sand',      a: '#f7f0e0', b: '#4a3a26', c: '#b07a2e' },
+    { id: 'olive',     ar: 'زيتوني',     en: 'Olive',     a: '#f4f6ec', b: '#3f5233', c: '#6d8a3a' },
+    { id: 'plum',      ar: 'برقوقي',     en: 'Plum',      a: '#f8f1f7', b: '#4a2b46', c: '#8e4b7a' },
+    { id: 'night',     ar: 'ليلي',       en: 'Night',     a: '#0d1b1f', b: '#0a2f38', c: '#d9b978' }
   ];
   var PAL_IDS = PALETTES.map(function (p) { return p.id; });
-  var DEFAULT_PAL = 'sky';
+  var DEFAULT_PAL = 'rawafed';
   var LANG = (HTML.getAttribute('lang') || 'ar').slice(0, 2);
   var EN = LANG === 'en';
   var T = EN ? {
@@ -71,7 +72,7 @@
     for (var i = 0; i < PALETTES.length; i++) {
       var p = PALETTES[i];
       html += '<button type="button" class="rf-swatch" data-rf-set="' + p.id + '" aria-pressed="false" title="' + (EN ? p.en : p.ar) + '">' +
-        '<span class="rf-dot" style="background:linear-gradient(140deg,' + p.a + ' 0 34%,' + p.b + ' 34% 67%,' + p.c + ' 67%)"></span>' +
+        '<span class="rf-dot" style="--rf-swatch-color:' + p.b + ';background:' + p.b + '" aria-hidden="true"></span>' +
         '<span>' + (EN ? p.en : p.ar) + '</span></button>';
     }
     html += '</div><div class="rf-panel__row">' +
