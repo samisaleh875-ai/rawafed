@@ -2,9 +2,9 @@
   "name": "بوصلة — دليل أدوات الذكاء الاصطناعي",
   "short_name": "بوصلة",
   "description": "دليل عربي لأدوات الذكاء الاصطناعي: 503 أداة مشروحة بحدود خططها المجانية، بتسع لغات.",
-  "id": "/tools/",
-  "start_url": "/tools/",
-  "scope": "/tools/",
+  "id": "/rawafed/tools/",
+  "start_url": "/rawafed/tools/",
+  "scope": "/rawafed/tools/",
   "display": "standalone",
   "display_override": [
     "standalone",
@@ -22,25 +22,25 @@
   ],
   "icons": [
     {
-      "src": "/brand/bawsala-v1/icon-192.png",
+      "src": "/rawafed/brand/bawsala-v1/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/brand/bawsala-v1/icon-512.png",
+      "src": "/rawafed/brand/bawsala-v1/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/brand/bawsala-v1/icon-maskable-192.png",
+      "src": "/rawafed/brand/bawsala-v1/icon-maskable-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/brand/bawsala-v1/icon-maskable-512.png",
+      "src": "/rawafed/brand/bawsala-v1/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -49,15 +49,15 @@
   "shortcuts": [
     {
       "name": "أدوات مميزة",
-      "url": "/featured/"
+      "url": "/rawafed/tools/featured/"
     },
     {
       "name": "قارن الأدوات",
-      "url": "/compare/"
+      "url": "/rawafed/tools/compare/"
     },
     {
       "name": "التصنيفات",
-      "url": "/#cats"
+      "url": "/rawafed/tools/#cats"
     }
   ]
 }
