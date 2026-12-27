@@ -43,7 +43,7 @@ jobs:
                   s = s.replace(OLD, NEW)
               s = re.sub(r'(href|src|action|content|data-[a-z-]+)="/(?!/|rawafed/)', r'\1="' + P + '/', s)
               s = re.sub(r'url\(/(?!/|rawafed/)', 'url(' + P + '/', s)
-              s = re.sub(r"(['\"`])/(?!/|rawafed/)([A-Za-z0-9_.-]+)", r"\1" + P + r"/\2", s)
+              s = re.sub(r"(?<![\\/])(['\"`])/(?!/|rawafed/)([A-Za-z0-9_.-]+)", r"\1" + P + r"/\2", s)
               # Normalize theme cache keys and the legacy palette default across all sections.
               s = re.sub(r'(rf-system\.(?:css|js)\?v=)v[0-9]+', r'\1v4', s)
               s = re.sub(r'''(localStorage\.getItem\(["']rf\.palette["']\)\s*\|\|\s*)["']sky["']''', r'\1"rawafed"', s)
