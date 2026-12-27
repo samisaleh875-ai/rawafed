@@ -59,7 +59,7 @@
   function renderSaved(){
     var items=read(),count=$('#rfSavedCount'),list=$('#rfSavedList');if(count)count.textContent=ar(items.length);if(!list)return;
     if(!items.length){list.innerHTML='<p class="rf-live__empty">لم تحفظ فرصًا بعد. استخدم زر «احفظ الفرصة» بجوار أي فرصة للعودة إليها لاحقًا.</p>';return}
-    list.innerHTML=items.map(function(x,i){return '<div class="rf-live__saved-item"><a href="'+String(x.url).replace(/"/g,'&quot;')+'">'+esc(clean(x.title))+'</a><button type="button" class="rf-live__remove" data-remove="'+i+'">إزالة</button></div>'}).join('');
+    list.innerHTML=items.map(function(x,i){return '<div class="rf-live__saved-item"><a href="'+esc(x.url)+'">'+esc(clean(x.title))+'</a><button type="button" class="rf-live__remove" data-remove="'+i+'">إزالة</button></div>'}).join('');
     $$('[data-remove]',list).forEach(function(b){b.addEventListener('click',function(){var a=read();a.splice(Number(b.dataset.remove),1);write(a);renderSaved();$$('#jobs .card').forEach(function(card){var d=cardData(card),btn=$('.rf-save',card);if(btn&&btn.getAttribute('aria-pressed')==='true'&&!a.some(function(x){return x.id===d.id})){btn.setAttribute('aria-pressed','false');btn.textContent='☆ احفظ الفرصة'}})})});
   }
   function init(){mount();if(!host)return;var target=$('#jobs');if(target&&window.MutationObserver){new MutationObserver(addSaveButtons).observe(target,{childList:true,subtree:true})}}
