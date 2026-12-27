@@ -259,7 +259,7 @@ function initMBar(){
   var lang=(document.documentElement.lang||'ar').slice(0,2);
   var path=location.pathname.replace(/index\.html$/,'');
   if(/^\/([a-z]{2}\/)?$/.test(path))return;
-  var m=path.match(/^\/([a-z]{2})\//), root=m?('/'+m[1]+'/'):'/';
+  var baseMatch=path.match(/^\/rawafed(?:\/|$)/);var m=path.match(/^\/([a-z]{2})\//), root=baseMatch?'/rawafed/':(m?('/'+m[1]+'/'):'/');
   var L=MBAR_L[lang]||MBAR_L.ar;
   var bar=document.createElement('div');bar.className='mbar on';
   bar.innerHTML='<a href="'+root+'"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10.5 12 3l9 7.5\"/><path d=\"M5.5 9.5V20h13V9.5\"/></svg> '+L[0]+'</a><a class="prim" href="'+root+'?focus=q"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-3.5-3.5\"/></svg> '+L[1]+'</a>';
