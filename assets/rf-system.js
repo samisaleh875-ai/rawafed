@@ -144,11 +144,21 @@
     // شيل بادئة مستودع جيت هاب لو موجودة
     var m = base.match(/^\/rawafed(\/.*)?$/);
     if (m) base = m[1] || '/';
+    var prefix = m ? '/rawafed' : '';
+    // صفحات الأقسام الثنائية اللغة لها مسارات متجاورة داخل القسم نفسه.
+    if (/^\/eshtaghal\/en(?:\/|$)/.test(base)) {
+      return prefix + (base.replace('/eshtaghal/en', '/eshtaghal') || '/eshtaghal/');
+    }
+    if (/^\/sanad\/en(?:\/|$)/.test(base)) {
+      return prefix + (base.replace('/sanad/en', '/sanad') || '/sanad/');
+    }
+    if (/^\/eshtaghal(?:\/|$)/.test(base)) return prefix + base.replace('/eshtaghal', '/eshtaghal/en');
+    if (/^\/sanad(?:\/|$)/.test(base)) return prefix + base.replace('/sanad', '/sanad/en');
     if (/^\/en(\/|$)/.test(base)) {
       var ar = base.replace(/^\/en/, '') || '/';
-      return (m ? '/rawafed' : '') + ar;
+      return prefix + ar;
     }
-    return (m ? '/rawafed' : '') + '/en' + (base === '/' ? '/' : base);
+    return prefix + '/en' + (base === '/' ? '/' : base);
   }
 
   /* ---------- العدادات (نفس عامل sami-counters) ---------- */
