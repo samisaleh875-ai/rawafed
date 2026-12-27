@@ -40,7 +40,7 @@
   }
   function cardData(card){
     var title=clean(($('h3',card)||{}).textContent),link=$('a.src[href]',card);
-    return {id:(link?link.getAttribute('href'):'')+'|'+title,title:title,url:link?link.href:location.href};
+    var url=link?link.href:location.href;if(!/^https?:$/.test(new URL(url,location.href).protocol))url=location.href;return {id:(link?link.getAttribute('href'):'')+'|'+title,title:title,url:url};
   }
   function addSaveButtons(){
     $$('#jobs .card').forEach(function(card){
