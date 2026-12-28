@@ -41,6 +41,10 @@ jobs:
               o = s
               if OLD:
                   s = s.replace(OLD, NEW)
+              # تصحيح بادئة مكررة اتولدت من تعديل يدوي: github.io/rawafed/rawafed/ -> github.io/rawafed/
+              s = s.replace('https://samisaleh875-ai.github.io/rawafed/rawafed/', 'https://samisaleh875-ai.github.io/rawafed/')
+              s = s.replace('url=/rawafed/rawafed/', 'url=/rawafed/')
+              s = s.replace('"/rawafed/rawafed/', '"/rawafed/')
               # صفحات /rawafed/sanad/ نسخة قديمة: تفضل شغالة لكن noindex
               if f.replace(chr(92), '/').startswith('out/sanad/') and f.lower().endswith(('.html', '.htm')):
                   if '<meta name="robots" content="noindex">' not in s:
