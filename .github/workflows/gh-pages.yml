@@ -41,6 +41,10 @@ jobs:
               o = s
               if OLD:
                   s = s.replace(OLD, NEW)
+              # صفحات /rawafed/sanad/ نسخة قديمة: تفضل شغالة لكن noindex
+              if f.replace(chr(92), '/').startswith('out/sanad/') and f.lower().endswith(('.html', '.htm')):
+                  if '<meta name="robots" content="noindex">' not in s:
+                      s = re.sub(r'(<head\b[^>]*>)', r'\1\n<meta name="robots" content="noindex">', s, count=1, flags=re.I)
               s = re.sub(r'(href|src|action|content|data-[a-z-]+)="/(?!/|rawafed/)', r'\1="' + P + '/', s)
               s = re.sub(r'url\(/(?!/|rawafed/)', 'url(' + P + '/', s)
               s = re.sub(r"(?<![\\/])(['\"`])/(?!/|rawafed/)([A-Za-z0-9_.-]+)", r"\1" + P + r"/\2", s)
