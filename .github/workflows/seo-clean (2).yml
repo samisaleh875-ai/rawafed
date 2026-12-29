@@ -1,0 +1,47 @@
+name: seo-clean
+# One-shot content cleanup: edits the site files, nothing else.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      TITLE: 'seo: sanad source metadata points at the live official address'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: apply
+        run: |
+          S="$GITHUB_STEP_SUMMARY"
+          echo '### seo-clean' >> "$S"
+          python3 - <<'PYEOF' > /tmp/py.log 2>&1
+          import pathlib
+          changed = []
+          p = pathlib.Path('sanad/index.html')
+          s = p.read_text(encoding='utf-8'); o = s
+          s = s.replace('https://rawafed-dio.pages.dev', 'https://samisaleh875-ai.github.io/rawafed')
+          s = s.replace('<link rel="alternate" hreflang="ar" href="/rawafed/sanad/">',
+                        '<link rel="alternate" hreflang="ar" href="https://samisaleh875-ai.github.io/rawafed/sanad/">')
+          s = s.replace('<link rel="alternate" hreflang="en" href="/rawafed/sanad/en/">',
+                        '<link rel="alternate" hreflang="en" href="https://samisaleh875-ai.github.io/rawafed/sanad/en/">')
+          if s != o:
+              p.write_text(s, encoding='utf-8'); changed.append(str(p))
+          print('changed:', changed)
+          PYEOF
+          rc=$?
+          { echo "python rc=$rc"; echo '```'; cat /tmp/py.log; echo '```'; } >> "$S"
+          if [ "$rc" -ne 0 ]; then exit 1; fi
+          git config user.name 'instinct-seo'
+          git config user.email 'agent@instinct.com'
+          git add -A
+          if git diff --cached --quiet; then echo 'nothing to commit' >> "$S"; exit 0; fi
+          git commit -m "$TITLE" > /tmp/g.log 2>&1; echo "commit rc=$?" >> "$S"
+          if git push origin HEAD:refs/heads/main > /tmp/p.log 2>&1; then
+            echo 'main push: OK' >> "$S"
+          else
+            echo 'main push: REJECTED' >> "$S"
+          fi
+          { echo '```'; cat /tmp/p.log; echo '```'; } >> "$S"
