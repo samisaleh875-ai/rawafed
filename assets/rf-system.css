@@ -971,3 +971,12 @@ html[data-rf] .rf-pillbtn:focus-visible,
 html[data-rf] [data-rf-colors-btn]:focus-visible{outline:3px solid var(--rf-accent);outline-offset:3px}
 html[data-rf] .rf-panel{max-height:min(82vh,560px);overflow-y:auto;overscroll-behavior:contain}
 @media(prefers-reduced-motion:reduce){html[data-rf] .rf-panel,html[data-rf] .rf-swatch{transition:none!important}html[data-rf] .rf-swatch:hover{transform:none}}
+
+/* Keep the brand, menu and four tools on one row on narrow phones. */
+@media (max-width: 380px) {
+  html[data-rf] .rf-header__inner { width: calc(100% - 20px); gap: 4px; }
+  html[data-rf] .rf-header__inner > .rf-brand { gap: 5px; }
+  html[data-rf] .rf-header__inner > .rf-menubtn { padding-inline: 6px; gap: 4px; }
+  html[data-rf] .rf-header__inner > .rf-tools { gap: 3px; }
+  html[data-rf] .rf-header__inner .rf-ibtn { width: 34px; min-width: 34px; }
+}
