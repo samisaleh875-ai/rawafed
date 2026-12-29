@@ -8,12 +8,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: تغيير اسم «الأدوات» إلى «بوصلة» في شريط التنقّل
+      - name: «الأدوات» بقت «بوصلة» في التنقّل والبلوكات والعناوين
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import os
+          import os, re
           n = 0
+          left = []
           for root, dirs, files in os.walk('.'):
               if '.git' in root.split(os.sep):
                   continue
@@ -25,11 +26,19 @@ jobs:
                       s = open(p, encoding='utf-8').read()
                   except Exception:
                       continue
-                  if '>الأدوات</a>' in s:
-                      s = s.replace('>الأدوات</a>', '>بوصلة</a>')
+                  o = s
+                  s = s.replace('مركز الأدوات اليومية', 'بوصلة')
+                  s = s.replace('الأدوات اليومية', 'بوصلة')
+                  s = s.replace('>الأدوات<', '>بوصلة<')
+                  if s != o:
                       open(p, 'w', encoding='utf-8').write(s)
                       n += 1
+                  if 'الأدوات' in s:
+                      left.append(p)
           print('changed', n)
+          print('still mentioning الأدوات:', len(left))
+          for p in left[:20]:
+              print('  ', p)
           PY
       - name: دفع التغيير
         run: |
@@ -38,5 +47,5 @@ jobs:
           git config user.email "sami-bot@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "لا تغييرات"; exit 0; fi
-          git commit -m "روافد: «الأدوات» بقت «بوصلة» في شريط التنقّل"
+          git commit -m "روافد: كل «الأدوات» بقت «بوصلة» (التنقّل + البلوكات + العناوين)"
           git push
