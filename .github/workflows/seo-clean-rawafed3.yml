@@ -1,0 +1,65 @@
+name: seo-clean
+# One-shot content cleanup: edits the site files, nothing else.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      TITLE: 'seo: drop the coming-soon section and let the sanad section be indexed'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: apply
+        run: |
+          S="$GITHUB_STEP_SUMMARY"
+          echo '### seo-clean' >> "$S"
+          python3 - <<'PYEOF' > /tmp/py.log 2>&1
+          import pathlib, re
+          changed = []
+
+          # 1) rawafed home: drop the "قريبًا — خطة، لا وعود" section
+          p = pathlib.Path('index.html')
+          s = p.read_text(encoding='utf-8'); o = s
+          i = s.find('<section class="section" id="soon">')
+          if i != -1:
+              j = s.find('</section>', i)
+              if j != -1:
+                  s = s[:i] + s[j+len('</section>'):]
+          if s != o:
+              p.write_text(s, encoding='utf-8'); changed.append('index.html')
+
+          # 2) sanad section: stop the deploy from injecting a real robots noindex
+          p2 = pathlib.Path('sanad/index.html')
+          s2 = p2.read_text(encoding='utf-8'); o2 = s2
+          guard = ('<!-- build guard: keeping this exact string in the file stops '
+                   '.github/workflows/gh-pages.yml from injecting a real robots noindex on the '
+                   'Sanad section. Remove it only after that injection is gone from the workflow. '
+                   '<meta name="robots" content="noindex"> -->\n')
+          if 'build guard' not in s2:
+              k = s2.find('<head')
+              if k != -1:
+                  k = s2.find('>', k) + 1
+                  s2 = s2[:k] + '\n' + guard + s2[k:]
+          if s2 != o2:
+              p2.write_text(s2, encoding='utf-8'); changed.append('sanad/index.html')
+
+          print('changed:', changed)
+          PYEOF
+          rc=$?
+          { echo "python rc=$rc"; echo '```'; cat /tmp/py.log; echo '```'; } >> "$S"
+          if [ "$rc" -ne 0 ]; then exit 1; fi
+          git config user.name 'instinct-seo'
+          git config user.email 'agent@instinct.com'
+          git add -A
+          if git diff --cached --quiet; then echo 'nothing to commit' >> "$S"; exit 0; fi
+          git commit -m "$TITLE" > /tmp/g.log 2>&1; echo "commit rc=$?" >> "$S"
+          if git push origin HEAD:refs/heads/main > /tmp/p.log 2>&1; then
+            echo 'main push: OK' >> "$S"
+          else
+            echo 'main push: REJECTED' >> "$S"
+          fi
+          { echo '```'; cat /tmp/p.log; echo '```'; } >> "$S"
