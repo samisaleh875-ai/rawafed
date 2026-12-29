@@ -1,0 +1,42 @@
+name: rename-bawsala
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: تغيير اسم «الأدوات» إلى «بوصلة» في شريط التنقّل
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os
+          n = 0
+          for root, dirs, files in os.walk('.'):
+              if '.git' in root.split(os.sep):
+                  continue
+              for f in files:
+                  if not f.endswith('.html'):
+                      continue
+                  p = os.path.join(root, f)
+                  try:
+                      s = open(p, encoding='utf-8').read()
+                  except Exception:
+                      continue
+                  if '>الأدوات</a>' in s:
+                      s = s.replace('>الأدوات</a>', '>بوصلة</a>')
+                      open(p, 'w', encoding='utf-8').write(s)
+                      n += 1
+          print('changed', n)
+          PY
+      - name: دفع التغيير
+        run: |
+          set -euo pipefail
+          git config user.name "sami-bot"
+          git config user.email "sami-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "لا تغييرات"; exit 0; fi
+          git commit -m "روافد: «الأدوات» بقت «بوصلة» في شريط التنقّل"
+          git push
