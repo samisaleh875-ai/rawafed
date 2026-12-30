@@ -1,0 +1,59 @@
+name: seo-sanad-index
+# One-shot: stop gh-pages.yml from forcing noindex on /rawafed/sanad/ (its index page is real content).
+on:
+  push:
+    paths:
+      - '.github/workflows/seo-sanad-index.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: patch
+        run: |
+          set -euo pipefail
+          python3 - <<'PYEOF'
+          import pathlib
+          p = pathlib.Path('.github/workflows/gh-pages.yml')
+          lines = p.read_text(encoding='utf-8').splitlines(True)
+          out = []
+          i = 0
+          removed = 0
+          while i < len(lines):
+              ln = lines[i]
+              if 'rawafed/sanad/' in ln and ln.lstrip().startswith('#'):
+                  base = len(ln) - len(ln.lstrip())
+                  i += 1
+                  while i < len(lines):
+                      nxt = lines[i]
+                      if nxt.strip() == '':
+                          break
+                      ind = len(nxt) - len(nxt.lstrip())
+                      if ind <= base:
+                          break
+                      i += 1
+                  removed += 1
+                  continue
+              out.append(ln)
+              i += 1
+          assert removed == 1, 'injection block not found (removed=%d)' % removed
+          p.write_text(''.join(out), encoding='utf-8')
+          txt = p.read_text(encoding='utf-8')
+          assert 'out/sanad/' not in txt, 'sanad injection still present'
+          print('removed injection block; gh-pages.yml lines:', len(txt.splitlines()))
+          PYEOF
+          git config user.name 'instinct-seo'
+          git config user.email 'agent@instinct.com'
+          git add -A
+          git commit -m 'seo: let /rawafed/sanad/ be indexed (drop the forced noindex injection)'
+          git push origin HEAD:refs/heads/main
+      - name: self-delete
+        run: |
+          set -euo pipefail
+          git rm -q .github/workflows/seo-sanad-index.yml
+          git commit -m 'chore: drop one-shot seo-sanad-index workflow'
+          git push origin HEAD:refs/heads/main
