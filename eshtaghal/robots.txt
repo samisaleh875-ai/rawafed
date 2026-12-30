@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eshtaghal-min-elbait.pages.dev/sitemap.xml
+Sitemap: https://samisaleh875-ai.github.io/eshtaghal-min-elbait/sitemap.xml
