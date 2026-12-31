@@ -523,7 +523,7 @@ function contact(){
    '<div style="font-size:13px;color:var(--mut)">'+esc(L({ar:'عروض وخدمات جديدة أول بأول على القناة',en:'New offers and services first on the channel'}))+'</div></div></section>';
 }
 function footer(){
-  return '<footer class="rf-footer">
+  return `<footer class="rf-footer">
 <div class="rf-footer__inner">
 <div class="rf-cta">
 <div><h2>Rawafed in your pocket</h2><p>Install the Rawafed app and it always opens the same site.</p></div>
@@ -540,7 +540,7 @@ function footer(){
 </nav>
 <div class="rf-counts" id="sami-counter" aria-live="polite"></div>
 </div>
-</footer>';
+</footer>`;
 }
 function dashHtml(){
   var all=loadOrders(), q=st.dashQ.trim().toLowerCase();
