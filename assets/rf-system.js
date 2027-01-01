@@ -167,7 +167,17 @@
     if (!el || el.getAttribute('data-rf-cnt') === '1') return;
     el.setAttribute('data-rf-cnt', '1');
     var API = 'https://sami-counters.samisaleh875.workers.dev/api/count';
-    var V = API + '?site=rawafed', D = API + '?site=rawafed-dl';
+    /* ١ يناير ٢٠٢٧: كل موقع ياخد عدّاده هو — كان مثبّت على rawafed فسند ومشروعك
+       كانوا بيعرضوا أرقام روافد. المفتاح بيتحدد من المسار. */
+    var SITEKEY = (function () {
+      var p = location.pathname || '/';
+      if (/\/sanad(\/|$)/.test(p)) return 'sanad';
+      if (/\/projects(\/|$)/.test(p)) return 'mashro3ak';
+      if (/\/eshtaghal(\/|$)/.test(p)) return 'eshtaghal';
+      if (/\/store(\/|$)/.test(p)) return 'rawafed-store';
+      return 'rawafed';
+    })();
+    var V = API + '?site=' + SITEKEY, D = API + '?site=' + SITEKEY + '-dl';
     var LS = 'rf.counts.v3';
     var st = { v: null, t: null, dl: null };
     function today() { try { return new Date(Date.now() + 7200000).toISOString().slice(0, 10); } catch (e) { return ''; } }
