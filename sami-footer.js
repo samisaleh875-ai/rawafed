@@ -94,7 +94,7 @@
       var copy = document.createElement('div');
       copy.className = 'sami-copy';
       if (copyEl) { take(copyEl); copy.appendChild(copyEl); }
-      else copy.textContent = '© ' + (new Date().getFullYear()) + ' سامي صالح — جميع الحقوق محفوظة';
+      else copy.textContent = '© روافد ٢٠٢٦ — إشراف: سامي صالح';
       box.appendChild(copy);
 
       footer.appendChild(box);
